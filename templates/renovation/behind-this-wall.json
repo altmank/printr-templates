@@ -92,6 +92,10 @@
       "type": "rect",
       "fill": "none",
       "stroke": 6,
+      "strokeStyle": [
+        6,
+        8
+      ],
       "radius": 0
     },
     {
@@ -149,7 +153,12 @@
           "visibleIf": "note|date",
           "h": 3,
           "type": "rect",
-          "fill": "black"
+          "fill": {
+            "pattern": "stripes",
+            "width": 3,
+            "gap": 7,
+            "angle": 90
+          }
         },
         {
           "id": "note",

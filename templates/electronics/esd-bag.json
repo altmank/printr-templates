@@ -87,7 +87,10 @@
               "w": 40,
               "h": 40,
               "type": "icon",
-              "icon": "mdi:alert"
+              "icon": "mdi:alert",
+              "invert": true,
+              "radius": 6,
+              "padding": 7
             },
             {
               "id": "warn_text",
@@ -96,7 +99,7 @@
               "type": "text",
               "text": "STATIC SENSITIVE",
               "size": 24,
-              "weight": 800,
+              "weight": 900,
               "align": "left",
               "valign": "middle",
               "fit": "shrink",
@@ -104,10 +107,9 @@
               "maxLines": 1,
               "letterSpacing": 1,
               "textBox": "cap",
-              "invert": true,
               "padding": [
                 0,
-                12
+                0
               ]
             }
           ]

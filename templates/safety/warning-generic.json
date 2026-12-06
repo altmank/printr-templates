@@ -110,23 +110,36 @@
       },
       "children": [
         {
-          "id": "signal",
+          "id": "signal_row",
           "h": 56,
-          "type": "text",
-          "text": "{signal|upper}",
-          "font": "archivo-black",
-          "size": 36,
-          "weight": 900,
-          "align": "left",
-          "valign": "middle",
-          "fit": "shrink",
-          "minSize": 24,
-          "maxLines": 1,
-          "letterSpacing": 1,
-          "invert": true,
-          "padding": [
-            0,
-            12
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 0,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "signal",
+              "w": 192,
+              "h": 56,
+              "type": "text",
+              "text": "{signal|upper}",
+              "font": "archivo-black",
+              "size": 36,
+              "weight": 900,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 24,
+              "maxLines": 1,
+              "letterSpacing": 1,
+              "invert": true,
+              "padding": [
+                0,
+                12
+              ]
+            }
           ]
         },
         {

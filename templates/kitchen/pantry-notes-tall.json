@@ -133,13 +133,16 @@
     },
     {
       "id": "body_rule",
+      "h": 3,
       "zone": "body",
+      "anchor": "top",
       "type": "rect",
-      "fill": "none",
-      "stroke": 3,
-      "sides": [
-        "top"
-      ]
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "notes_block",
@@ -195,69 +198,81 @@
           "children": [
             {
               "id": "write_1",
+              "h": 2,
+              "anchor": "bottom",
               "grow": 1,
               "type": "rect",
-              "fill": "none",
-              "stroke": 2,
-              "strokeStyle": "dashed",
-              "sides": [
-                "bottom"
-              ]
+              "fill": {
+                "pattern": "stripes",
+                "width": 3,
+                "gap": 7,
+                "angle": 90
+              }
             },
             {
               "id": "write_2",
+              "h": 2,
+              "anchor": "bottom",
               "grow": 1,
               "type": "rect",
-              "fill": "none",
-              "stroke": 2,
-              "strokeStyle": "dashed",
-              "sides": [
-                "bottom"
-              ]
+              "fill": {
+                "pattern": "stripes",
+                "width": 3,
+                "gap": 7,
+                "angle": 90
+              }
             },
             {
               "id": "write_3",
+              "h": 2,
+              "anchor": "bottom",
               "grow": 1,
               "type": "rect",
-              "fill": "none",
-              "stroke": 2,
-              "strokeStyle": "dashed",
-              "sides": [
-                "bottom"
-              ]
+              "fill": {
+                "pattern": "stripes",
+                "width": 3,
+                "gap": 7,
+                "angle": 90
+              }
             },
             {
               "id": "write_4",
+              "h": 2,
+              "anchor": "bottom",
               "grow": 1,
               "type": "rect",
-              "fill": "none",
-              "stroke": 2,
-              "strokeStyle": "dashed",
-              "sides": [
-                "bottom"
-              ]
+              "fill": {
+                "pattern": "stripes",
+                "width": 3,
+                "gap": 7,
+                "angle": 90
+              }
             },
             {
               "id": "write_5",
+              "h": 2,
+              "anchor": "bottom",
               "grow": 1,
               "type": "rect",
-              "fill": "none",
-              "stroke": 2,
-              "strokeStyle": "dashed",
-              "sides": [
-                "bottom"
-              ]
+              "fill": {
+                "pattern": "stripes",
+                "width": 3,
+                "gap": 7,
+                "angle": 90
+              }
             },
             {
               "id": "write_6",
+              "h": 2,
+              "anchor": "bottom",
               "grow": 1,
               "type": "rect",
-              "fill": "none",
-              "stroke": 2,
-              "strokeStyle": "dashed",
-              "sides": [
-                "bottom"
-              ]
+              "fill": {
+                "pattern": "stripes",
+                "width": 3,
+                "gap": 7,
+                "angle": 90
+              }
             }
           ]
         }
@@ -265,13 +280,16 @@
     },
     {
       "id": "footer_rule",
+      "h": 3,
       "zone": "footer",
+      "anchor": "top",
       "type": "rect",
-      "fill": "none",
-      "stroke": 3,
-      "sides": [
-        "top"
-      ]
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "dates",

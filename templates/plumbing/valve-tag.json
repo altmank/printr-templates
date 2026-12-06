@@ -105,7 +105,7 @@
         },
         {
           "id": "normal",
-          "w": 296,
+          "w": 192,
           "h": 40,
           "anchor": "center",
           "type": "text",

@@ -92,19 +92,39 @@
   },
   "elements": [
     {
-      "id": "count",
+      "id": "count_row",
+      "name": "Header",
       "zone": "band",
-      "type": "text",
-      "text": "BOX {box}{total|pre: OF }",
-      "size": 28,
-      "weight": 800,
-      "align": "center",
-      "valign": "middle",
-      "fit": "shrink",
-      "minSize": 20,
-      "maxLines": 1,
-      "letterSpacing": 1,
-      "invert": true
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 10,
+        "align": "center",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "count",
+          "w": 192,
+          "h": 40,
+          "type": "text",
+          "text": "BOX {box}{total|pre: OF }",
+          "size": 28,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1,
+          "invert": true,
+          "radius": "pill",
+          "padding": [
+            0,
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "body",

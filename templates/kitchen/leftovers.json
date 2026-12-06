@@ -108,7 +108,12 @@
       "zone": "header",
       "anchor": "bottom",
       "type": "rect",
-      "fill": "black"
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "dish",
@@ -129,24 +134,49 @@
       "textBox": "em"
     },
     {
-      "id": "band",
+      "id": "eat_row",
+      "name": "Eat by",
       "zone": "footer",
-      "type": "rect",
-      "fill": "black"
-    },
-    {
-      "id": "eat_by",
-      "zone": "footer",
-      "type": "text",
-      "text": "EAT BY {cooked|add:{days}d|ddd D MMM|upper}",
-      "size": 24,
-      "weight": 800,
-      "align": "center",
-      "valign": "middle",
-      "fit": "shrink",
-      "minSize": 18,
-      "letterSpacing": 1,
-      "color": "white"
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 10,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "eat_tab",
+          "type": "text",
+          "text": "EAT BY",
+          "size": 20,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "letterSpacing": 1,
+          "textBox": "cap",
+          "invert": true,
+          "radius": 6,
+          "padding": [
+            0,
+            10
+          ]
+        },
+        {
+          "id": "eat_by",
+          "grow": 1,
+          "type": "text",
+          "text": "{cooked|add:{days}d|ddd D MMM|upper}",
+          "size": 30,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1,
+          "textBox": "cap"
+        }
+      ]
     }
   ]
 }

@@ -73,6 +73,10 @@
       "type": "rect",
       "fill": "none",
       "stroke": 4,
+      "strokeStyle": [
+        6,
+        8
+      ],
       "radius": 16
     },
     {

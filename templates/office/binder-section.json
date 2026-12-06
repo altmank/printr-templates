@@ -68,29 +68,42 @@
   "elements": [
     {
       "id": "band",
+      "name": "Folder tab",
+      "w": 192,
+      "h": 44,
       "zone": "header",
+      "anchor": "top-left",
       "type": "rect",
-      "fill": "black"
+      "fill": "black",
+      "radius": [
+        8,
+        8,
+        0,
+        0
+      ]
     },
     {
       "id": "band_row",
+      "w": 192,
+      "h": 44,
       "zone": "header",
+      "anchor": "top-left",
       "type": "group",
       "stack": {
         "direction": "row",
-        "gap": 8,
+        "gap": 6,
         "align": "center",
         "justify": "center"
       },
       "padding": [
         0,
-        12
+        8
       ],
       "children": [
         {
           "id": "band_icon",
-          "w": 32,
-          "h": 32,
+          "w": 28,
+          "h": 28,
           "type": "icon",
           "icon": "lucide:archive",
           "color": "white",
@@ -99,32 +112,47 @@
         {
           "id": "range",
           "visibleIf": "range",
-          "h": 48,
+          "h": 44,
+          "grow": 1,
           "type": "text",
           "text": "{range|upper}",
-          "size": 32,
+          "size": 26,
           "weight": 800,
           "valign": "middle",
           "fit": "shrink",
-          "minSize": 18,
+          "minSize": 15,
           "maxLines": 1,
           "ellipsis": true,
-          "letterSpacing": 1,
+          "letterSpacing": 0,
           "color": "white"
         },
         {
           "id": "archive",
           "visibleIf": "!range",
-          "h": 48,
+          "h": 44,
+          "grow": 1,
           "type": "text",
           "text": "ARCHIVE",
-          "size": 32,
+          "size": 26,
           "weight": 800,
           "valign": "middle",
-          "letterSpacing": 2,
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "ellipsis": true,
+          "letterSpacing": 0,
           "color": "white"
         }
       ]
+    },
+    {
+      "id": "band_rule",
+      "w": 168,
+      "h": 3,
+      "zone": "header",
+      "anchor": "bottom-right",
+      "type": "rect",
+      "fill": "black"
     },
     {
       "id": "stack",

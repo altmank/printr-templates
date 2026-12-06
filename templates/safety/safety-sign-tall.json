@@ -105,28 +105,38 @@
   },
   "elements": [
     {
+      "id": "band_rule",
+      "w": 160,
+      "h": 8,
+      "zone": "band",
+      "anchor": "bottom",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
       "id": "band",
       "zone": "band",
       "type": "text",
       "text": "{signal|upper}",
       "font": "archivo-black",
-      "size": 64,
+      "size": 60,
       "align": "center",
       "valign": "middle",
       "fit": "shrink",
-      "minSize": 32,
+      "minSize": 28,
       "maxLines": 1,
       "letterSpacing": 2,
-      "invert": true,
       "padding": [
         0,
-        16
+        0,
+        12,
+        0
       ]
     },
     {
       "id": "pictogram",
-      "w": 216,
-      "h": 216,
+      "w": 160,
+      "h": 160,
       "zone": "icon",
       "type": "icon",
       "icon": "{icon}"
@@ -150,13 +160,16 @@
     {
       "id": "footer_rule",
       "visibleIf": "contact",
+      "h": 3,
       "zone": "footer",
+      "anchor": "top",
       "type": "rect",
-      "fill": "none",
-      "stroke": 3,
-      "sides": [
-        "top"
-      ]
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "contact_block",

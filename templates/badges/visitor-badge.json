@@ -63,6 +63,19 @@
   },
   "elements": [
     {
+      "id": "band_frame",
+      "name": "Outline",
+      "zone": "band",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 4,
+      "strokeStyle": [
+        6,
+        8
+      ],
+      "radius": 8
+    },
+    {
       "id": "band",
       "zone": "band",
       "type": "text",
@@ -71,9 +84,8 @@
       "weight": 900,
       "align": "center",
       "valign": "middle",
-      "letterSpacing": 4,
-      "textBox": "cap",
-      "invert": true
+      "letterSpacing": 6,
+      "textBox": "cap"
     },
     {
       "id": "who",
@@ -127,7 +139,12 @@
       "zone": "footer",
       "anchor": "top",
       "type": "rect",
-      "fill": "black"
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "meta",

@@ -154,9 +154,16 @@
     },
     {
       "id": "band",
+      "name": "Outline",
       "zone": "footer",
       "type": "rect",
-      "fill": "black"
+      "fill": "none",
+      "stroke": 3,
+      "strokeStyle": [
+        6,
+        8
+      ],
+      "radius": "pill"
     },
     {
       "id": "band_row",
@@ -178,8 +185,7 @@
           "w": 24,
           "h": 24,
           "type": "icon",
-          "icon": "mdi:snowflake",
-          "color": "white"
+          "icon": "mdi:snowflake"
         },
         {
           "id": "use_by",
@@ -191,8 +197,7 @@
           "fit": "shrink",
           "minSize": 18,
           "maxLines": 1,
-          "letterSpacing": 1,
-          "color": "white"
+          "letterSpacing": 1
         }
       ]
     }

@@ -163,7 +163,12 @@
       "id": "rule",
       "type": "rect",
       "zone": "rule",
-      "fill": "black"
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     }
   ],
   "samples": [

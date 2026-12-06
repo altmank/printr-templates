@@ -99,13 +99,16 @@
   "elements": [
     {
       "id": "from_rule",
+      "h": 3,
       "zone": "from",
+      "anchor": "bottom",
       "type": "rect",
-      "fill": "none",
-      "stroke": 3,
-      "sides": [
-        "bottom"
-      ]
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "from_block",
@@ -258,7 +261,12 @@
           "visibleIf": "tracking",
           "h": 3,
           "type": "rect",
-          "fill": "black"
+          "fill": {
+            "pattern": "stripes",
+            "width": 3,
+            "gap": 7,
+            "angle": 90
+          }
         },
         {
           "id": "tracking",

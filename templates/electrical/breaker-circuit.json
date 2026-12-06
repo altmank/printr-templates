@@ -89,6 +89,10 @@
       "type": "rect",
       "fill": "none",
       "stroke": 6,
+      "strokeStyle": [
+        6,
+        8
+      ],
       "radius": 0
     },
     {

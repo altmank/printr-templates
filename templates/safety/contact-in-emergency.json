@@ -71,21 +71,49 @@
   "elements": [
     {
       "id": "band",
+      "name": "Header",
       "zone": "header",
-      "type": "text",
-      "text": "IN AN EMERGENCY CALL",
-      "size": 24,
-      "weight": 800,
-      "align": "left",
-      "valign": "middle",
-      "fit": "shrink",
-      "minSize": 18,
-      "maxLines": 1,
-      "letterSpacing": 1,
-      "invert": true,
-      "padding": [
-        0,
-        12
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "band_text",
+          "grow": 1,
+          "type": "text",
+          "text": "IN AN EMERGENCY CALL",
+          "size": 26,
+          "weight": 900,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "band_rule_row",
+          "h": 4,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 0,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "band_rule",
+              "w": 120,
+              "h": 4,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        }
       ]
     },
     {

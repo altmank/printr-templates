@@ -87,18 +87,47 @@
   ],
   "zones": [
     {
-      "id": "band",
+      "id": "tab_left",
       "x": 0,
       "y": 0,
-      "right": 0,
+      "w": "50%",
       "bottom": 0
     },
     {
-      "id": "content",
+      "id": "tab_center",
+      "x": "25%",
+      "y": 0,
+      "w": "50%",
+      "bottom": 0
+    },
+    {
+      "id": "content_left",
       "x": 12,
       "y": 0,
-      "right": 12,
+      "w": "50%",
       "bottom": 0,
+      "padding": [
+        0,
+        12,
+        0,
+        0
+      ],
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "stretch"
+      }
+    },
+    {
+      "id": "content_center",
+      "x": "25%",
+      "y": 0,
+      "w": "50%",
+      "bottom": 0,
+      "padding": [
+        0,
+        12
+      ],
       "stack": {
         "direction": "row",
         "gap": 8,
@@ -113,24 +142,34 @@
     {
       "id": "band",
       "type": "rect",
-      "zone": "band",
-      "fill": "black"
+      "zone": "tab_left",
+      "fill": "black",
+      "radius": 8,
+      "visibleIf": "align!=center"
+    },
+    {
+      "id": "band_center",
+      "type": "rect",
+      "zone": "tab_center",
+      "fill": "black",
+      "radius": 8,
+      "visibleIf": "align=center"
     },
     {
       "id": "icon",
       "type": "icon",
-      "zone": "content",
+      "zone": "content_left",
       "icon": "{icon}",
       "w": 32,
       "h": 32,
       "strokeWidth": 2.5,
       "color": "white",
-      "visibleIf": "icon"
+      "visibleIf": "icon&align!=center"
     },
     {
       "id": "title_left",
       "type": "text",
-      "zone": "content",
+      "zone": "content_left",
       "grow": 1,
       "text": "{title}",
       "color": "white",
@@ -146,9 +185,20 @@
       "visibleIf": "align!=center"
     },
     {
+      "id": "icon_center",
+      "type": "icon",
+      "zone": "content_center",
+      "icon": "{icon}",
+      "w": 32,
+      "h": 32,
+      "strokeWidth": 2.5,
+      "color": "white",
+      "visibleIf": "icon&align=center"
+    },
+    {
       "id": "title_center",
       "type": "text",
-      "zone": "content",
+      "zone": "content_center",
       "grow": 1,
       "text": "{title}",
       "color": "white",

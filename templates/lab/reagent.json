@@ -126,7 +126,7 @@
         {
           "id": "hazard",
           "visibleIf": "hazard",
-          "w": 176,
+          "w": 152,
           "h": 40,
           "type": "text",
           "text": "{hazard|upper}",
@@ -135,7 +135,7 @@
           "align": "center",
           "valign": "middle",
           "fit": "shrink",
-          "minSize": 24,
+          "minSize": 16,
           "maxLines": 1,
           "ellipsis": true,
           "letterSpacing": 0.5,
@@ -155,7 +155,12 @@
       "zone": "header",
       "anchor": "bottom",
       "type": "rect",
-      "fill": "black"
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "what",

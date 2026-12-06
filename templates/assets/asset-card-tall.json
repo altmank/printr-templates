@@ -121,7 +121,12 @@
       "h": 3,
       "zone": "main",
       "type": "rect",
-      "fill": "black"
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "asset_id",
@@ -141,6 +146,7 @@
     },
     {
       "id": "qr",
+      "w": 240,
       "zone": "main",
       "grow": 1,
       "type": "qr",
@@ -150,13 +156,16 @@
     },
     {
       "id": "footer_rule",
+      "h": 3,
       "zone": "footer",
+      "anchor": "top",
       "type": "rect",
-      "fill": "none",
-      "stroke": 3,
-      "sides": [
-        "top"
-      ]
+      "fill": {
+        "pattern": "stripes",
+        "width": 3,
+        "gap": 7,
+        "angle": 90
+      }
     },
     {
       "id": "contact_block",

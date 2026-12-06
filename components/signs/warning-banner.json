@@ -67,15 +67,19 @@
     },
     {
       "id": "content",
-      "x": 12,
+      "x": "25%",
       "y": 0,
-      "right": 12,
       "bottom": 0,
       "stack": {
         "direction": "row",
         "gap": 12,
         "align": "stretch"
-      }
+      },
+      "w": "50%",
+      "padding": [
+        0,
+        10
+      ]
     },
     {
       "id": "hatch_left",
@@ -106,6 +110,13 @@
         "gap": 8,
         "align": "stretch"
       }
+    },
+    {
+      "id": "solid",
+      "x": "25%",
+      "y": 0,
+      "w": "50%",
+      "bottom": 0
     }
   ],
   "defaults": {
@@ -115,17 +126,18 @@
     {
       "id": "solid_bg",
       "type": "rect",
-      "zone": "band",
+      "zone": "solid",
       "fill": "black",
-      "visibleIf": "style!=hatch"
+      "visibleIf": "style!=hatch",
+      "radius": 8
     },
     {
       "id": "solid_icon_left",
       "type": "icon",
       "zone": "content",
       "icon": "mdi:alert",
-      "w": 40,
-      "h": 40,
+      "w": 28,
+      "h": 28,
       "color": "white",
       "visibleIf": "style!=hatch"
     },
@@ -153,8 +165,8 @@
       "type": "icon",
       "zone": "content",
       "icon": "mdi:alert",
-      "w": 40,
-      "h": 40,
+      "w": 28,
+      "h": 28,
       "color": "white",
       "visibleIf": "style!=hatch"
     },
@@ -180,14 +192,6 @@
         "gap": 6,
         "angle": 45
       },
-      "visibleIf": "style=hatch"
-    },
-    {
-      "id": "hatch_border",
-      "type": "rect",
-      "zone": "band",
-      "fill": "none",
-      "stroke": 4,
       "visibleIf": "style=hatch"
     },
     {

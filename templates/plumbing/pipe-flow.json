@@ -108,6 +108,7 @@
     {
       "id": "band",
       "zone": "band",
+      "anchor": "center",
       "type": "component",
       "ref": "bands/flow-arrow",
       "params": {

@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T05:44:31.208Z",
+  "generated": "2026-12-06T16:10:12.660Z",
   "categories": [
     {
       "id": "basics",
@@ -178,8 +178,8 @@
       "id": "bands/flow-arrow",
       "schema": "p1l-component/1",
       "path": "components/bands/flow-arrow.json",
-      "sha256": "f74447e2c7d5e3ff6bda94d00e749a01c0c92e706019fc9bf6d05dd7b5c475ab",
-      "bytes": 3747,
+      "sha256": "18eba22a9464aa326f91b5d4201f5cb7848845f5b7a3609340d8b67bc782bb24",
+      "bytes": 3744,
       "title": "Flow Arrow",
       "description": "A black arrow band with knocked-out text; pointing left, right or both ways (pipe markers).",
       "version": "1",
@@ -190,8 +190,8 @@
       "id": "bands/header-bar",
       "schema": "p1l-component/1",
       "path": "components/bands/header-bar.json",
-      "sha256": "ad71e381a1e26dac0538d3cc60a7c16ac7c16562f3ed9bc21c9814ab32e1e364",
-      "bytes": 3715,
+      "sha256": "33b93fb79570749d223c547d006877d0890f54995bebef0b19d0c8ca44806046",
+      "bytes": 3805,
       "title": "Header Bar",
       "description": "A bold title over a 3-dot rule, with an optional icon at the left; stretches across.",
       "version": "1",
@@ -202,8 +202,8 @@
       "id": "bands/inverse-band",
       "schema": "p1l-component/1",
       "path": "components/bands/inverse-band.json",
-      "sha256": "ea5a32217c4a7beb8d8e6d31a6397d7bc169d73bd0f493216221fc83230d73d4",
-      "bytes": 3696,
+      "sha256": "cd814ce98c9f40206cb648939ed50c928a06b7d5d5d6f535b44263ff10022192",
+      "bytes": 4636,
       "title": "Inverse Band",
       "description": "White title knocked out of a black band; set the instance height to 40, 48 or 56.",
       "version": "1",
@@ -250,8 +250,8 @@
       "id": "decor/divider",
       "schema": "p1l-component/1",
       "path": "components/decor/divider.json",
-      "sha256": "f43b74ebe018b584022322af05ea38a377601aecf9f8284d96d16db60be2d127",
-      "bytes": 4676,
+      "sha256": "7744375623ddf9be3c60555a24daa5052431d5d112a6817574c963c40213da71",
+      "bytes": 4981,
       "title": "Divider",
       "description": "A horizontal rule: solid, dashed, dotted or double, in hair, rule or frame weight.",
       "version": "1",
@@ -262,8 +262,8 @@
       "id": "decor/frame",
       "schema": "p1l-component/1",
       "path": "components/decor/frame.json",
-      "sha256": "09cecdbab6244b4d075cd7e39e0fdf26b3881982472773ed9c00c785d9153a3b",
-      "bytes": 4965,
+      "sha256": "db0ea79a3e712cc5ac9e758da3a6f1e5fe3b788b8dc7553646885225f8237ad7",
+      "bytes": 5283,
       "title": "Frame",
       "description": "A label frame: thin 4-dot, double hairline or ticket-notched, with square or rounded corners.",
       "version": "1",
@@ -298,8 +298,8 @@
       "id": "signs/warning-banner",
       "schema": "p1l-component/1",
       "path": "components/signs/warning-banner.json",
-      "sha256": "399bc7a9f466a9b8cb12a0110971b4dbd73d4a858296e7e30dc804ac55d6db27",
-      "bytes": 4729,
+      "sha256": "7fd6ba426707481f1a316f5292aa659ad4292589d47241b266f95be61e04ccb3",
+      "bytes": 4744,
       "title": "Warning Banner",
       "description": "A signal word between two warning triangles, on a solid black band or in a hatched frame.",
       "version": "1",
@@ -481,8 +481,8 @@
       "id": "assets/asset-card-tall",
       "schema": "p1l-template/1",
       "path": "templates/assets/asset-card-tall.json",
-      "sha256": "c2af6d2f152201f39ab244ff6c770c5103297caad397032da39d04da44bcc238",
-      "bytes": 4240,
+      "sha256": "af641681811cacea24e34d3635520f481b8182cd600b8f360c8faa5bae4a4616",
+      "bytes": 4415,
       "title": "Asset Card Tall",
       "description": "Tall asset card with owner, asset ID and a large QR",
       "version": "1",
@@ -503,8 +503,8 @@
       ],
       "thumbnail": {
         "path": "previews/assets/asset-card-tall.png",
-        "sha256": "cbad5eae99a64d9194e775d190892a68a8f813d3af7bc69f9a2581651c5c8fa6",
-        "bytes": 5120
+        "sha256": "4aef3478f2a726d14b87679e12d72cad0847b5814efbc2aedaa9971a34fec04d",
+        "bytes": 5104
       }
     },
     {
@@ -543,8 +543,8 @@
       "id": "assets/inspection-tag",
       "schema": "p1l-template/1",
       "path": "templates/assets/inspection-tag.json",
-      "sha256": "bc2f6a5701acb153d64f369071023fb65853d1def8929c851372b378d6067f69",
-      "bytes": 4876,
+      "sha256": "f517919ef3757584117fd2cdd092e3e44ff7d843eed87da96a6af7960c21217b",
+      "bytes": 5056,
       "title": "Inspection Tag",
       "description": "Inspected and next-due tag with PASS or FAIL",
       "version": "1",
@@ -567,8 +567,8 @@
       ],
       "thumbnail": {
         "path": "previews/assets/inspection-tag.png",
-        "sha256": "aea4e7164295286b65e43d448a3ab08d1f05f5f8caa1133fe0acd924b600e9cc",
-        "bytes": 3721
+        "sha256": "79aa3ff7c27ecf5a5751add2c07bd8c3ec8076e4cb5af25ef5e94a77b0948092",
+        "bytes": 3739
       }
     },
     {
@@ -576,8 +576,8 @@
       "id": "badges/event-badge-tall",
       "schema": "p1l-template/1",
       "path": "templates/badges/event-badge-tall.json",
-      "sha256": "12fa12458a0a4ab6310a53a5227e931d0deaedcdd0212c543ffa7270014dad58",
-      "bytes": 4454,
+      "sha256": "2d65ab7fd479504d256da6dba96dc056aeb69393c2146772fb859a6a9098bc00",
+      "bytes": 5222,
       "title": "Event Badge Tall",
       "description": "Tall lanyard badge with event, big name, role and QR",
       "version": "1",
@@ -597,8 +597,8 @@
       ],
       "thumbnail": {
         "path": "previews/badges/event-badge-tall.png",
-        "sha256": "3f51a67f2b594403ffb0b1ee8cd2985cc261fb7f8db6222f834a24ab9cb160ee",
-        "bytes": 5167
+        "sha256": "aff4500e7a28aa22f8dd169574a7945ac288ae9fc7fb1bc8227cf1463c4d18c4",
+        "bytes": 5087
       }
     },
     {
@@ -606,8 +606,8 @@
       "id": "badges/hello-name",
       "schema": "p1l-template/1",
       "path": "templates/badges/hello-name.json",
-      "sha256": "e1c5260d78c9a2a7aeab343a960442578c8c00b8bcbc743594af8adf75ecf43d",
-      "bytes": 3578,
+      "sha256": "0fe03c3a9bc5b3922173110e17019d2e919c50469e111641cf0457ba10247c85",
+      "bytes": 3826,
       "title": "Hello, Name",
       "description": "Hello-my-name-is sticker with pronouns and role",
       "version": "1",
@@ -628,8 +628,8 @@
       ],
       "thumbnail": {
         "path": "previews/badges/hello-name.png",
-        "sha256": "3a0655144480e2c74a1f6175c79c2a95843d5aa64fc2ce1783212d2106147928",
-        "bytes": 3095
+        "sha256": "4301f6612511a0c724d494a3d7bc8378359109f02a40fc6880d1784e2d5ddee7",
+        "bytes": 3204
       }
     },
     {
@@ -637,8 +637,8 @@
       "id": "badges/visitor-badge",
       "schema": "p1l-template/1",
       "path": "templates/badges/visitor-badge.json",
-      "sha256": "b291dd8d5333ece043f3224675cc25531f83b0701c87931d5e942cddf65f1177",
-      "bytes": 3615,
+      "sha256": "a08b611fd8d6fff2f9a6083613fced7f9614b2f4609bf628600d4268319c2540",
+      "bytes": 3903,
       "title": "Visitor Badge",
       "description": "Visitor sticker with name, company, date and host",
       "version": "1",
@@ -658,8 +658,8 @@
       ],
       "thumbnail": {
         "path": "previews/badges/visitor-badge.png",
-        "sha256": "96d9d1088a8cd295a61b9d9fb4e3d01c9452c330db5e8384d532b7a236396add",
-        "bytes": 3306
+        "sha256": "cee8e055cdd9aab408872267244b3583626abe401a0c07dad9749a5798bee977",
+        "bytes": 3406
       }
     },
     {
@@ -699,8 +699,8 @@
       "id": "basics/framed-note",
       "schema": "p1l-template/1",
       "path": "templates/basics/framed-note.json",
-      "sha256": "6fa0071fec440b8c140aa6b585d7ac508fea1e7e816a12c89c022d9f6267aec6",
-      "bytes": 1641,
+      "sha256": "73d74340475c785a4288dfa0aad4736aba5585b514282bca6b860ea06f63dcbb",
+      "bytes": 1694,
       "title": "Framed Note",
       "description": "A short note of up to three lines in a rounded frame",
       "version": "1",
@@ -722,8 +722,8 @@
       ],
       "thumbnail": {
         "path": "previews/basics/framed-note.png",
-        "sha256": "70628a7ecf7d865dc1a945e8f62c1bf9b94daba35ddd2a0210744cb5f65b4bb3",
-        "bytes": 1586
+        "sha256": "361b95614bcdb30c19313f14469dbf9523bd54249fcec52838a388adb8418829",
+        "bytes": 1726
       }
     },
     {
@@ -763,8 +763,8 @@
       "id": "basics/pickup-days-tall",
       "schema": "p1l-template/1",
       "path": "templates/basics/pickup-days-tall.json",
-      "sha256": "8171d7e7ac5aec6b744464f45d541ec5f30e4572dd399146ec35ef3c63ccd3a8",
-      "bytes": 13768,
+      "sha256": "4082d48e58ef6925ac2a3b670ec4d83b4da89aec256a650137cff1e0f848145c",
+      "bytes": 15085,
       "title": "Pickup Days (tall)",
       "description": "Tall bin collection card for the fridge or bin lid",
       "version": "1",
@@ -786,8 +786,8 @@
       ],
       "thumbnail": {
         "path": "previews/basics/pickup-days-tall.png",
-        "sha256": "b37a975a27c429b4f6d516fa09d94e541e7cede5a3c80beb28c3f58fa073f7b2",
-        "bytes": 7164
+        "sha256": "44b68bf1fd473e3eb2b72d506b14dbd41bf007bdd8598319c534812497ec18fa",
+        "bytes": 7276
       }
     },
     {
@@ -795,8 +795,8 @@
       "id": "basics/pickup-days",
       "schema": "p1l-template/1",
       "path": "templates/basics/pickup-days.json",
-      "sha256": "4db34336272633941bf9b0a57bb552bfddeda81103b6c93eb6da9b03eeeb504c",
-      "bytes": 12040,
+      "sha256": "103ae82fb2faaae0ca57d9eac5fbb02bd4f965191baa0ad820a0eaefe40f63c5",
+      "bytes": 13400,
       "title": "Pickup Days",
       "description": "Bin collection days: trash, recycling, yard waste, bulk",
       "version": "1",
@@ -819,8 +819,8 @@
       ],
       "thumbnail": {
         "path": "previews/basics/pickup-days.png",
-        "sha256": "2e9cc41003979fe0a6fb63cbaeed606be3c6b509c34c759f61abff85c839e7e6",
-        "bytes": 4225
+        "sha256": "3416e800b8d5aae0138582f728f9d6bb108895e5b196c3be8e85065980b52df1",
+        "bytes": 4456
       }
     },
     {
@@ -859,8 +859,8 @@
       "id": "electrical/breaker-circuit",
       "schema": "p1l-template/1",
       "path": "templates/electrical/breaker-circuit.json",
-      "sha256": "dd9c037753ff91dd018822384cab9297ea1689032ad4f813daf9a503f00f4678",
-      "bytes": 4943,
+      "sha256": "1c8c2c6cf30b8bab5363fd0c3412bbb9b6fb9e90fb8973c8cf35106d4c2c179c",
+      "bytes": 4996,
       "title": "Breaker Circuit",
       "description": "Breaker panel label: circuit number, what it feeds, rating",
       "version": "1",
@@ -882,8 +882,8 @@
       ],
       "thumbnail": {
         "path": "previews/electrical/breaker-circuit.png",
-        "sha256": "d97af05933452b8c580863ebddf321ba1689c11b5929969bd5d11f03d6bf0841",
-        "bytes": 2553
+        "sha256": "97e99d8c62d6f1c133cfe3e0d6258e7464d6504004dffcf6d550b35638ee6cce",
+        "bytes": 2661
       }
     },
     {
@@ -923,8 +923,8 @@
       "id": "electrical/cable-from-to",
       "schema": "p1l-template/1",
       "path": "templates/electrical/cable-from-to.json",
-      "sha256": "8b4ef8dc68251aabfb396ac6ecdd29c82546978eb4b5ee489a21c59b17fdd55f",
-      "bytes": 3910,
+      "sha256": "9f829362dea84e4b4018be660ec5f2deb4a41c763d26b9d6e8d84f101da22a97",
+      "bytes": 4000,
       "title": "Cable From → To",
       "description": "Cable label showing where it starts and where it ends",
       "version": "1",
@@ -946,8 +946,8 @@
       ],
       "thumbnail": {
         "path": "previews/electrical/cable-from-to.png",
-        "sha256": "3ce98c9ac7ffa06f1a7f82e8faf633ae85eff7f06af4739700068c07d439ca97",
-        "bytes": 1917
+        "sha256": "1f5a3f0156361ac2a891ce76b7ed1ef5f5c872067e06541b32a6cb1cbc71a0cf",
+        "bytes": 1927
       }
     },
     {
@@ -1020,8 +1020,8 @@
       "id": "electrical/outlet-label",
       "schema": "p1l-template/1",
       "path": "templates/electrical/outlet-label.json",
-      "sha256": "9256dffc24889aec21298ce3228ad662597c04ede806ead6cc1b64005f7c8b0a",
-      "bytes": 4616,
+      "sha256": "c204df8d2add075d6a9adf00e6d29286098ffeaaacec6843f57d2273c23fcd04",
+      "bytes": 4856,
       "title": "Outlet / Device",
       "description": "Socket faceplate label with circuit and panel",
       "version": "1",
@@ -1043,8 +1043,8 @@
       ],
       "thumbnail": {
         "path": "previews/electrical/outlet-label.png",
-        "sha256": "bb2d1ce82812ab83489c3cd0187505f591f46739585d0da083fca75dca289e2e",
-        "bytes": 2281
+        "sha256": "187425b3ae5a3f1cb417271f756906f731c4c9c03782f8c84c209e11c88e15b2",
+        "bytes": 2279
       }
     },
     {
@@ -1052,8 +1052,8 @@
       "id": "electronics/esd-bag",
       "schema": "p1l-template/1",
       "path": "templates/electronics/esd-bag.json",
-      "sha256": "162591c4b2d20a4bf89cc830afc7f0c33c1325cd2ac9b4f77c6c44daf0120b55",
-      "bytes": 3856,
+      "sha256": "f40b2b43d3cbd68c9790a7d30ff1feca7f3d3db1f366e6fc8f6a02cf1e82061a",
+      "bytes": 3910,
       "title": "ESD Bag Seal",
       "description": "Anti-static bag seal with board, revision and warning",
       "version": "1",
@@ -1073,8 +1073,8 @@
       ],
       "thumbnail": {
         "path": "previews/electronics/esd-bag.png",
-        "sha256": "1fbf21ff8982150725cef81e4942c1b28e1d9eb9d7510bec9bf53ca982041395",
-        "bytes": 3138
+        "sha256": "9083b8685b62ee1ddb4dd52c341db8424e5e9fc116243a1e8ea086e0857bc8c8",
+        "bytes": 3100
       }
     },
     {
@@ -1082,8 +1082,8 @@
       "id": "electronics/ic-bin",
       "schema": "p1l-template/1",
       "path": "templates/electronics/ic-bin.json",
-      "sha256": "d8b7c045355490d8de1d070c81221f7de40d07c3a90f68263d5a6b9911da2cce",
-      "bytes": 3760,
+      "sha256": "4bdb393a852be6327eea02569fdc9399f9e20e34504f09d7858e33ed01b6a706",
+      "bytes": 3850,
       "title": "IC / Module",
       "description": "Chip or module bin with part number and footprint",
       "version": "1",
@@ -1104,8 +1104,8 @@
       ],
       "thumbnail": {
         "path": "previews/electronics/ic-bin.png",
-        "sha256": "e65b88342b57eb42bafe4e50f5eb820c6a4e787176eec4814788d63cb23439db",
-        "bytes": 2890
+        "sha256": "81a0b19d9147e19f3e72e92fd406e606aa459e14af59c00124267d72b25ea34a",
+        "bytes": 2902
       }
     },
     {
@@ -1113,8 +1113,8 @@
       "id": "electronics/parts-bin",
       "schema": "p1l-template/1",
       "path": "templates/electronics/parts-bin.json",
-      "sha256": "31943c72b2bed54a630fa98feb4d640450b607848f2866c7b1ff1388da45b870",
-      "bytes": 4750,
+      "sha256": "b45be0db3a6257edcb5e7abe26cb3c896540d4f0e53a640e200422e3d462c023",
+      "bytes": 4880,
       "title": "Parts Bin",
       "description": "Component drawer with value, type, package and count",
       "version": "1",
@@ -1134,8 +1134,8 @@
       ],
       "thumbnail": {
         "path": "previews/electronics/parts-bin.png",
-        "sha256": "58cc4cbedf1a8a075da2494048d5bb1e70bf2d81f55bbdbdff7d8785743972dd",
-        "bytes": 2833
+        "sha256": "a505807b90c8e320e36e7c85046cff293a3f2da03aaf12424c9fe186711c8f22",
+        "bytes": 2842
       }
     },
     {
@@ -1175,8 +1175,8 @@
       "id": "filament/print-part-bag",
       "schema": "p1l-template/1",
       "path": "templates/filament/print-part-bag.json",
-      "sha256": "bec4b3de4924f64ef9028e29a043e5c944c975fc0b1d313a0315445d5e2d57ec",
-      "bytes": 4922,
+      "sha256": "ecba314a377bfcbef53bdfa9dba99c15543f2abd71daa1f486726f49cfda89cf",
+      "bytes": 5052,
       "title": "Printed Part Bag",
       "description": "Bag of printed parts with name, count and model QR",
       "version": "1",
@@ -1196,8 +1196,8 @@
       ],
       "thumbnail": {
         "path": "previews/filament/print-part-bag.png",
-        "sha256": "0dd51b5fd1030c473320779e4ec4bddc511f7dde32a504990b127de1bad8ac11",
-        "bytes": 2353
+        "sha256": "db2f00803645987d025d266e2cb03450bfb770e0385eff030e7b4c28311c2e49",
+        "bytes": 2359
       }
     },
     {
@@ -1205,8 +1205,8 @@
       "id": "freezer/freezer-bag",
       "schema": "p1l-template/1",
       "path": "templates/freezer/freezer-bag.json",
-      "sha256": "92e8a1348647a5cb9e81629c42e7e223b0bc4dcb04acd206c70ea92c1eb29010",
-      "bytes": 4210,
+      "sha256": "acff68da9a87ca95f400e26df8edcbcc7dd9640d8ade9bc4fae39e6d20319637",
+      "bytes": 4274,
       "title": "Freezer Bag",
       "description": "Freezer bag with contents, frozen date and use-by month",
       "version": "1",
@@ -1229,8 +1229,8 @@
       ],
       "thumbnail": {
         "path": "previews/freezer/freezer-bag.png",
-        "sha256": "1ad0990b7e9e202166dcb80b8df553f268ada235dce66411774c1f954a7e1a80",
-        "bytes": 3534
+        "sha256": "e67502ef34be0c855464c9c481b519d19a658e2717224f569adf1ad97c1c9930",
+        "bytes": 3676
       }
     },
     {
@@ -1304,8 +1304,8 @@
       "id": "garden/seed-packet",
       "schema": "p1l-template/1",
       "path": "templates/garden/seed-packet.json",
-      "sha256": "19d6cb06fcb3a8b0a484956dd305805fa75838d0b544120abbb6a3c2275c7668",
-      "bytes": 3785,
+      "sha256": "4424c64a798cffcbdfcdca74ca2613300a0af8b3f964f89c2207d2ecf1a84abf",
+      "bytes": 3875,
       "title": "Seed Packet",
       "description": "Seed packet with variety, species and where it came from",
       "version": "1",
@@ -1326,8 +1326,8 @@
       ],
       "thumbnail": {
         "path": "previews/garden/seed-packet.png",
-        "sha256": "f58cb73d09f5ace33042289d3d68657d08c20555d53098024fa662e8e4346592",
-        "bytes": 3371
+        "sha256": "011287ddba667ffbcbe0da9c4c3895cbca13165c49164cd58c8987615ccfa474",
+        "bytes": 3383
       }
     },
     {
@@ -1335,8 +1335,8 @@
       "id": "kitchen/leftovers",
       "schema": "p1l-template/1",
       "path": "templates/kitchen/leftovers.json",
-      "sha256": "92d8e3b2cf6e60525ce652b2fbadb335ecb800c8415851cd4ceb5412c90263db",
-      "bytes": 2982,
+      "sha256": "b280c86ab621925b9526ed2b9e30372386840387c1192db11719077bb80811c5",
+      "bytes": 3650,
       "title": "Leftovers",
       "description": "Fridge tub with the dish, cooked date and eat-by date",
       "version": "1",
@@ -1358,8 +1358,8 @@
       ],
       "thumbnail": {
         "path": "previews/kitchen/leftovers.png",
-        "sha256": "37a393e3dd61ac1d20ba35b52008c4371272b8b85df7909602a703de370362f8",
-        "bytes": 2768
+        "sha256": "eb957eecc047aac45e9de9ad2b5aacfd2d5fc1f7dd1898491955c9d0ec9993b8",
+        "bytes": 2887
       }
     },
     {
@@ -1367,8 +1367,8 @@
       "id": "kitchen/opened-on",
       "schema": "p1l-template/1",
       "path": "templates/kitchen/opened-on.json",
-      "sha256": "ded01f05ce628a0fd50175d99e91fcbb5397adb21dbefe0fd1e421ccd670d401",
-      "bytes": 4605,
+      "sha256": "2dbe102c5db8faba25b14bd78d8ac17ef28ec4dfa951e9181cb820553f3e2a7b",
+      "bytes": 4715,
       "title": "Opened On",
       "description": "Opened jar or bottle: when it was opened and the date to use it by",
       "version": "1",
@@ -1391,8 +1391,8 @@
       ],
       "thumbnail": {
         "path": "previews/kitchen/opened-on.png",
-        "sha256": "aa227b3fe683f9b80f1e03814a6355124f06725c5b885c54a8ff81587d88bc33",
-        "bytes": 3257
+        "sha256": "6d6295371b5ee2b9c43aaa05b4caefdee222a77bffc741b5495ae54923430c93",
+        "bytes": 3263
       }
     },
     {
@@ -1400,8 +1400,8 @@
       "id": "kitchen/pantry-jar",
       "schema": "p1l-template/1",
       "path": "templates/kitchen/pantry-jar.json",
-      "sha256": "d48671e096f1c0a33098b72bf1e025729227c48b9f791e62f162a19c67e9ae59",
-      "bytes": 3013,
+      "sha256": "889fec1ffdee1748e7818d24bce9d896fe8eb62e428634094bce98535185c404",
+      "bytes": 3103,
       "title": "Pantry Jar",
       "description": "Jar label with contents and a best-before date",
       "version": "1",
@@ -1424,8 +1424,8 @@
       ],
       "thumbnail": {
         "path": "previews/kitchen/pantry-jar.png",
-        "sha256": "28f6e528a92a99b616a679cf5a2b310590d5d426cce29500b685cd73558f43fe",
-        "bytes": 3162
+        "sha256": "b23ef6f10474d0b507eedbcd4a25c9118f20cb6105badbf372c690bb6600b1f5",
+        "bytes": 3177
       }
     },
     {
@@ -1433,8 +1433,8 @@
       "id": "kitchen/pantry-notes-tall",
       "schema": "p1l-template/1",
       "path": "templates/kitchen/pantry-notes-tall.json",
-      "sha256": "944f3c9fd1fa671b9d90505e9670c66b409b4df8accb14b574b3e3f6c803c68a",
-      "bytes": 7937,
+      "sha256": "2e538880a23d126e88d744686794148e8d674b4e7d39ceed12b466cac957bad3",
+      "bytes": 8399,
       "title": "Pantry Notes Tall",
       "description": "Tall jar label with cooking notes and best-before date",
       "version": "1",
@@ -1457,8 +1457,8 @@
       ],
       "thumbnail": {
         "path": "previews/kitchen/pantry-notes-tall.png",
-        "sha256": "cb61051f44d55483a405197dccf685634aa4de681963c775f785541bd2657d43",
-        "bytes": 5629
+        "sha256": "f4d5fe880dce56e7a962b3c97c7ddd8e88352da69f2f971b08d2c57b4859e8b3",
+        "bytes": 5643
       }
     },
     {
@@ -1466,8 +1466,8 @@
       "id": "kitchen/preserve-jar",
       "schema": "p1l-template/1",
       "path": "templates/kitchen/preserve-jar.json",
-      "sha256": "90e0aefb1e2d89c118a14e6e2afa5df78826e54179c237c624a27af5568480b7",
-      "bytes": 4834,
+      "sha256": "e4c4fafde6172ae4b9d3fa127bf4fd16bf547eb9160189d4551e41fac9327606",
+      "bytes": 4944,
       "title": "Preserve Jar",
       "description": "Homemade jam, chutney or pickle with date made and batch",
       "version": "1",
@@ -1491,8 +1491,8 @@
       ],
       "thumbnail": {
         "path": "previews/kitchen/preserve-jar.png",
-        "sha256": "a07a078e0728c9d82ba2759d4c3f787bea8433cb3adbb8f090024e91a2a8baa2",
-        "bytes": 3365
+        "sha256": "678f28bc191fd4ec96be6ecc632a63999ca07c77df17868e46783036fda0579c",
+        "bytes": 3373
       }
     },
     {
@@ -1500,8 +1500,8 @@
       "id": "kitchen/spice-jar",
       "schema": "p1l-template/1",
       "path": "templates/kitchen/spice-jar.json",
-      "sha256": "83b6d29aa200bbdf7640ebcb8150828de3b0c0816a2cf3c6868b8beebec8e45c",
-      "bytes": 4569,
+      "sha256": "a73f05b8d6ad69e2fa50180ef4a02b4f2574a7bb2bbb133c4a2ae87ddab65f92",
+      "bytes": 4622,
       "title": "Spice Jar",
       "description": "Spice name in a rounded frame with optional heat dots",
       "version": "1",
@@ -1523,8 +1523,8 @@
       ],
       "thumbnail": {
         "path": "previews/kitchen/spice-jar.png",
-        "sha256": "a6f2c093335dd0c9a4aa678de5929ffcad54e51cc49cea94e5ede421a87e225b",
-        "bytes": 2047
+        "sha256": "8dc2d228f4360ac73baa20da97ac1c781ef7c80a657ac6b3c81f52b8c35ea6cc",
+        "bytes": 2134
       }
     },
     {
@@ -1561,8 +1561,8 @@
       "id": "lab/reagent",
       "schema": "p1l-template/1",
       "path": "templates/lab/reagent.json",
-      "sha256": "60a60d3f478950929165956e5b00b4d7a311bc9611f2a06af00b2c31ab758b60",
-      "bytes": 6342,
+      "sha256": "3ae04d0c0dba8866985143f495b4d517e11f5269f9f91d4bd5337d22bdb267c5",
+      "bytes": 6432,
       "title": "Reagent / Solution",
       "description": "Prepared solution with concentration, dates and hazard",
       "version": "1",
@@ -1584,8 +1584,8 @@
       ],
       "thumbnail": {
         "path": "previews/lab/reagent.png",
-        "sha256": "bf7eca475c593500fbed0984a9c97755f3c488769a071e617fa1d976965e65d1",
-        "bytes": 3958
+        "sha256": "21254075405fc6a0f3f96144581d4d74d82aaa3294e148e48f9a4f7cba7db9e9",
+        "bytes": 3929
       }
     },
     {
@@ -1593,8 +1593,8 @@
       "id": "lab/sample-id",
       "schema": "p1l-template/1",
       "path": "templates/lab/sample-id.json",
-      "sha256": "3b66232ceb050c93a7cdb6ccc4ab839586a5075f8e8a16067883635c8260d58a",
-      "bytes": 3555,
+      "sha256": "7a85a2448e4732cb822a8857ca77ee419b68b29390ff6ea6323660cccdb67209",
+      "bytes": 3665,
       "title": "Sample",
       "description": "Numbered sample with type, date, initials and QR",
       "version": "1",
@@ -1616,8 +1616,8 @@
       ],
       "thumbnail": {
         "path": "previews/lab/sample-id.png",
-        "sha256": "e80116524806a45a7c553fc1cda7624232b574b7a34c8e64f47e5fd1745d990d",
-        "bytes": 3116
+        "sha256": "066e6b10665d536c6c68e4235d0a0ad2b0dd89131a6dbfcf5aab7cfd18368b26",
+        "bytes": 3122
       }
     },
     {
@@ -1625,8 +1625,8 @@
       "id": "office/binder-section",
       "schema": "p1l-template/1",
       "path": "templates/office/binder-section.json",
-      "sha256": "bbce9c7fcf79df28cd8e6be9fea8a4bd5b26fa439302fc36d498a3fd66cc69a8",
-      "bytes": 3561,
+      "sha256": "35a5bd056e688c41d14f65b00a6a19ac0d9298cfde95a808939400fc5394bd86",
+      "bytes": 4091,
       "title": "Binder / Archive Box",
       "description": "Archive box or binder with date range and destroy date",
       "version": "1",
@@ -1647,8 +1647,8 @@
       ],
       "thumbnail": {
         "path": "previews/office/binder-section.png",
-        "sha256": "272489d6b67d284d31290307f2250ca632f8699c4f7b2e3de769eb9e64e0cfd8",
-        "bytes": 2664
+        "sha256": "96baec5b532f31a917b01f136cf5f29a7d561e2027bc5062dce84ffb2f186856",
+        "bytes": 2636
       }
     },
     {
@@ -1656,8 +1656,8 @@
       "id": "office/file-folder",
       "schema": "p1l-template/1",
       "path": "templates/office/file-folder.json",
-      "sha256": "e4d938e03c57ed5005ad34dcae6f97f90c86e15c808e2b0c266c94b541a46a2a",
-      "bytes": 3278,
+      "sha256": "fde7ec9b288be923a9166f89921d338979be15b0d9e9e835c67d332493a08db5",
+      "bytes": 3388,
       "title": "File Folder",
       "description": "Folder or box file with title, year and department",
       "version": "1",
@@ -1677,8 +1677,8 @@
       ],
       "thumbnail": {
         "path": "previews/office/file-folder.png",
-        "sha256": "197b43545bb740e801438ead8ae14c54581ad4c0e874e869e6cabfc43278c04c",
-        "bytes": 2099
+        "sha256": "43f4fa141d454fa5d61de35370076a61e1e59ebb2b896459abdf7c5f6079ab9e",
+        "bytes": 2106
       }
     },
     {
@@ -1718,8 +1718,8 @@
       "id": "plumbing/boiler-service",
       "schema": "p1l-template/1",
       "path": "templates/plumbing/boiler-service.json",
-      "sha256": "61799a9db8e42314d73d63620b72d6989864a4f27d8258ca492830d89b25a02d",
-      "bytes": 5995,
+      "sha256": "c44fd0ab9fd28c700bda0e97e4631722a8c94a9653b18296a5427f896b28f28e",
+      "bytes": 6105,
       "title": "Boiler Service",
       "description": "Boiler service record: next due date, engineer, phone and Gas Safe no.",
       "version": "1",
@@ -1742,8 +1742,8 @@
       ],
       "thumbnail": {
         "path": "previews/plumbing/boiler-service.png",
-        "sha256": "96b652abd92c6f53112c8af1530d88ba389ef831e6e1a22471c1b7043db8f547",
-        "bytes": 3709
+        "sha256": "7a3353e0dad1db8e3b4a3f080dce5b23b073933e054489662854451b457b141e",
+        "bytes": 3717
       }
     },
     {
@@ -1751,8 +1751,8 @@
       "id": "plumbing/pipe-flow",
       "schema": "p1l-template/1",
       "path": "templates/plumbing/pipe-flow.json",
-      "sha256": "fc328923d2279a6b474a5eb711f0ec91c55f2980e02589138a49eb6422296010",
-      "bytes": 2241,
+      "sha256": "810843ab3835a3cc28739db0017a682c6261a00ca0485fff102d890737d3aea2",
+      "bytes": 2267,
       "title": "Pipe Marker",
       "description": "Pipe marker with what it carries and flow direction",
       "version": "1",
@@ -1773,8 +1773,8 @@
       ],
       "thumbnail": {
         "path": "previews/plumbing/pipe-flow.png",
-        "sha256": "9505334faffb79b42d9252255cb8ed9e2133dfdb5f7045d59ee70ade656b1392",
-        "bytes": 2248
+        "sha256": "0b1bad388970d0e3d3114e451a36bdbc4badfcc731a7cb796fcc4aad10d96779",
+        "bytes": 2151
       }
     },
     {
@@ -1782,8 +1782,8 @@
       "id": "plumbing/shutoff-here",
       "schema": "p1l-template/1",
       "path": "templates/plumbing/shutoff-here.json",
-      "sha256": "a1774c3683b0f9921dc57bdba46881750ab1cc324aab2840ecf2dd398f4fcf5e",
-      "bytes": 3205,
+      "sha256": "7ec008e773c238f3ae425997bb32ff41136f7e90dbe8e5d54f215ecc3d92a985",
+      "bytes": 4056,
       "title": "Shutoff Here",
       "description": "Marks the main water, gas or heating shutoff",
       "version": "1",
@@ -1805,8 +1805,8 @@
       ],
       "thumbnail": {
         "path": "previews/plumbing/shutoff-here.png",
-        "sha256": "86a0f5e0ed810b6d83fad78a95d7401fbf7cfedc9208cce373cd3382f16ffd36",
-        "bytes": 2583
+        "sha256": "0f68bf2e5e33e7ae4ab5aab470510409b13a7a49e422abca2a7fea3ecc6a389f",
+        "bytes": 2656
       }
     },
     {
@@ -1814,7 +1814,7 @@
       "id": "plumbing/valve-tag",
       "schema": "p1l-template/1",
       "path": "templates/plumbing/valve-tag.json",
-      "sha256": "8bdc5e732bffd8de5c7640bfda8d04b0ffb99695614e4aaf461b10ddfab01d62",
+      "sha256": "c84aeb25da17d1f457f8d6afc6a4191a68ba8ae93ad987c06dcd7bb881bafaff",
       "bytes": 2743,
       "title": "Valve Tag",
       "description": "Valve number, the service it controls, normal position",
@@ -1837,8 +1837,8 @@
       ],
       "thumbnail": {
         "path": "previews/plumbing/valve-tag.png",
-        "sha256": "582f858e72e07de5092177e05258a50fbcd26e78354a1f9aaf7c3cd1fef4d876",
-        "bytes": 2845
+        "sha256": "efeefb682f88239a50d924ee271cb1cf0514b3456a7ececcb0de2d90578c21ba",
+        "bytes": 2721
       }
     },
     {
@@ -1846,8 +1846,8 @@
       "id": "renovation/behind-this-wall",
       "schema": "p1l-template/1",
       "path": "templates/renovation/behind-this-wall.json",
-      "sha256": "864c1b9062cd4e69bbda65cd1b2dd8e62ce88b227a9bddfbc841427001e61719",
-      "bytes": 4045,
+      "sha256": "a6715ed1cd14760bedd22cf9892b545884cf1cd38e16fa468b91f5fefc9cee1e",
+      "bytes": 4208,
       "title": "Behind This Wall",
       "description": "Warns of cables or pipes in a wall, with their route and the date",
       "version": "1",
@@ -1870,8 +1870,8 @@
       ],
       "thumbnail": {
         "path": "previews/renovation/behind-this-wall.png",
-        "sha256": "9b63c90c9dec4820031380cc5d5f72b650a8f2e7195e8a87df6708a78bcb6edd",
-        "bytes": 3219
+        "sha256": "57ecb6f6cfe300bbe8674a7815b54510e755c7d9f25edcc6be4585c51bf6c64a",
+        "bytes": 3336
       }
     },
     {
@@ -1912,8 +1912,8 @@
       "id": "renovation/paint-tin",
       "schema": "p1l-template/1",
       "path": "templates/renovation/paint-tin.json",
-      "sha256": "d5889a5a9011d6a2c61a3aba235733a6240028e6c2452d29294d3e6bbf138ad5",
-      "bytes": 5267,
+      "sha256": "13fba0c79c1373ea8dc9bf61a529ad51ccfb9d16622cd511da285a37188e7385",
+      "bytes": 5377,
       "title": "Paint Tin",
       "description": "Paint tin lid or leftover pot: colour, brand, code, finish and room",
       "version": "1",
@@ -1936,8 +1936,8 @@
       ],
       "thumbnail": {
         "path": "previews/renovation/paint-tin.png",
-        "sha256": "39b14e8af8bdba16f4ae83e513c5fcc27194dbaf2638d05034bb8ac0d61924b9",
-        "bytes": 2994
+        "sha256": "a3bb31c4cc562bc8e632ab1b2f32c114f9d7f66c157e5b72cbcdad85d6015787",
+        "bytes": 3008
       }
     },
     {
@@ -1945,8 +1945,8 @@
       "id": "renovation/tile-batch",
       "schema": "p1l-template/1",
       "path": "templates/renovation/tile-batch.json",
-      "sha256": "059026444db978188611ff2b9e00753f6e55cc202eecbc7087350b0ab0936e07",
-      "bytes": 6806,
+      "sha256": "636941dfb50ee22cbba03b82e834bde33d53e11a9739ddc22b66bdf7e56b950a",
+      "bytes": 6916,
       "title": "Tile Batch",
       "description": "Leftover tile box: tile name, batch number, room and how many are left",
       "version": "1",
@@ -1969,8 +1969,8 @@
       ],
       "thumbnail": {
         "path": "previews/renovation/tile-batch.png",
-        "sha256": "14bf6c5653183db53b24576b00f8b4c866c46def15779ff36fab6bca0927c6cb",
-        "bytes": 2987
+        "sha256": "bf6026b7842fdef323f1168f164a16d67386fc2c3727235d5650398a891de31a",
+        "bytes": 2997
       }
     },
     {
@@ -1978,8 +1978,8 @@
       "id": "retail/price-tag",
       "schema": "p1l-template/1",
       "path": "templates/retail/price-tag.json",
-      "sha256": "0cd4ce7a986bc2b038851cab50db4bd2e8847217f8bec6303114a88ef3d0007c",
-      "bytes": 2808,
+      "sha256": "408f064d500a47ad51839238a4664341d5860c05b9b482556906f72c82e59061",
+      "bytes": 2898,
       "title": "Price Tag",
       "description": "Price tag with the item name and the price as big as fits",
       "version": "1",
@@ -1999,8 +1999,8 @@
       ],
       "thumbnail": {
         "path": "previews/retail/price-tag.png",
-        "sha256": "58b417e85f60218b8e88970b87b8a7eb03537e18797691e8a9be32b511f114b0",
-        "bytes": 2733
+        "sha256": "2f2b30d9d34297ef943b0d223b3337d0f511cfe58577b4d329edefd41c76de7d",
+        "bytes": 2748
       }
     },
     {
@@ -2038,8 +2038,8 @@
       "id": "safety/contact-in-emergency",
       "schema": "p1l-template/1",
       "path": "templates/safety/contact-in-emergency.json",
-      "sha256": "5f4a2311e4ba02a34b62a6cd55af5e8cc7259e8b3dee0c4c5b2d46bd0102c7b1",
-      "bytes": 2860,
+      "sha256": "5867e426f8c4e2a7208514d384134f104100939916082fd1e46dfcc0a46ef9ef",
+      "bytes": 3524,
       "title": "Emergency Contact",
       "description": "Who to call in an emergency, for machines and rooms",
       "version": "1",
@@ -2059,8 +2059,8 @@
       ],
       "thumbnail": {
         "path": "previews/safety/contact-in-emergency.png",
-        "sha256": "aeff11dfd3f69b9775b38bf87125ee9b7fb6ea2cc7786acd7019f1e78a325838",
-        "bytes": 2908
+        "sha256": "655425b466d40b7dde12de14c845a401f917c4e3511decd862edc524f92ca921",
+        "bytes": 2932
       }
     },
     {
@@ -2130,8 +2130,8 @@
       "id": "safety/safety-sign-tall",
       "schema": "p1l-template/1",
       "path": "templates/safety/safety-sign-tall.json",
-      "sha256": "c4d4eca6f773e2e4e9eeba729bd9c03e9e98203ad04e124e7e29fc95062b6bcf",
-      "bytes": 4149,
+      "sha256": "484eeca25205d7366ee7fa72840ff7c9e8f670182e5a04d52fc4e8934e81a33f",
+      "bytes": 4378,
       "title": "Safety Sign Tall",
       "description": "Tall warning sign with signal word, pictogram and message",
       "version": "1",
@@ -2151,8 +2151,8 @@
       ],
       "thumbnail": {
         "path": "previews/safety/safety-sign-tall.png",
-        "sha256": "3701bf3687cd43f26a187f1430a9aff070bd0e4b837c6199730a72c6905b0248",
-        "bytes": 5318
+        "sha256": "a4dff501c08393c42e86ee42c814f861dce47403862ef593e21f4ba3c0e14934",
+        "bytes": 5100
       }
     },
     {
@@ -2160,8 +2160,8 @@
       "id": "safety/warning-generic",
       "schema": "p1l-template/1",
       "path": "templates/safety/warning-generic.json",
-      "sha256": "cd9e5d68a14cba6f9d65497e5ae1579957dad53346931bbd8a1a58e2bbc41e00",
-      "bytes": 3100,
+      "sha256": "5b72d032e7cf7057b413f87e68423f3b5e9a8bd1399be0a8d35c85286eea8f9e",
+      "bytes": 3455,
       "title": "Warning",
       "description": "Warning label with triangle, signal word and message",
       "version": "1",
@@ -2181,8 +2181,8 @@
       ],
       "thumbnail": {
         "path": "previews/safety/warning-generic.png",
-        "sha256": "735bb44ca13359cec8f98d9b7439fd6ec0f4daa19e32c3aad500fe9af7d11134",
-        "bytes": 2485
+        "sha256": "4edd49f1a0255a3b01db4a147de2517d073f731d255f518722a74ad0eddb9383",
+        "bytes": 2441
       }
     },
     {
@@ -2190,8 +2190,8 @@
       "id": "shipping/box-contents",
       "schema": "p1l-template/1",
       "path": "templates/shipping/box-contents.json",
-      "sha256": "6859c67830d95ef1a97d31579dae7d93f31563ed659d32fb48de3e319a5f5c14",
-      "bytes": 2945,
+      "sha256": "5777738e2e2b7903acdd99c15ecbd7c36fe47469971512ef86795b55b7ba9059",
+      "bytes": 3035,
       "title": "Box Contents",
       "description": "Box number in big type over a short contents list",
       "version": "1",
@@ -2212,8 +2212,8 @@
       ],
       "thumbnail": {
         "path": "previews/shipping/box-contents.png",
-        "sha256": "766d8c7ce7d0efd949fcd516ad5141de42b4b7c8bbe803ccc9288122022750b1",
-        "bytes": 2202
+        "sha256": "b8e1ff1c8844411be618b13058a47ce05a21da7f08ef72e8263f7b345e244ee0",
+        "bytes": 2216
       }
     },
     {
@@ -2221,8 +2221,8 @@
       "id": "shipping/handle-with-care",
       "schema": "p1l-template/1",
       "path": "templates/shipping/handle-with-care.json",
-      "sha256": "b47ab710d9e0299ebe2a66594fe2c1e207fba57b8e0786ef96efa3dce986971c",
-      "bytes": 6378,
+      "sha256": "7d18f9cd419cef6d6cd1145d3f25007961667bf3815802a2facd78eac38e5b9b",
+      "bytes": 7146,
       "title": "Handle With Care",
       "description": "Handling marks: fragile, this side up, keep dry",
       "version": "1",
@@ -2244,8 +2244,8 @@
       ],
       "thumbnail": {
         "path": "previews/shipping/handle-with-care.png",
-        "sha256": "a505059039abd41a5a3bebe0a2081e3d2d644500f81d5779db3df2e5e87e343e",
-        "bytes": 2766
+        "sha256": "8bfbcc0a8b127420e341b8ba5400b55207173f7feb531b11a25cf415f48a39a1",
+        "bytes": 2746
       }
     },
     {
@@ -2253,8 +2253,8 @@
       "id": "shipping/moving-room",
       "schema": "p1l-template/1",
       "path": "templates/shipping/moving-room.json",
-      "sha256": "58a649375b3d4638c6611709b9966f28af8d3558de5305d45765fc44688a8bf6",
-      "bytes": 3112,
+      "sha256": "5a4665441aefaf2d0b1ca1a80d7bb3332491c61e0a1e35f1f88c1d6fee5fb226",
+      "bytes": 3541,
       "title": "Moving Box Room",
       "description": "Moving box with the room in giant type and box count",
       "version": "1",
@@ -2276,8 +2276,8 @@
       ],
       "thumbnail": {
         "path": "previews/shipping/moving-room.png",
-        "sha256": "eea07222f40e42bf5f1c639880e20eed53bb76384c7046f4544e31c6a4f1d9a7",
-        "bytes": 2440
+        "sha256": "423c873af1f49108697107eb2bfa83bf85d7b837c73def81ad9a007644d816bf",
+        "bytes": 2556
       }
     },
     {
@@ -2346,8 +2346,8 @@
       "id": "shipping/return-label-tall",
       "schema": "p1l-template/1",
       "path": "templates/shipping/return-label-tall.json",
-      "sha256": "1f4857b18000e023910bab81b34204f6f1ac7f46a51a8b723cf8a6e8b38a68e9",
-      "bytes": 7509,
+      "sha256": "f597dfcb12387b139251543d6730be9c186c051c1015faf74ebcae1bb4da333d",
+      "bytes": 9187,
       "title": "Return Label Tall",
       "description": "Tall return parcel label with address and RMA barcode",
       "version": "1",
@@ -2368,8 +2368,8 @@
       ],
       "thumbnail": {
         "path": "previews/shipping/return-label-tall.png",
-        "sha256": "730d0ba0676947b308bb19d6d091d749e43cf58fa81a1b28f2fdc0bb7683025d",
-        "bytes": 5787
+        "sha256": "780e00af94a623eb9f9715548e38838b5e164099ee87152d79bb660bc167791a",
+        "bytes": 6054
       }
     },
     {
@@ -2377,8 +2377,8 @@
       "id": "shipping/shipping-label-tall",
       "schema": "p1l-template/1",
       "path": "templates/shipping/shipping-label-tall.json",
-      "sha256": "38be3fc3bbd914c1e44f883010c82ec0af4ffe30ed8ec89d3cfa5192230d948f",
-      "bytes": 5989,
+      "sha256": "900273df03c5fa674568a563e069eccdd98180dd6f386ce896906ded0caf8f7b",
+      "bytes": 6168,
       "title": "Shipping Label Tall",
       "description": "Tall parcel label with recipient, service and barcode",
       "version": "1",
@@ -2399,8 +2399,8 @@
       ],
       "thumbnail": {
         "path": "previews/shipping/shipping-label-tall.png",
-        "sha256": "a9fc6103d100ad1242f7271990bc0cbf8dc76de224c5d35d670e2a3ea6e6727d",
-        "bytes": 5369
+        "sha256": "7a53e58cea09f953a5c1926dc2cadc8b3e99d5d6457cfdcf4575d8eb275a973e",
+        "bytes": 5390
       }
     },
     {
@@ -2408,8 +2408,8 @@
       "id": "storage/bin-icon-list",
       "schema": "p1l-template/1",
       "path": "templates/storage/bin-icon-list.json",
-      "sha256": "8890715421551c553dc39a93164cc6d02159c801b103c7e95d691beb06132fb2",
-      "bytes": 4960,
+      "sha256": "23bbd8d4d7b0a2153aca55f46e2ac2e52552f2644cf2fbfd422afb1d67371b22",
+      "bytes": 5070,
       "title": "Bin Icon List",
       "description": "Storage bin with an icon, a big name and up to three content lines",
       "version": "1",
@@ -2433,8 +2433,8 @@
       ],
       "thumbnail": {
         "path": "previews/storage/bin-icon-list.png",
-        "sha256": "94342ae3e822f62e4ec0ec7e5235d093f2578a8d6f0f4064ec11981fbf9a9a4e",
-        "bytes": 3087
+        "sha256": "c8e0dc5e9c6331fbcadbf16c3b48e85edd028b7063c8c1b49887d8cdab370a09",
+        "bytes": 3093
       }
     },
     {
@@ -2475,8 +2475,8 @@
       "id": "storage/cable-box",
       "schema": "p1l-template/1",
       "path": "templates/storage/cable-box.json",
-      "sha256": "6445e4c8f5ff2bfa6a64af06c7bfa2d3ea65b89572c4e79c6224e45237d02076",
-      "bytes": 3968,
+      "sha256": "a81a4d8fb5056bc0c8cc6942d43d40e6a5a76e2bcef88c8e8a568cdeaa438256",
+      "bytes": 4078,
       "title": "Cable Box",
       "description": "Box of cables sorted by type: big type name, what's inside, count",
       "version": "1",
@@ -2500,8 +2500,8 @@
       ],
       "thumbnail": {
         "path": "previews/storage/cable-box.png",
-        "sha256": "b4e76da5f63744691f9c70ed51abb8aaba72c0c4a06fffc4ddc6da7d3eccea2b",
-        "bytes": 2910
+        "sha256": "06c3b6317272a0cd5af2fb234685b3d56ce6b2836f8b9410092f91fc4c6e4267",
+        "bytes": 2921
       }
     },
     {
@@ -2573,8 +2573,8 @@
       "id": "storage/shelf-location",
       "schema": "p1l-template/1",
       "path": "templates/storage/shelf-location.json",
-      "sha256": "0224c35ecfc6480d8aa87036107a547e8aeecbe5700a04f2d73c17ce659cfc09",
-      "bytes": 2776,
+      "sha256": "a32451e7a6f4cad28ffc7dd147298b17c5354058f38ff0f907b9578a13f94484",
+      "bytes": 3195,
       "title": "Shelf Location",
       "description": "Aisle, bay and shelf code, readable across the room",
       "version": "1",
@@ -2595,8 +2595,8 @@
       ],
       "thumbnail": {
         "path": "previews/storage/shelf-location.png",
-        "sha256": "e125723f3192b82ae6d9079513590506b4dc48e3e10e9d872f26e3b735e57c35",
-        "bytes": 2601
+        "sha256": "bad82eaffdfb0418a6feaab78d539544843295cab44ae5c50a30c21f56c701eb",
+        "bytes": 2606
       }
     },
     {
@@ -2604,8 +2604,8 @@
       "id": "storage/shelf-sign-tall",
       "schema": "p1l-template/1",
       "path": "templates/storage/shelf-sign-tall.json",
-      "sha256": "493ea18f444e73f3c6551715c84c24ca30e2ca44888eff2ff0ae04b8a19a6471",
-      "bytes": 4959,
+      "sha256": "3402763eb9040bbb1f976c2e73fc090855ca649f928a10b5596590f5fbaadfa3",
+      "bytes": 5049,
       "title": "Shelf Sign Tall",
       "description": "Tall shelf sign with a big icon, name and location",
       "version": "1",
@@ -2627,8 +2627,8 @@
       ],
       "thumbnail": {
         "path": "previews/storage/shelf-sign-tall.png",
-        "sha256": "611169d264b9abac3ec83e11ff38e88c164590c658ca9f9c8c962f755800f95b",
-        "bytes": 5178
+        "sha256": "ac110196d5ad95c2448f6f63033b70a630fa1caccd2de5ffb9496c072da2411e",
+        "bytes": 5190
       }
     },
     {
@@ -2636,8 +2636,8 @@
       "id": "workshop/battery-pack",
       "schema": "p1l-template/1",
       "path": "templates/workshop/battery-pack.json",
-      "sha256": "568ef571d1e4628fcd67a9bca19a11a6fa70d869421bb97aa344961df26e41ae",
-      "bytes": 5631,
+      "sha256": "62cebdba41609e326f8b7d487dc12ccf2fa2a5ca01615dad95d92d78ac1b60f5",
+      "bytes": 5741,
       "title": "Battery Pack",
       "description": "Power-tool battery: big volts and Ah, pack number, date bought, owner",
       "version": "1",
@@ -2660,8 +2660,8 @@
       ],
       "thumbnail": {
         "path": "previews/workshop/battery-pack.png",
-        "sha256": "80c79808290095df140b1991f63b46733033a326fc9a4a77b2b74c044b6bb2c5",
-        "bytes": 3488
+        "sha256": "65ffbab2737a67f3d1ee9b5cbd59a2f774b41ddb3e3dd1c74c01519c40fb198d",
+        "bytes": 3498
       }
     },
     {
@@ -2703,8 +2703,8 @@
       "id": "workshop/project-box",
       "schema": "p1l-template/1",
       "path": "templates/workshop/project-box.json",
-      "sha256": "37cc18e75a90bea78810e6f737bde693af3640be5dd17b24d9b0b9f1fe829b21",
-      "bytes": 3883,
+      "sha256": "1c1c53779670d2c6493a4a78b42d727bbf6a234972703c4bfbaecd6dd813ee0f",
+      "bytes": 3993,
       "title": "Project Box",
       "description": "Job or project box with client or room, status and start date",
       "version": "1",
@@ -2727,8 +2727,8 @@
       ],
       "thumbnail": {
         "path": "previews/workshop/project-box.png",
-        "sha256": "ee8c390055a990d471afc8c88ecdf14fb17e8c27e551decf1e6298e14e9181f2",
-        "bytes": 3543
+        "sha256": "05c8469a192fc80ab38e64ae72322eb918947900584a3d2c18d2ac538ecdb1b4",
+        "bytes": 3558
       }
     },
     {
@@ -2769,7 +2769,7 @@
       "id": "workshop/tool-shadow",
       "schema": "p1l-template/1",
       "path": "templates/workshop/tool-shadow.json",
-      "sha256": "fac4bb18c2ff0bcbe2e9959c51ca9b66d749cc1a7bdba0ba9b31ec103ab0208f",
+      "sha256": "c2ead115dd2573167d366a9fc596161ea56226e9b3c0bd9f1becce0896fdb762",
       "bytes": 5395,
       "title": "Tool Spot",
       "description": "Marks where a tool lives on a pegboard or shelf",
@@ -2791,8 +2791,8 @@
       ],
       "thumbnail": {
         "path": "previews/workshop/tool-shadow.png",
-        "sha256": "b0999cf68769a6d393060dd3691f34e7dbd0fea230fc1d69c6fd402200932cdd",
-        "bytes": 2243
+        "sha256": "831897eac03d94b47d841cd3b389642ccef90b8d786b93c8bd0054fa9c44cccc",
+        "bytes": 2310
       }
     },
     {
@@ -2800,8 +2800,8 @@
       "id": "workshop/toolbox-inventory-tall",
       "schema": "p1l-template/1",
       "path": "templates/workshop/toolbox-inventory-tall.json",
-      "sha256": "a4802e5b50489e134ab7eb1a455ca02a6d0a3a44dbd0b7975f3ecb73da68550d",
-      "bytes": 20569,
+      "sha256": "54e013ab84c291372435d6499123d5d98b7a2503ae5a80fe739d547b8b70a430",
+      "bytes": 23265,
       "title": "Toolbox Inventory Tall",
       "description": "Tall toolbox lid checklist with owner and check date",
       "version": "1",
@@ -2822,8 +2822,8 @@
       ],
       "thumbnail": {
         "path": "previews/workshop/toolbox-inventory-tall.png",
-        "sha256": "d326bd7b3f86d99666c8de6f7a851db5906f72d9791b7fcc3c8d3974fc14316a",
-        "bytes": 6193
+        "sha256": "b342f210a061fa170659b2be33dabd66cc340d1e7f3b97ac404929b1c8826f6b",
+        "bytes": 6528
       }
     }
   ]

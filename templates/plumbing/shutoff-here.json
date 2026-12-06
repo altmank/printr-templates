@@ -71,43 +71,71 @@
   "elements": [
     {
       "id": "band",
-      "zone": "header",
-      "type": "rect",
-      "fill": "black"
-    },
-    {
-      "id": "band_row",
+      "name": "Header",
       "zone": "header",
       "type": "group",
       "stack": {
         "direction": "row",
-        "gap": 8,
-        "align": "center",
-        "justify": "center"
+        "gap": 10,
+        "align": "stretch"
       },
-      "padding": [
-        0,
-        12
-      ],
       "children": [
         {
           "id": "band_icon",
-          "w": 32,
-          "h": 32,
+          "name": "Icon block",
+          "w": 48,
           "type": "icon",
           "icon": "mdi:valve",
-          "color": "white"
+          "invert": true,
+          "radius": 6,
+          "padding": 7
         },
         {
-          "id": "band_text",
-          "h": 48,
-          "type": "text",
-          "text": "SHUTOFF HERE",
-          "size": 32,
-          "weight": 800,
-          "valign": "middle",
-          "letterSpacing": 2,
-          "color": "white"
+          "id": "band_title",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 0,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "band_text",
+              "grow": 1,
+              "type": "text",
+              "text": "SHUTOFF HERE",
+              "size": 34,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true,
+              "letterSpacing": 1,
+              "textBox": "cap"
+            },
+            {
+              "id": "band_rule_row",
+              "h": 4,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 0,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "band_rule",
+                  "w": 120,
+                  "h": 4,
+                  "type": "rect",
+                  "fill": "black"
+                }
+              ]
+            }
+          ]
         }
       ]
     },

@@ -71,49 +71,63 @@
   },
   "elements": [
     {
-      "id": "band_bg",
-      "zone": "band",
-      "type": "rect",
-      "fill": "black"
-    },
-    {
       "id": "band",
+      "name": "Hello pill",
       "zone": "band",
       "type": "group",
       "stack": {
         "direction": "row",
-        "gap": 12,
-        "align": "center"
+        "gap": 0,
+        "align": "stretch",
+        "justify": "center"
       },
-      "padding": [
-        0,
-        12
-      ],
       "children": [
         {
           "id": "wave",
-          "w": 36,
-          "h": 36,
+          "w": 52,
           "type": "icon",
           "icon": "mdi:hand-wave",
-          "color": "white"
+          "invert": true,
+          "radius": [
+            26,
+            0,
+            0,
+            26
+          ],
+          "padding": [
+            10,
+            4,
+            10,
+            14
+          ]
         },
         {
           "id": "greeting",
-          "h": 52,
-          "grow": 1,
+          "w": 140,
           "type": "text",
           "text": "{greeting|upper}",
-          "size": 36,
+          "size": 32,
           "weight": 900,
           "align": "left",
           "valign": "middle",
           "fit": "shrink",
-          "minSize": 24,
+          "minSize": 18,
           "maxLines": 1,
           "letterSpacing": 2,
           "textBox": "cap",
-          "color": "white"
+          "invert": true,
+          "radius": [
+            0,
+            26,
+            26,
+            0
+          ],
+          "padding": [
+            0,
+            18,
+            0,
+            4
+          ]
         }
       ]
     },
