@@ -1,0 +1,262 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "lab/peptide-vial",
+  "name": "Peptide Vial",
+  "description": "Tall vial label: peptide or blend, dose in units, amount per injection",
+  "tags": [
+    "peptide",
+    "vial",
+    "dose",
+    "injection",
+    "units",
+    "blend"
+  ],
+  "category": "lab",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "orientation": "landscape",
+    "margin": 12
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "peptide",
+      "label": "Peptide",
+      "type": "multiline",
+      "placeholder": "BPC-157 + TB-500",
+      "required": true,
+      "maxLength": 60,
+      "maxLines": 3,
+      "help": "One per line for blends",
+      "order": 1
+    },
+    {
+      "id": "dose",
+      "label": "Dose",
+      "type": "text",
+      "placeholder": "10",
+      "required": true,
+      "maxLength": 8,
+      "help": "What you draw on the syringe",
+      "order": 2
+    },
+    {
+      "id": "unit",
+      "label": "Dose unit",
+      "type": "choice",
+      "default": "units",
+      "allowCustom": true,
+      "order": 3,
+      "help": "Leave empty if you typed the unit in Dose",
+      "options": [
+        {
+          "value": "units",
+          "label": "units"
+        },
+        {
+          "value": "IU",
+          "label": "IU"
+        },
+        {
+          "value": "mL",
+          "label": "mL"
+        },
+        {
+          "value": "mg",
+          "label": "mg"
+        },
+        {
+          "value": "mcg",
+          "label": "mcg"
+        },
+        {
+          "value": "clicks",
+          "label": "clicks"
+        }
+      ]
+    },
+    {
+      "id": "per_dose",
+      "label": "Per injection",
+      "type": "multiline",
+      "placeholder": "250 mcg BPC · 250 mcg TB",
+      "maxLength": 80,
+      "maxLines": 3,
+      "help": "What that dose delivers, one per line for blends",
+      "order": 4
+    },
+    {
+      "id": "mix",
+      "label": "Reconstitution",
+      "type": "text",
+      "placeholder": "5 mg + 2 mL BAC",
+      "maxLength": 28,
+      "help": "Optional, hidden when empty",
+      "order": 5
+    },
+    {
+      "id": "mixed",
+      "label": "Date mixed",
+      "type": "date",
+      "help": "Optional, hidden when empty",
+      "order": 6
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "type": "group",
+      "zone": "body",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "peptide",
+          "type": "text",
+          "h": 88,
+          "text": "{peptide}",
+          "weight": 800,
+          "size": 34,
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 3,
+          "wrap": true,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "align": "left",
+          "valign": "top"
+        },
+        {
+          "id": "rule1",
+          "type": "rect",
+          "h": 4,
+          "fill": "black"
+        },
+        {
+          "id": "dose_row",
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 6,
+            "align": "end"
+          },
+          "children": [
+            {
+              "id": "dose",
+              "type": "text",
+              "grow": 1,
+              "text": "{dose}",
+              "font": "barlow-condensed",
+              "weight": 800,
+              "size": 150,
+              "fit": "fill",
+              "minSize": 48,
+              "maxSize": 150,
+              "maxLines": 1,
+              "align": "center",
+              "valign": "bottom",
+              "textBox": "cap"
+            },
+            {
+              "id": "unit",
+              "type": "text",
+              "w": 72,
+              "h": 28,
+              "text": "{unit}",
+              "weight": 700,
+              "size": 22,
+              "fit": "shrink",
+              "minSize": 15,
+              "maxLines": 1,
+              "transform": "upper",
+              "letterSpacing": 0.06,
+              "align": "left",
+              "valign": "bottom",
+              "hideIfEmpty": true
+            }
+          ],
+          "h": 112
+        },
+        {
+          "id": "rule2",
+          "type": "rect",
+          "h": 2,
+          "fill": "black"
+        },
+        {
+          "id": "per_label",
+          "type": "text",
+          "h": 18,
+          "text": "PER INJECTION",
+          "weight": 700,
+          "size": 18,
+          "letterSpacing": 0.06,
+          "align": "left",
+          "visibleIf": "per_dose"
+        },
+        {
+          "id": "per_dose",
+          "type": "text",
+          "h": 64,
+          "text": "{per_dose}",
+          "weight": 600,
+          "size": 26,
+          "fit": "shrink",
+          "minSize": 16,
+          "maxLines": 3,
+          "wrap": true,
+          "ellipsis": true,
+          "lineHeight": 1.1,
+          "align": "left",
+          "valign": "top",
+          "visibleIf": "per_dose"
+        },
+        {
+          "id": "mix",
+          "type": "text",
+          "h": 20,
+          "text": "{mix}",
+          "weight": 600,
+          "size": 18,
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "ellipsis": true,
+          "align": "left",
+          "visibleIf": "mix"
+        },
+        {
+          "id": "mixed",
+          "type": "text",
+          "h": 20,
+          "text": "MIXED {mixed|D MMM YY}",
+          "weight": 600,
+          "size": 18,
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "align": "left",
+          "visibleIf": "mixed"
+        },
+        {
+          "id": "spacer",
+          "type": "group",
+          "grow": 1,
+          "children": []
+        }
+      ]
+    }
+  ]
+}
