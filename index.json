@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T03:23:52.083Z",
+  "generated": "2026-12-06T03:43:55.558Z",
   "categories": [
     {
       "id": "basics",
@@ -756,6 +756,71 @@
         "path": "previews/basics/icon-label.png",
         "sha256": "0b9461427147a7a6761d8a6e53d51b3fc12670ce9505ad3a821ee159846524a8",
         "bytes": 2050
+      }
+    },
+    {
+      "kind": "template",
+      "id": "basics/pickup-days-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/basics/pickup-days-tall.json",
+      "sha256": "f0e4fb79e27115dfcd43801f0047f3223866c2569c6565c14d05d0d7e39941d5",
+      "bytes": 12925,
+      "title": "Pickup Days (tall)",
+      "description": "Tall bin collection card for the fridge or bin lid",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "basics",
+      "tags": [
+        "bins",
+        "trash",
+        "recycling",
+        "collection",
+        "pickup",
+        "garbage",
+        "reminder",
+        "fridge",
+        "tall"
+      ],
+      "sizes": [
+        "50x80"
+      ],
+      "thumbnail": {
+        "path": "previews/basics/pickup-days-tall.png",
+        "sha256": "2f6f34d583a4ef7c4c578d1134417f50067b42092e1ec796ebcbb7112fa964e5",
+        "bytes": 6926
+      }
+    },
+    {
+      "kind": "template",
+      "id": "basics/pickup-days",
+      "schema": "p1l-template/1",
+      "path": "templates/basics/pickup-days.json",
+      "sha256": "d798c062121da8ec0595d26cb5e72ee1940ac628dabf63216f6101ca3a6bec7a",
+      "bytes": 11198,
+      "title": "Pickup Days",
+      "description": "Bin collection days: trash, recycling, yard waste, bulk",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "basics",
+      "tags": [
+        "bins",
+        "trash",
+        "recycling",
+        "collection",
+        "pickup",
+        "garbage",
+        "reminder",
+        "fridge",
+        "household"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/basics/pickup-days.png",
+        "sha256": "a381678464c42c3ebe99c02748f70337019204a78d5cb1669a7cad835c3739a6",
+        "bytes": 3959
       }
     },
     {
