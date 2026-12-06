@@ -1,0 +1,253 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "workshop/tool-owner",
+  "name": "Tool Owner Tag",
+  "description": "Property-of tag for tools, with a QR that calls you",
+  "tags": [
+    "workshop",
+    "tool",
+    "owner",
+    "property",
+    "loan",
+    "qr",
+    "name",
+    "phone",
+    "ownership"
+  ],
+  "category": "workshop",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/qr-right",
+  "zones": [
+    {
+      "id": "wide",
+      "name": "Wide (no phone)",
+      "x": 12,
+      "y": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  ],
+  "fields": [
+    {
+      "id": "owner",
+      "label": "Owner",
+      "placeholder": "Jane Doe",
+      "required": true,
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "phone",
+      "label": "Phone",
+      "help": "The QR code calls this number",
+      "placeholder": "555-0100",
+      "type": "text",
+      "maxLength": 18
+    },
+    {
+      "id": "tool",
+      "label": "Tool",
+      "placeholder": "Makita DHP482",
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "id",
+      "label": "Tool no.",
+      "placeholder": "T-014",
+      "type": "text",
+      "maxLength": 10
+    }
+  ],
+  "defaults": {
+    "font": "barlow-condensed"
+  },
+  "elements": [
+    {
+      "id": "card",
+      "visibleIf": "phone|id",
+      "zone": "main",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "kicker",
+          "type": "text",
+          "text": "PROPERTY OF",
+          "font": "barlow-condensed",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "letterSpacing": 1
+        },
+        {
+          "id": "owner",
+          "grow": 1,
+          "type": "text",
+          "text": "{owner}",
+          "font": "barlow-condensed",
+          "size": 72,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 28,
+          "maxSize": 72,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "phone",
+          "type": "text",
+          "text": "{phone}",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "tool",
+          "type": "text",
+          "text": "{tool}",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "visibleIf": "phone|id",
+      "zone": "side",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "qr_tel",
+          "visibleIf": "phone",
+          "h": 128,
+          "type": "qr",
+          "data": "tel:{phone}",
+          "ecc": "M",
+          "quietZone": 1
+        },
+        {
+          "id": "qr_id",
+          "visibleIf": "!phone&id",
+          "h": 128,
+          "type": "qr",
+          "data": "{id}",
+          "ecc": "M",
+          "quietZone": 1
+        },
+        {
+          "id": "caption",
+          "type": "text",
+          "text": "{id}",
+          "font": "jetbrains-mono",
+          "size": 18,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    },
+    {
+      "id": "card_wide",
+      "visibleIf": "!phone&!id",
+      "zone": "wide",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "kicker_w",
+          "type": "text",
+          "text": "PROPERTY OF",
+          "font": "barlow-condensed",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "letterSpacing": 1
+        },
+        {
+          "id": "owner_w",
+          "h": 128,
+          "type": "text",
+          "text": "{owner}",
+          "font": "barlow-condensed",
+          "size": 96,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "tool_w",
+          "type": "text",
+          "text": "{tool}",
+          "font": "barlow-condensed",
+          "size": 28,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

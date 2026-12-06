@@ -1,0 +1,277 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "shipping/shipping-label-tall",
+  "name": "Shipping Label Tall",
+  "description": "Tall parcel label with recipient, service and barcode",
+  "tags": [
+    "shipping",
+    "parcel",
+    "address",
+    "post",
+    "barcode",
+    "courier",
+    "mail"
+  ],
+  "category": "shipping",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "50x80",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "zones": [
+    {
+      "id": "from",
+      "name": "From",
+      "x": 12,
+      "y": 12,
+      "h": "18%",
+      "right": 12
+    },
+    {
+      "id": "to",
+      "name": "Ship to",
+      "x": 12,
+      "y": "22.5%",
+      "right": 12,
+      "bottom": 12
+    }
+  ],
+  "fields": [
+    {
+      "id": "to_name",
+      "label": "Recipient",
+      "placeholder": "Jane Doe",
+      "required": true,
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "to_address",
+      "label": "Address",
+      "placeholder": "123 Example St\nSpringfield",
+      "required": true,
+      "type": "multiline",
+      "maxLength": 120,
+      "maxLines": 4
+    },
+    {
+      "id": "from",
+      "label": "From",
+      "placeholder": "Kiln Lane Ceramics\n123 Example St",
+      "required": true,
+      "type": "multiline",
+      "maxLength": 90,
+      "maxLines": 3
+    },
+    {
+      "id": "service",
+      "label": "Service",
+      "placeholder": "Tracked 48 · 1.2 kg",
+      "type": "text",
+      "maxLength": 26
+    },
+    {
+      "id": "tracking",
+      "label": "Tracking no.",
+      "help": "Printed as a barcode; digits-only numbers scan best",
+      "placeholder": "9400111899223857604315",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "fragile",
+      "label": "Fragile",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "from_rule",
+      "zone": "from",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 3,
+      "sides": [
+        "bottom"
+      ]
+    },
+    {
+      "id": "from_block",
+      "zone": "from",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch"
+      },
+      "padding": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "children": [
+        {
+          "id": "from_kicker",
+          "h": 20,
+          "type": "text",
+          "text": "FROM",
+          "size": 18,
+          "weight": 700,
+          "valign": "top",
+          "letterSpacing": 1
+        },
+        {
+          "id": "from_text",
+          "grow": 1,
+          "type": "text",
+          "text": "{from}",
+          "size": 24,
+          "weight": 600,
+          "valign": "top",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 15,
+          "maxLines": 3,
+          "ellipsis": true,
+          "lineHeight": 1.05
+        }
+      ]
+    },
+    {
+      "id": "to_block",
+      "zone": "to",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "to_head",
+          "h": 32,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "to_kicker",
+              "grow": 1,
+              "type": "text",
+              "text": "SHIP TO",
+              "size": 18,
+              "weight": 800,
+              "valign": "middle",
+              "letterSpacing": 1
+            },
+            {
+              "id": "fragile_icon",
+              "visibleIf": "fragile",
+              "w": 32,
+              "h": 32,
+              "type": "icon",
+              "icon": "mdi:glass-fragile"
+            },
+            {
+              "id": "fragile_pill",
+              "visibleIf": "fragile",
+              "w": 120,
+              "h": 32,
+              "type": "text",
+              "text": "FRAGILE",
+              "size": 20,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "letterSpacing": 1,
+              "invert": true,
+              "radius": "pill",
+              "padding": [
+                0,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "to_name",
+          "h": 64,
+          "type": "text",
+          "text": "{to_name}",
+          "size": 56,
+          "weight": 800,
+          "valign": "top",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 28,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.05
+        },
+        {
+          "id": "to_address",
+          "grow": 1,
+          "type": "text",
+          "text": "{to_address}",
+          "size": 40,
+          "weight": 600,
+          "valign": "top",
+          "fit": "fill",
+          "wrap": false,
+          "minSize": 20,
+          "maxSize": 44,
+          "maxLines": 4,
+          "ellipsis": true,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "service",
+          "h": 36,
+          "type": "text",
+          "text": "{service|upper}",
+          "size": 32,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 20,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "tracking_rule",
+          "visibleIf": "tracking",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "tracking",
+          "visibleIf": "tracking",
+          "h": 88,
+          "type": "barcode",
+          "format": "code128",
+          "data": "{tracking}",
+          "showText": true,
+          "textFont": "jetbrains-mono",
+          "textSize": 24
+        }
+      ]
+    }
+  ]
+}

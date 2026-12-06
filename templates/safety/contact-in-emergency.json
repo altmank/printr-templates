@@ -1,0 +1,146 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "safety/contact-in-emergency",
+  "name": "Emergency Contact",
+  "description": "Who to call in an emergency, for machines and rooms",
+  "tags": [
+    "safety",
+    "emergency",
+    "contact",
+    "phone",
+    "machine",
+    "ice"
+  ],
+  "category": "safety",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body",
+  "zones": [
+    {
+      "id": "header",
+      "x": 0,
+      "y": 8,
+      "h": 40,
+      "right": 0
+    },
+    {
+      "id": "body",
+      "y": 56,
+      "h": 172
+    }
+  ],
+  "fields": [
+    {
+      "id": "phone",
+      "label": "Phone",
+      "placeholder": "555-0100",
+      "required": true,
+      "type": "text",
+      "maxLength": 20
+    },
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "Jane Doe",
+      "required": true,
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "role",
+      "label": "Role",
+      "placeholder": "Workshop supervisor",
+      "type": "text",
+      "maxLength": 40
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "band",
+      "zone": "header",
+      "type": "text",
+      "text": "IN AN EMERGENCY CALL",
+      "size": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "maxLines": 1,
+      "letterSpacing": 1,
+      "invert": true,
+      "padding": [
+        0,
+        12
+      ]
+    },
+    {
+      "id": "body",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "name",
+          "h": 48,
+          "type": "text",
+          "text": "{name}",
+          "size": 44,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 20,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "role",
+          "h": 28,
+          "type": "text",
+          "text": "{role}",
+          "size": 24,
+          "weight": 600,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "phone",
+          "h": 72,
+          "type": "text",
+          "text": "{phone}",
+          "size": 72,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 28,
+          "maxSize": 72,
+          "maxLines": 1,
+          "letterSpacing": -1
+        }
+      ]
+    }
+  ]
+}

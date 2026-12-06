@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T03:16:42.661Z",
+  "generated": "2026-12-06T03:23:52.083Z",
   "categories": [
     {
       "id": "basics",
@@ -350,6 +350,18 @@
       "bytes": 5495,
       "title": "Kicker + Value",
       "description": "A small tracked-caps kicker over a bold value, for specs and short facts; the kicker hides when empty.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "text/owner-line",
+      "schema": "p1l-component/1",
+      "path": "components/text/owner-line.json",
+      "sha256": "6b46691bab7aedf83567cc6a19f0f219de0ad574d3ad498f72efae7510890f95",
+      "bytes": 2821,
+      "title": "Owner Line",
+      "description": "PROPERTY OF kicker over the owner's name, with an optional phone number at the right.",
       "version": "1",
       "license": "CC0-1.0"
     },
@@ -1609,6 +1621,39 @@
     },
     {
       "kind": "template",
+      "id": "plumbing/boiler-service",
+      "schema": "p1l-template/1",
+      "path": "templates/plumbing/boiler-service.json",
+      "sha256": "61799a9db8e42314d73d63620b72d6989864a4f27d8258ca492830d89b25a02d",
+      "bytes": 5995,
+      "title": "Boiler Service",
+      "description": "Boiler service record: next due date, engineer, phone and Gas Safe no.",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "plumbing",
+      "tags": [
+        "plumbing",
+        "boiler",
+        "service",
+        "gas safe",
+        "heating",
+        "annual",
+        "engineer",
+        "reminder",
+        "maintenance"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/plumbing/boiler-service.png",
+        "sha256": "96b652abd92c6f53112c8af1530d88ba389ef831e6e1a22471c1b7043db8f547",
+        "bytes": 3709
+      }
+    },
+    {
+      "kind": "template",
       "id": "plumbing/pipe-flow",
       "schema": "p1l-template/1",
       "path": "templates/plumbing/pipe-flow.json",
@@ -1896,6 +1941,36 @@
     },
     {
       "kind": "template",
+      "id": "safety/contact-in-emergency",
+      "schema": "p1l-template/1",
+      "path": "templates/safety/contact-in-emergency.json",
+      "sha256": "f914ac5e9f59c0668e82c2f761beaa212bfdf4768e4d54a9a3b3eb2691cf40e9",
+      "bytes": 2858,
+      "title": "Emergency Contact",
+      "description": "Who to call in an emergency, for machines and rooms",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "safety",
+      "tags": [
+        "safety",
+        "emergency",
+        "contact",
+        "phone",
+        "machine",
+        "ice"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/safety/contact-in-emergency.png",
+        "sha256": "c433c503a30fec57603c2ddee77b779ffe7dfd13a5014e41a83b0beda374dc4f",
+        "bytes": 2895
+      }
+    },
+    {
+      "kind": "template",
       "id": "safety/do-not-use",
       "schema": "p1l-template/1",
       "path": "templates/safety/do-not-use.json",
@@ -2140,6 +2215,98 @@
         "path": "previews/shipping/open-first.png",
         "sha256": "112885dce37077173964bd3e59157ede3b00beea3ba6d1eec26b50e02852b0c3",
         "bytes": 2828
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/return-address",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/return-address.json",
+      "sha256": "bc512cbc7009292b53fad02199e42f404a69baf91558a30883f7d88cab26d4bd",
+      "bytes": 3394,
+      "title": "Return Address",
+      "description": "Small return-address sticker for parcels and envelopes",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "shipping",
+        "address",
+        "return",
+        "post",
+        "envelope",
+        "mail"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/return-address.png",
+        "sha256": "6267e98d7a5997572a539b410a088672719fc23fce289550d972daa5db6b9c38",
+        "bytes": 3510
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/return-label-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/return-label-tall.json",
+      "sha256": "b97fa9478018d63c74e26c0be54606c79ecce1f836199295c35dc2c31c9785d4",
+      "bytes": 7507,
+      "title": "Return Label Tall",
+      "description": "Tall return parcel label with address and RMA barcode",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "shipping",
+        "return",
+        "rma",
+        "parcel",
+        "barcode",
+        "returns",
+        "mail"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/return-label-tall.png",
+        "sha256": "83267bc504a37ad6c597ac80510917467c46e794646d5778605eb698eafb27e5",
+        "bytes": 5780
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/shipping-label-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/shipping-label-tall.json",
+      "sha256": "38be3fc3bbd914c1e44f883010c82ec0af4ffe30ed8ec89d3cfa5192230d948f",
+      "bytes": 5989,
+      "title": "Shipping Label Tall",
+      "description": "Tall parcel label with recipient, service and barcode",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "shipping",
+        "parcel",
+        "address",
+        "post",
+        "barcode",
+        "courier",
+        "mail"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/shipping-label-tall.png",
+        "sha256": "a9fc6103d100ad1242f7271990bc0cbf8dc76de224c5d35d670e2a3ea6e6727d",
+        "bytes": 5369
       }
     },
     {
@@ -2468,6 +2635,39 @@
         "path": "previews/workshop/project-box.png",
         "sha256": "ee8c390055a990d471afc8c88ecdf14fb17e8c27e551decf1e6298e14e9181f2",
         "bytes": 3543
+      }
+    },
+    {
+      "kind": "template",
+      "id": "workshop/tool-owner",
+      "schema": "p1l-template/1",
+      "path": "templates/workshop/tool-owner.json",
+      "sha256": "0635d5e5efc0bb6f133eaf3196ded4eadc047cb995385bde9aaae5d84fd92825",
+      "bytes": 5497,
+      "title": "Tool Owner Tag",
+      "description": "Property-of tag for tools, with a QR that calls you",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "workshop",
+      "tags": [
+        "workshop",
+        "tool",
+        "owner",
+        "property",
+        "loan",
+        "qr",
+        "name",
+        "phone",
+        "ownership"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/workshop/tool-owner.png",
+        "sha256": "04bfcaa16c6cf15dfb9ce18d594f6a38ab87907552781cae2cad655ca728cf9f",
+        "bytes": 2497
       }
     },
     {

@@ -1,0 +1,259 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "plumbing/boiler-service",
+  "name": "Boiler Service",
+  "description": "Boiler service record: next due date, engineer, phone and Gas Safe no.",
+  "tags": [
+    "plumbing",
+    "boiler",
+    "service",
+    "gas safe",
+    "heating",
+    "annual",
+    "engineer",
+    "reminder",
+    "maintenance"
+  ],
+  "category": "plumbing",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "last",
+      "label": "Last service",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "months",
+      "label": "Service every",
+      "required": true,
+      "type": "number",
+      "min": 1,
+      "max": 36,
+      "step": 1,
+      "unit": "months"
+    },
+    {
+      "id": "engineer",
+      "label": "Engineer",
+      "placeholder": "A. Patel Heating",
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "phone",
+      "label": "Phone",
+      "placeholder": "555-0100",
+      "type": "text",
+      "maxLength": 14
+    },
+    {
+      "id": "reg_scheme",
+      "label": "Register",
+      "type": "choice",
+      "options": [
+        "Gas Safe",
+        "OFTEC",
+        "HETAS"
+      ],
+      "default": "Gas Safe",
+      "allowCustom": true,
+      "maxLength": 10
+    },
+    {
+      "id": "reg_no",
+      "label": "Reg. no.",
+      "placeholder": "548213",
+      "type": "text",
+      "maxLength": 10
+    }
+  ],
+  "defaults": {
+    "font": "barlow-condensed"
+  },
+  "elements": [
+    {
+      "id": "main",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "start"
+      },
+      "children": [
+        {
+          "id": "kicker_row",
+          "h": 32,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "boiler",
+              "w": 32,
+              "h": 32,
+              "type": "icon",
+              "icon": "mdi:water-boiler"
+            },
+            {
+              "id": "kicker",
+              "grow": 1,
+              "type": "text",
+              "text": "NEXT SERVICE DUE",
+              "size": 22,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "letterSpacing": 1
+            }
+          ]
+        },
+        {
+          "id": "due",
+          "grow": 1,
+          "type": "text",
+          "text": "{last|add:{months}m|D MMM YYYY}",
+          "size": 96,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 32,
+          "maxSize": 112,
+          "maxLines": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "rule",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "who",
+          "visibleIf": "engineer|phone",
+          "h": 28,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "engineer",
+              "grow": 1,
+              "type": "text",
+              "text": "{engineer}",
+              "size": 26,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true,
+              "hideIfEmpty": false
+            },
+            {
+              "id": "phone",
+              "type": "text",
+              "text": "{phone}",
+              "size": 26,
+              "weight": 700,
+              "align": "right",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            }
+          ]
+        },
+        {
+          "id": "facts",
+          "h": 28,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "last_k",
+              "type": "text",
+              "text": "LAST",
+              "size": 18,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "letterSpacing": 1
+            },
+            {
+              "id": "last",
+              "grow": 1,
+              "type": "text",
+              "text": "{last|D MMM YYYY}",
+              "size": 26,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            },
+            {
+              "id": "reg_k",
+              "visibleIf": "reg_no",
+              "type": "text",
+              "text": "{reg_scheme|upper}",
+              "size": 18,
+              "weight": 700,
+              "align": "right",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 15,
+              "maxLines": 1,
+              "letterSpacing": 1
+            },
+            {
+              "id": "reg_no",
+              "type": "text",
+              "text": "{reg_no}",
+              "font": "jetbrains-mono",
+              "size": 24,
+              "weight": 700,
+              "align": "right",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

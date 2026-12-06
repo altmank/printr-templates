@@ -22,7 +22,7 @@ pnpm --dir app/core registry build <path-to-this-repo>
 
 Rules:
 - Templates are blank: no samples, and no filled-in defaults for text, number or date fields.
-- No fields that collect personal data (address, phone, email…).
+- Fields may ask for contact details (name, address, phone), but any example text must be obvious dummy data: "Jane Doe", "123 Example St, Springfield", 555-0100–0199, example.com emails.
 - `meta.author` (your GitHub login), `meta.license: "CC0-1.0"` and `meta.version` are required.
 
 ## Licences
