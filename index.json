@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T03:43:55.558Z",
+  "generated": "2026-12-06T03:48:07.872Z",
   "categories": [
     {
       "id": "basics",
@@ -763,8 +763,8 @@
       "id": "basics/pickup-days-tall",
       "schema": "p1l-template/1",
       "path": "templates/basics/pickup-days-tall.json",
-      "sha256": "f0e4fb79e27115dfcd43801f0047f3223866c2569c6565c14d05d0d7e39941d5",
-      "bytes": 12925,
+      "sha256": "05ef6894d4cb0c71aa3d205f6e2c94697f8dd8793f1d9994d547c1dc19b1c5c5",
+      "bytes": 13766,
       "title": "Pickup Days (tall)",
       "description": "Tall bin collection card for the fridge or bin lid",
       "version": "1",
@@ -786,8 +786,8 @@
       ],
       "thumbnail": {
         "path": "previews/basics/pickup-days-tall.png",
-        "sha256": "2f6f34d583a4ef7c4c578d1134417f50067b42092e1ec796ebcbb7112fa964e5",
-        "bytes": 6926
+        "sha256": "16549b0187ba7835420b4d28c09cf608c632f4982f09096706664bf0f2a9e40c",
+        "bytes": 7154
       }
     },
     {
@@ -795,8 +795,8 @@
       "id": "basics/pickup-days",
       "schema": "p1l-template/1",
       "path": "templates/basics/pickup-days.json",
-      "sha256": "d798c062121da8ec0595d26cb5e72ee1940ac628dabf63216f6101ca3a6bec7a",
-      "bytes": 11198,
+      "sha256": "f3ac6814f4508f165779a6485ddbaf2518b9a3389d98f18710894790ddfc78c7",
+      "bytes": 12038,
       "title": "Pickup Days",
       "description": "Bin collection days: trash, recycling, yard waste, bulk",
       "version": "1",
@@ -819,8 +819,8 @@
       ],
       "thumbnail": {
         "path": "previews/basics/pickup-days.png",
-        "sha256": "a381678464c42c3ebe99c02748f70337019204a78d5cb1669a7cad835c3739a6",
-        "bytes": 3959
+        "sha256": "b8f9ab48dcd253550810c2e66e7de9bb673438d6de446f29f61c9c19b528e413",
+        "bytes": 4220
       }
     },
     {

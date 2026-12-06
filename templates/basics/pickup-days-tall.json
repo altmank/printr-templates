@@ -42,8 +42,40 @@
   ],
   "fields": [
     {
-      "id": "trash",
-      "label": "Trash day",
+      "id": "title",
+      "label": "Title",
+      "help": "Pick one or type your own",
+      "order": 0,
+      "type": "choice",
+      "options": [
+        {
+          "value": "GARBAGE PICKUP",
+          "label": "GARBAGE PICKUP"
+        },
+        {
+          "value": "PICKUP DAYS",
+          "label": "PICKUP DAYS"
+        },
+        {
+          "value": "BIN DAYS",
+          "label": "BIN DAYS"
+        },
+        {
+          "value": "TRASH PICKUP",
+          "label": "TRASH PICKUP"
+        },
+        {
+          "value": "COLLECTION DAYS",
+          "label": "COLLECTION DAYS"
+        }
+      ],
+      "default": "GARBAGE PICKUP",
+      "allowCustom": true,
+      "maxLength": 24
+    },
+    {
+      "id": "garbage",
+      "label": "Garbage day",
       "help": "Pick a day or type your own, e.g. Every other WED. Leave empty to hide the row.",
       "order": 1,
       "type": "choice",
@@ -270,16 +302,23 @@
       "id": "band",
       "zone": "header",
       "type": "text",
-      "text": "PICKUP\nDAYS",
+      "text": "{title}",
       "size": 36,
       "weight": 900,
       "align": "center",
       "valign": "middle",
-      "fit": "none",
+      "fit": "shrink",
       "wrap": true,
+      "minSize": 24,
+      "maxLines": 2,
       "lineHeight": 1,
       "letterSpacing": 0.08,
-      "invert": true
+      "transform": "upper",
+      "invert": true,
+      "padding": [
+        0,
+        12
+      ]
     },
     {
       "id": "rows",
@@ -293,8 +332,8 @@
       },
       "children": [
         {
-          "id": "row_trash",
-          "visibleIf": "trash",
+          "id": "row_garbage",
+          "visibleIf": "garbage",
           "grow": 1,
           "type": "group",
           "stack": {
@@ -304,7 +343,7 @@
           },
           "children": [
             {
-              "id": "icon_trash",
+              "id": "icon_garbage",
               "w": 64,
               "h": 64,
               "type": "icon",
@@ -312,7 +351,7 @@
               "strokeWidth": 2
             },
             {
-              "id": "col_trash",
+              "id": "col_garbage",
               "grow": 1,
               "type": "group",
               "stack": {
@@ -322,9 +361,9 @@
               },
               "children": [
                 {
-                  "id": "name_trash",
+                  "id": "name_garbage",
                   "type": "text",
-                  "text": "Trash",
+                  "text": "Garbage",
                   "size": 24,
                   "weight": 700,
                   "align": "left",
@@ -335,10 +374,10 @@
                   "transform": "upper"
                 },
                 {
-                  "id": "day_trash",
+                  "id": "day_garbage",
                   "h": 72,
                   "type": "text",
-                  "text": "{trash}",
+                  "text": "{garbage}",
                   "font": "barlow-condensed",
                   "size": 72,
                   "weight": 800,
