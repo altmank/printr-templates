@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T16:10:12.660Z",
+  "generated": "2026-12-06T16:12:53.557Z",
   "categories": [
     {
       "id": "basics",
@@ -1839,6 +1839,35 @@
         "path": "previews/plumbing/valve-tag.png",
         "sha256": "efeefb682f88239a50d924ee271cb1cf0514b3456a7ececcb0de2d90578c21ba",
         "bytes": 2721
+      }
+    },
+    {
+      "kind": "template",
+      "id": "plumbing/water-heater-service",
+      "schema": "p1l-template/1",
+      "path": "templates/plumbing/water-heater-service.json",
+      "sha256": "3d99993675ff9d79700aee33af6ad7e1f76e94c0979654a80e36d56803d12508",
+      "bytes": 12391,
+      "title": "Water Heater Service",
+      "description": "Tall 6-month service log for a water heater: tick each date as it's done",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "plumbing",
+      "tags": [
+        "water heater",
+        "service",
+        "maintenance",
+        "log",
+        "interval",
+        "plumbing"
+      ],
+      "sizes": [
+        "30x50"
+      ],
+      "thumbnail": {
+        "path": "previews/plumbing/water-heater-service.png",
+        "sha256": "c6d5ef6d05adbee88e27475c3807329839672ace64653ba20650800b1a368a73",
+        "bytes": 6129
       }
     },
     {
