@@ -3,7 +3,7 @@
   "schema": "p1l-template/1",
   "id": "lab/peptide-vial",
   "name": "Peptide Vial",
-  "description": "Tall vial label: up to 3 peptides with mg per vial, BAC water and dose in units; works out the amount per injection (U-100 syringe)",
+  "description": "Tall vial label: your name for the vial, up to 5 peptides with mg per vial, BAC water and dose in units; lists the amount of each per injection (U-100 syringe)",
   "tags": [
     "peptide",
     "vial",
@@ -18,7 +18,7 @@
   "category": "lab",
   "meta": {
     "license": "CC0-1.0",
-    "version": "3",
+    "version": "4",
     "author": "altmank"
   },
   "media": {
@@ -29,41 +29,49 @@
   "layout": "layouts/full",
   "fields": [
     {
+      "id": "name",
+      "label": "Vial name",
+      "type": "text",
+      "order": 1,
+      "required": true,
+      "maxLength": 40,
+      "placeholder": "Wolverine blend",
+      "default": "Wolverine blend",
+      "help": "Your name for the vial, printed as the title"
+    },
+    {
       "id": "p1",
       "label": "Peptide 1",
       "type": "text",
-      "maxLength": 20,
-      "order": 1,
+      "order": 2,
+      "maxLength": 24,
       "required": true,
-      "placeholder": "BPC-157",
       "default": "BPC-157"
     },
     {
       "id": "mg1",
       "label": "Peptide 1 in vial",
       "type": "number",
-      "order": 2,
+      "order": 3,
       "unit": "mg",
       "min": 0,
       "step": 0.5,
-      "default": 5,
-      "required": true
+      "default": 5
     },
     {
       "id": "p2",
       "label": "Peptide 2",
       "type": "text",
-      "maxLength": 20,
-      "order": 3,
-      "placeholder": "TB-500",
-      "default": "TB-500",
-      "help": "Optional, for blends"
+      "order": 4,
+      "maxLength": 24,
+      "help": "Optional",
+      "default": "TB-500"
     },
     {
       "id": "mg2",
       "label": "Peptide 2 in vial",
       "type": "number",
-      "order": 4,
+      "order": 5,
       "unit": "mg",
       "min": 0,
       "step": 0.5,
@@ -73,15 +81,49 @@
       "id": "p3",
       "label": "Peptide 3",
       "type": "text",
-      "maxLength": 20,
-      "order": 5,
+      "order": 6,
+      "maxLength": 24,
       "help": "Optional"
     },
     {
       "id": "mg3",
       "label": "Peptide 3 in vial",
       "type": "number",
-      "order": 6,
+      "order": 7,
+      "unit": "mg",
+      "min": 0,
+      "step": 0.5
+    },
+    {
+      "id": "p4",
+      "label": "Peptide 4",
+      "type": "text",
+      "order": 8,
+      "maxLength": 24,
+      "help": "Optional"
+    },
+    {
+      "id": "mg4",
+      "label": "Peptide 4 in vial",
+      "type": "number",
+      "order": 9,
+      "unit": "mg",
+      "min": 0,
+      "step": 0.5
+    },
+    {
+      "id": "p5",
+      "label": "Peptide 5",
+      "type": "text",
+      "order": 10,
+      "maxLength": 24,
+      "help": "Optional"
+    },
+    {
+      "id": "mg5",
+      "label": "Peptide 5 in vial",
+      "type": "number",
+      "order": 11,
       "unit": "mg",
       "min": 0,
       "step": 0.5
@@ -90,7 +132,7 @@
       "id": "bac",
       "label": "BAC water",
       "type": "number",
-      "order": 7,
+      "order": 20,
       "unit": "mL",
       "min": 0,
       "step": 0.5,
@@ -101,7 +143,7 @@
       "id": "dose",
       "label": "Dose",
       "type": "number",
-      "order": 8,
+      "order": 21,
       "unit": "units",
       "min": 0,
       "step": 1,
@@ -114,7 +156,7 @@
       "label": "Date mixed",
       "type": "date",
       "help": "Optional, hidden when empty",
-      "order": 9
+      "order": 22
     }
   ],
   "defaults": {
@@ -127,64 +169,25 @@
       "zone": "body",
       "stack": {
         "direction": "column",
-        "gap": 4,
+        "gap": 3,
         "align": "stretch"
       },
       "children": [
         {
-          "id": "names",
-          "type": "group",
-          "stack": {
-            "direction": "column",
-            "gap": 2,
-            "align": "stretch"
-          },
-          "children": [
-            {
-              "id": "name1",
-              "type": "text",
-              "text": "{p1}",
-              "h": 28,
-              "weight": 800,
-              "size": 28,
-              "fit": "shrink",
-              "minSize": 14,
-              "maxLines": 1,
-              "ellipsis": true,
-              "align": "left",
-              "valign": "top"
-            },
-            {
-              "id": "name2",
-              "type": "text",
-              "text": "+ {p2}",
-              "h": 28,
-              "weight": 800,
-              "size": 28,
-              "fit": "shrink",
-              "minSize": 14,
-              "maxLines": 1,
-              "ellipsis": true,
-              "align": "left",
-              "valign": "top",
-              "visibleIf": "p2"
-            },
-            {
-              "id": "name3",
-              "type": "text",
-              "text": "+ {p3}",
-              "h": 28,
-              "weight": 800,
-              "size": 28,
-              "fit": "shrink",
-              "minSize": 14,
-              "maxLines": 1,
-              "ellipsis": true,
-              "align": "left",
-              "valign": "top",
-              "visibleIf": "p3"
-            }
-          ]
+          "id": "title",
+          "type": "text",
+          "text": "{name}",
+          "align": "left",
+          "h": 58,
+          "weight": 800,
+          "size": 28,
+          "fit": "shrink",
+          "minSize": 14,
+          "maxLines": 2,
+          "wrap": true,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "valign": "top"
         },
         {
           "id": "rule1",
@@ -195,7 +198,7 @@
         {
           "id": "dose_row",
           "type": "group",
-          "h": 70,
+          "h": 64,
           "stack": {
             "direction": "row",
             "gap": 6,
@@ -210,10 +213,10 @@
               "grow": 1,
               "font": "barlow-condensed",
               "weight": 800,
-              "size": 100,
+              "size": 92,
               "fit": "fill",
-              "minSize": 34,
-              "maxSize": 100,
+              "minSize": 30,
+              "maxSize": 92,
               "maxLines": 1,
               "valign": "bottom",
               "textBox": "cap"
@@ -243,9 +246,9 @@
           "type": "text",
           "text": "PER INJECTION",
           "align": "left",
-          "h": 18,
+          "h": 16,
           "weight": 700,
-          "size": 16,
+          "size": 15,
           "letterSpacing": 0.06,
           "visibleIf": "dose&bac&mg1"
         },
@@ -254,11 +257,11 @@
           "type": "text",
           "text": "{=dose / 100 / bac * mg1 * 1000|fixed:0} mcg {p1}",
           "align": "left",
-          "h": 22,
+          "h": 19,
           "weight": 600,
-          "size": 20,
+          "size": 18,
           "fit": "shrink",
-          "minSize": 13,
+          "minSize": 11,
           "maxLines": 1,
           "ellipsis": true,
           "visibleIf": "dose&bac&mg1"
@@ -268,11 +271,11 @@
           "type": "text",
           "text": "{=dose / 100 / bac * mg2 * 1000|fixed:0} mcg {p2}",
           "align": "left",
-          "h": 22,
+          "h": 19,
           "weight": 600,
-          "size": 20,
+          "size": 18,
           "fit": "shrink",
-          "minSize": 13,
+          "minSize": 11,
           "maxLines": 1,
           "ellipsis": true,
           "visibleIf": "dose&bac&mg2"
@@ -282,14 +285,42 @@
           "type": "text",
           "text": "{=dose / 100 / bac * mg3 * 1000|fixed:0} mcg {p3}",
           "align": "left",
-          "h": 22,
+          "h": 19,
           "weight": 600,
-          "size": 20,
+          "size": 18,
           "fit": "shrink",
-          "minSize": 13,
+          "minSize": 11,
           "maxLines": 1,
           "ellipsis": true,
           "visibleIf": "dose&bac&mg3"
+        },
+        {
+          "id": "l4",
+          "type": "text",
+          "text": "{=dose / 100 / bac * mg4 * 1000|fixed:0} mcg {p4}",
+          "align": "left",
+          "h": 19,
+          "weight": 600,
+          "size": 18,
+          "fit": "shrink",
+          "minSize": 11,
+          "maxLines": 1,
+          "ellipsis": true,
+          "visibleIf": "dose&bac&mg4"
+        },
+        {
+          "id": "l5",
+          "type": "text",
+          "text": "{=dose / 100 / bac * mg5 * 1000|fixed:0} mcg {p5}",
+          "align": "left",
+          "h": 19,
+          "weight": 600,
+          "size": 18,
+          "fit": "shrink",
+          "minSize": 11,
+          "maxLines": 1,
+          "ellipsis": true,
+          "visibleIf": "dose&bac&mg5"
         },
         {
           "id": "spacer",
@@ -300,13 +331,13 @@
         {
           "id": "mix",
           "type": "text",
-          "text": "{mg1}{mg2|pre: + }{mg3|pre: + } mg in {bac} mL BAC",
+          "text": "{mg1}{mg2|pre: + }{mg3|pre: + }{mg4|pre: + }{mg5|pre: + } mg in {bac} mL BAC",
           "align": "left",
-          "h": 18,
+          "h": 16,
           "weight": 600,
-          "size": 16,
+          "size": 15,
           "fit": "shrink",
-          "minSize": 12,
+          "minSize": 10,
           "maxLines": 1,
           "ellipsis": true,
           "visibleIf": "bac&mg1"
@@ -316,11 +347,11 @@
           "type": "text",
           "text": "MIXED {mixed|D MMM YY}",
           "align": "left",
-          "h": 18,
+          "h": 16,
           "weight": 600,
-          "size": 16,
+          "size": 15,
           "fit": "shrink",
-          "minSize": 12,
+          "minSize": 11,
           "maxLines": 1,
           "visibleIf": "mixed"
         }

@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T18:33:55.714Z",
+  "generated": "2026-12-06T18:39:27.660Z",
   "categories": [
     {
       "id": "basics",
@@ -1532,11 +1532,11 @@
       "id": "lab/peptide-vial",
       "schema": "p1l-template/1",
       "path": "templates/lab/peptide-vial.json",
-      "sha256": "786ea12986dc28cc1ea2055097a49fef206ad787f18f9267f79d219ddd57b694",
-      "bytes": 7613,
+      "sha256": "f9cd280af515a4065405c4c11fc90bd6668805e0fdca070833c86e7cd21005c4",
+      "bytes": 8174,
       "title": "Peptide Vial",
-      "description": "Tall vial label: up to 3 peptides with mg per vial, BAC water and dose in units; works out the amount per injection (U-100 syringe)",
-      "version": "3",
+      "description": "Tall vial label: your name for the vial, up to 5 peptides with mg per vial, BAC water and dose in units; lists the amount of each per injection (U-100 syringe)",
+      "version": "4",
       "license": "CC0-1.0",
       "category": "lab",
       "tags": [
@@ -1555,8 +1555,8 @@
       ],
       "thumbnail": {
         "path": "previews/lab/peptide-vial.png",
-        "sha256": "3ed4575a192e2cde67b5faaa166a475b4b01a04820eb10c3a8c154c8318b15aa",
-        "bytes": 4334
+        "sha256": "7cb5e04fbc084e6e98da2ee9ebb2d38d4f8f2345d644199561b61c7ff6de454c",
+        "bytes": 3819
       }
     },
     {
