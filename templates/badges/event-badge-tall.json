@@ -1,0 +1,220 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "badges/event-badge-tall",
+  "name": "Event Badge Tall",
+  "description": "Tall lanyard badge with event, big name, role and QR",
+  "tags": [
+    "badge",
+    "event",
+    "name",
+    "lanyard",
+    "conference",
+    "name tag"
+  ],
+  "category": "badges",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "50x80",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "zones": [
+    {
+      "id": "band",
+      "name": "Event band",
+      "x": 0,
+      "y": 8,
+      "h": 88,
+      "right": 0
+    },
+    {
+      "id": "main",
+      "name": "Name, role and QR",
+      "x": 12,
+      "y": 112,
+      "right": 12,
+      "bottom": 12,
+      "stack": {
+        "direction": "column",
+        "gap": 16,
+        "align": "stretch"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "id": "first_name",
+      "label": "First name",
+      "placeholder": "Priya",
+      "required": true,
+      "type": "text",
+      "maxLength": 14
+    },
+    {
+      "id": "last_name",
+      "label": "Last name",
+      "placeholder": "Raman",
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "role",
+      "label": "Role",
+      "type": "choice",
+      "options": [
+        "ATTENDEE",
+        "SPEAKER",
+        "STAFF",
+        "CREW"
+      ],
+      "default": "SPEAKER",
+      "allowCustom": true
+    },
+    {
+      "id": "event",
+      "label": "Event",
+      "placeholder": "Makers Fair 2027",
+      "required": true,
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "url",
+      "label": "QR link",
+      "help": "A short link to a contact page",
+      "placeholder": "priya.example.com",
+      "type": "text",
+      "maxLength": 60
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "event",
+      "zone": "band",
+      "type": "text",
+      "text": "{event|upper}",
+      "size": 40,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "wrap": true,
+      "minSize": 24,
+      "maxLines": 2,
+      "ellipsis": true,
+      "lineHeight": 1.05,
+      "letterSpacing": 1,
+      "invert": true,
+      "padding": [
+        0,
+        16
+      ]
+    },
+    {
+      "id": "first_name",
+      "zone": "main",
+      "grow": 1,
+      "type": "text",
+      "text": "{first_name}",
+      "font": "archivo-black",
+      "size": 200,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "minSize": 32,
+      "maxSize": 200,
+      "maxLines": 1,
+      "letterSpacing": -2
+    },
+    {
+      "id": "last_name",
+      "h": 56,
+      "zone": "main",
+      "type": "text",
+      "text": "{last_name}",
+      "size": 48,
+      "weight": 700,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 28,
+      "maxLines": 1,
+      "ellipsis": true
+    },
+    {
+      "id": "foot",
+      "zone": "main",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 16,
+        "align": "center",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "role_pill",
+          "visibleIf": "role",
+          "w": 144,
+          "h": 56,
+          "type": "group",
+          "children": [
+            {
+              "id": "role_frame",
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 56,
+              "type": "rect",
+              "fill": "none",
+              "stroke": 4,
+              "radius": "pill"
+            },
+            {
+              "id": "role",
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 56,
+              "type": "text",
+              "text": "{role|upper}",
+              "size": 28,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true,
+              "letterSpacing": 1,
+              "padding": [
+                0,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "qr",
+          "visibleIf": "url",
+          "w": 136,
+          "h": 136,
+          "type": "qr",
+          "data": "{url}",
+          "ecc": "M",
+          "quietZone": 2
+        }
+      ]
+    }
+  ]
+}

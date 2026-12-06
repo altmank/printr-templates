@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "storage/drawer-mini",
+  "name": "Mini Drawer",
+  "description": "Small parts-organiser drawer: one short name as big as it goes",
+  "tags": [
+    "storage",
+    "drawer",
+    "organiser",
+    "small parts",
+    "screws",
+    "cabinet",
+    "bin",
+    "hardware"
+  ],
+  "category": "storage",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "M4",
+      "required": true,
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "subtitle",
+      "label": "Second line",
+      "placeholder": "Nuts and washers",
+      "type": "text",
+      "maxLength": 28
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 12,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "name",
+          "grow": 1,
+          "type": "text",
+          "text": "{name|upper}",
+          "font": "barlow-condensed",
+          "size": 240,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 48,
+          "maxSize": 280,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "letterSpacing": 0,
+          "textBox": "cap"
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "text": "{subtitle}",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

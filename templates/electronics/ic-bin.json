@@ -1,0 +1,174 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "electronics/ic-bin",
+  "name": "IC / Module",
+  "description": "Chip or module bin with part number and footprint",
+  "tags": [
+    "electronics",
+    "ic",
+    "chip",
+    "module",
+    "part number",
+    "microcontroller",
+    "component"
+  ],
+  "category": "electronics",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body",
+  "fields": [
+    {
+      "id": "part_no",
+      "label": "Part number",
+      "placeholder": "ATmega328P",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "desc",
+      "label": "Description",
+      "placeholder": "8-bit AVR microcontroller",
+      "type": "text",
+      "maxLength": 56
+    },
+    {
+      "id": "footprint",
+      "label": "Footprint",
+      "placeholder": "TQFP-32",
+      "type": "text",
+      "maxLength": 16
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "head",
+      "h": 40,
+      "zone": "header",
+      "anchor": "top",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "icon",
+          "w": 32,
+          "h": 32,
+          "type": "icon",
+          "icon": "lucide:cpu",
+          "strokeWidth": 2.5
+        },
+        {
+          "id": "desc",
+          "h": 40,
+          "grow": 1,
+          "type": "text",
+          "text": "{desc|or:IC / MODULE}",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 15,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.1
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "h": 3,
+      "zone": "header",
+      "anchor": "bottom",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "what",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 6,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "part_no",
+          "grow": 1,
+          "type": "text",
+          "text": "{part_no}",
+          "font": "jetbrains-mono",
+          "size": 72,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "letterSpacing": -1,
+          "textBox": "cap"
+        },
+        {
+          "id": "fp",
+          "visibleIf": "footprint",
+          "h": 32,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "fp_kicker",
+              "h": 32,
+              "type": "text",
+              "text": "PACKAGE",
+              "size": 18,
+              "weight": 800,
+              "valign": "middle",
+              "letterSpacing": 1
+            },
+            {
+              "id": "footprint",
+              "h": 32,
+              "grow": 1,
+              "type": "text",
+              "text": "{footprint}",
+              "font": "jetbrains-mono",
+              "size": 28,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

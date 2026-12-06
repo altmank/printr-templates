@@ -1,0 +1,206 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "safety/safety-sign-tall",
+  "name": "Safety Sign Tall",
+  "description": "Tall warning sign with signal word, pictogram and message",
+  "tags": [
+    "safety",
+    "warning",
+    "sign",
+    "hazard",
+    "caution",
+    "danger"
+  ],
+  "category": "safety",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "50x80",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/tall-sign",
+  "fields": [
+    {
+      "id": "signal",
+      "label": "Signal word",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "CAUTION",
+        "WARNING",
+        "DANGER",
+        "NOTICE",
+        "KEEP OUT"
+      ],
+      "default": "CAUTION",
+      "allowCustom": true
+    },
+    {
+      "id": "icon",
+      "label": "Pictogram",
+      "required": true,
+      "type": "choice",
+      "options": [
+        {
+          "value": "mdi:alert",
+          "label": "General warning"
+        },
+        {
+          "value": "mdi:thermometer-alert",
+          "label": "Hot surface"
+        },
+        {
+          "value": "mdi:flash-triangle",
+          "label": "High voltage"
+        },
+        {
+          "value": "mdi:fire",
+          "label": "Flammable"
+        },
+        {
+          "value": "mdi:skull-crossbones",
+          "label": "Toxic"
+        },
+        {
+          "value": "mdi:biohazard",
+          "label": "Biohazard"
+        },
+        {
+          "value": "mdi:radioactive",
+          "label": "Radiation"
+        },
+        {
+          "value": "mdi:minus-circle",
+          "label": "No entry"
+        }
+      ],
+      "default": "mdi:alert"
+    },
+    {
+      "id": "message",
+      "label": "Message",
+      "placeholder": "Hot surface\nDo not touch",
+      "required": true,
+      "type": "multiline",
+      "maxLength": 80,
+      "maxLines": 4
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "placeholder": "Facilities · ext. 214",
+      "type": "text",
+      "maxLength": 40
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "band",
+      "zone": "band",
+      "type": "text",
+      "text": "{signal|upper}",
+      "font": "archivo-black",
+      "size": 64,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 32,
+      "maxLines": 1,
+      "letterSpacing": 2,
+      "invert": true,
+      "padding": [
+        0,
+        16
+      ]
+    },
+    {
+      "id": "pictogram",
+      "w": 216,
+      "h": 216,
+      "zone": "icon",
+      "type": "icon",
+      "icon": "{icon}"
+    },
+    {
+      "id": "message",
+      "zone": "message",
+      "type": "text",
+      "text": "{message}",
+      "size": 56,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "wrap": true,
+      "minSize": 24,
+      "maxLines": 4,
+      "ellipsis": true,
+      "lineHeight": 1.1
+    },
+    {
+      "id": "footer_rule",
+      "visibleIf": "contact",
+      "zone": "footer",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 3,
+      "sides": [
+        "top"
+      ]
+    },
+    {
+      "id": "contact_block",
+      "visibleIf": "contact",
+      "zone": "footer",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch"
+      },
+      "padding": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "contact_kicker",
+          "h": 20,
+          "type": "text",
+          "text": "CONTACT",
+          "size": 18,
+          "weight": 700,
+          "align": "center",
+          "valign": "top",
+          "letterSpacing": 1
+        },
+        {
+          "id": "contact",
+          "h": 28,
+          "type": "text",
+          "text": "{contact}",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "valign": "top",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true
+        }
+      ]
+    }
+  ]
+}

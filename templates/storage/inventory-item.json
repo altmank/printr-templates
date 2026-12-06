@@ -1,0 +1,202 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "storage/inventory-item",
+  "name": "Inventory Item",
+  "description": "Stock item with SKU, quantity, reorder point and QR",
+  "tags": [
+    "storage",
+    "inventory",
+    "sku",
+    "stock",
+    "qr",
+    "reorder",
+    "part",
+    "warehouse"
+  ],
+  "category": "storage",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/qr-right",
+  "fields": [
+    {
+      "id": "item",
+      "label": "Item",
+      "placeholder": "Hex bolts M8 × 40",
+      "required": true,
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "sku",
+      "label": "SKU",
+      "help": "Also encoded in the QR code",
+      "placeholder": "HB-M8-40-ZP",
+      "required": true,
+      "type": "text",
+      "maxLength": 16
+    },
+    {
+      "id": "qty",
+      "label": "Quantity",
+      "type": "number",
+      "min": 0,
+      "step": 1
+    },
+    {
+      "id": "reorder",
+      "label": "Reorder at",
+      "help": "Reorder when stock falls to this",
+      "type": "number",
+      "min": 0,
+      "step": 1
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "main",
+      "zone": "main",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "item",
+          "h": 100,
+          "type": "text",
+          "text": "{item}",
+          "size": 64,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 24,
+          "maxSize": 72,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "sku",
+          "type": "text",
+          "text": "{sku}",
+          "font": "jetbrains-mono",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "stats",
+          "visibleIf": "qty|reorder",
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 24,
+            "align": "start",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "qty_col",
+              "visibleIf": "qty",
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "qty_k",
+                  "type": "text",
+                  "text": "QTY",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "qty",
+                  "type": "text",
+                  "text": "{qty}",
+                  "size": 24,
+                  "weight": 800,
+                  "align": "left",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1
+                }
+              ]
+            },
+            {
+              "id": "reorder_col",
+              "visibleIf": "reorder",
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "reorder_k",
+                  "type": "text",
+                  "text": "REORDER AT",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "reorder",
+                  "type": "text",
+                  "text": "{reorder}",
+                  "size": 24,
+                  "weight": 800,
+                  "align": "left",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "w": 128,
+      "h": 128,
+      "zone": "side",
+      "anchor": "center",
+      "type": "qr",
+      "data": "{sku}",
+      "ecc": "M",
+      "quietZone": 1
+    }
+  ]
+}

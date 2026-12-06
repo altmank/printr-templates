@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "safety/hot-surface",
+  "name": "Hot Surface",
+  "description": "HOT SURFACE warning for kettles, heaters and printers",
+  "tags": [
+    "safety",
+    "hot",
+    "heat",
+    "burn",
+    "warning",
+    "caution"
+  ],
+  "category": "safety",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/icon-left",
+  "zones": [
+    {
+      "id": "icon",
+      "w": 112
+    },
+    {
+      "id": "text",
+      "x": 132,
+      "w": 240
+    }
+  ],
+  "fields": [
+    {
+      "id": "message",
+      "label": "Message",
+      "placeholder": "Do not touch",
+      "type": "text",
+      "maxLength": 40
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "pictogram",
+      "w": 112,
+      "h": 112,
+      "zone": "icon",
+      "anchor": "center",
+      "type": "icon",
+      "icon": "mdi:thermometer-alert"
+    },
+    {
+      "id": "text",
+      "zone": "text",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "hot",
+          "h": 88,
+          "type": "text",
+          "text": "HOT",
+          "font": "archivo-black",
+          "size": 120,
+          "weight": 900,
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 48,
+          "maxSize": 120,
+          "maxLines": 1,
+          "letterSpacing": -2
+        },
+        {
+          "id": "surface",
+          "h": 40,
+          "type": "text",
+          "text": "SURFACE",
+          "font": "archivo-black",
+          "size": 44,
+          "weight": 900,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 32,
+          "maxLines": 1,
+          "letterSpacing": 1
+        },
+        {
+          "id": "message",
+          "h": 56,
+          "type": "text",
+          "text": "{message}",
+          "size": 24,
+          "weight": 700,
+          "valign": "middle",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 18,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.15,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

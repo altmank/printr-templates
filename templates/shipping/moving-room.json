@@ -1,0 +1,156 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "shipping/moving-room",
+  "name": "Moving Box Room",
+  "description": "Moving box with the room in giant type and box count",
+  "tags": [
+    "moving",
+    "box",
+    "room",
+    "house",
+    "shipping",
+    "removal",
+    "house move",
+    "carton"
+  ],
+  "category": "shipping",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/badge",
+  "zones": [
+    {
+      "id": "band",
+      "h": 40
+    },
+    {
+      "id": "name",
+      "y": 56,
+      "h": 172
+    }
+  ],
+  "fields": [
+    {
+      "id": "room",
+      "label": "Room",
+      "placeholder": "KITCHEN",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "KITCHEN",
+        "LIVING",
+        "DINING",
+        "BEDROOM 1",
+        "BEDROOM 2",
+        "BEDROOM 3",
+        "BATH",
+        "OFFICE",
+        "KIDS",
+        "LAUNDRY",
+        "GARAGE",
+        "LOFT"
+      ],
+      "default": "KITCHEN",
+      "allowCustom": true
+    },
+    {
+      "id": "box",
+      "label": "Box number",
+      "help": "Goes up by one per copy",
+      "type": "counter",
+      "start": 1,
+      "step": 1
+    },
+    {
+      "id": "total",
+      "label": "Total boxes",
+      "help": "Leave empty to print just the box number",
+      "type": "number",
+      "min": 1,
+      "max": 999
+    },
+    {
+      "id": "contents",
+      "label": "Contents",
+      "placeholder": "Pans, baking trays",
+      "type": "text",
+      "maxLength": 34
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "count",
+      "zone": "band",
+      "type": "text",
+      "text": "BOX {box}{total|pre: OF }",
+      "size": 28,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 20,
+      "maxLines": 1,
+      "letterSpacing": 1,
+      "invert": true
+    },
+    {
+      "id": "body",
+      "zone": "name",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "room",
+          "grow": 1,
+          "type": "text",
+          "text": "{room|upper}",
+          "font": "archivo-black",
+          "size": 104,
+          "weight": 900,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 104,
+          "maxLines": 2,
+          "lineHeight": 1,
+          "letterSpacing": -1
+        },
+        {
+          "id": "contents",
+          "h": 32,
+          "type": "text",
+          "text": "{contents}",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

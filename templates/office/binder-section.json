@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "office/binder-section",
+  "name": "Binder / Archive Box",
+  "description": "Archive box or binder with date range and destroy date",
+  "tags": [
+    "office",
+    "archive",
+    "binder",
+    "box",
+    "retention",
+    "file",
+    "records"
+  ],
+  "category": "office",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body",
+  "zones": [
+    {
+      "id": "header",
+      "x": 0,
+      "y": 8,
+      "h": 48,
+      "right": 0
+    },
+    {
+      "id": "body",
+      "y": 64
+    }
+  ],
+  "fields": [
+    {
+      "id": "title",
+      "label": "Title",
+      "placeholder": "Bank statements",
+      "required": true,
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "range",
+      "label": "Range",
+      "placeholder": "Jan–Jun 2026",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "destroy",
+      "label": "Destroy after",
+      "type": "date"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "band",
+      "zone": "header",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "band_row",
+      "zone": "header",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "center"
+      },
+      "padding": [
+        0,
+        12
+      ],
+      "children": [
+        {
+          "id": "band_icon",
+          "w": 32,
+          "h": 32,
+          "type": "icon",
+          "icon": "lucide:archive",
+          "color": "white",
+          "strokeWidth": 2.5
+        },
+        {
+          "id": "range",
+          "visibleIf": "range",
+          "h": 48,
+          "type": "text",
+          "text": "{range|upper}",
+          "size": 32,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "letterSpacing": 1,
+          "color": "white"
+        },
+        {
+          "id": "archive",
+          "visibleIf": "!range",
+          "h": 48,
+          "type": "text",
+          "text": "ARCHIVE",
+          "size": 32,
+          "weight": 800,
+          "valign": "middle",
+          "letterSpacing": 2,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "title",
+          "grow": 1,
+          "type": "text",
+          "text": "{title}",
+          "size": 72,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 28,
+          "maxSize": 80,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "textBox": "cap"
+        },
+        {
+          "id": "destroy",
+          "visibleIf": "destroy",
+          "h": 32,
+          "type": "text",
+          "text": "DESTROY AFTER {destroy|D MMM YYYY|upper}",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "basics/framed-note",
+  "name": "Framed Note",
+  "description": "A short note of up to three lines in a rounded frame",
+  "tags": [
+    "basic",
+    "note",
+    "frame",
+    "reminder",
+    "notice",
+    "message",
+    "sticky",
+    "border"
+  ],
+  "category": "basics",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "zones": [
+    {
+      "id": "body",
+      "padding": [
+        12,
+        8
+      ]
+    },
+    {
+      "id": "frame",
+      "name": "Frame (STYLE §4: inset 8 x, 12 y)",
+      "x": 8,
+      "y": 12,
+      "right": 8,
+      "bottom": 12
+    }
+  ],
+  "fields": [
+    {
+      "id": "note",
+      "label": "Note",
+      "placeholder": "Do not switch off",
+      "required": true,
+      "type": "multiline",
+      "maxLength": 90,
+      "maxLines": 3
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "frame",
+      "name": "Frame",
+      "zone": "frame",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 4,
+      "radius": 8
+    },
+    {
+      "id": "note",
+      "zone": "body",
+      "type": "text",
+      "text": "{note}",
+      "size": 56,
+      "weight": 700,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "wrap": true,
+      "minSize": 24,
+      "maxSize": 48,
+      "maxLines": 3,
+      "ellipsis": true,
+      "lineHeight": 1.15,
+      "textBox": "cap"
+    }
+  ]
+}

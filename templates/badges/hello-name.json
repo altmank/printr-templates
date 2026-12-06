@@ -1,0 +1,180 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "badges/hello-name",
+  "name": "Hello, Name",
+  "description": "Hello-my-name-is sticker with pronouns and role",
+  "tags": [
+    "badge",
+    "name",
+    "event",
+    "hello",
+    "meetup",
+    "name tag",
+    "sticker"
+  ],
+  "category": "badges",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/badge",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "Alex",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "greeting",
+      "label": "Greeting",
+      "type": "choice",
+      "options": [
+        "Hello",
+        "Hi",
+        "Bonjour",
+        "Hola",
+        "Hallo",
+        "Ciao"
+      ],
+      "default": "Hello",
+      "allowCustom": true
+    },
+    {
+      "id": "pronouns",
+      "label": "Pronouns",
+      "placeholder": "she/her",
+      "type": "text",
+      "maxLength": 16
+    },
+    {
+      "id": "role",
+      "label": "Role",
+      "placeholder": "Workshop host",
+      "type": "text",
+      "maxLength": 32
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "band_bg",
+      "zone": "band",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "band",
+      "zone": "band",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 12,
+        "align": "center"
+      },
+      "padding": [
+        0,
+        12
+      ],
+      "children": [
+        {
+          "id": "wave",
+          "w": 36,
+          "h": 36,
+          "type": "icon",
+          "icon": "mdi:hand-wave",
+          "color": "white"
+        },
+        {
+          "id": "greeting",
+          "h": 52,
+          "grow": 1,
+          "type": "text",
+          "text": "{greeting|upper}",
+          "size": 36,
+          "weight": 900,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "letterSpacing": 2,
+          "textBox": "cap",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "zone": "name",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "name",
+          "grow": 1,
+          "type": "text",
+          "text": "{name}",
+          "font": "nunito",
+          "size": 100,
+          "weight": 900,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 112,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "pronouns",
+          "h": 28,
+          "type": "text",
+          "text": "{pronouns}",
+          "size": 24,
+          "weight": 600,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "zone": "footer",
+      "type": "text",
+      "text": "{role}",
+      "size": 28,
+      "weight": 700,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "maxLines": 1,
+      "ellipsis": true
+    }
+  ]
+}

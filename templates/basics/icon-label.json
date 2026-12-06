@@ -1,0 +1,215 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "basics/icon-label",
+  "name": "Icon Label",
+  "description": "A big icon beside a word, for bins, drawers and doors",
+  "tags": [
+    "basic",
+    "icon",
+    "bin",
+    "door",
+    "drawer",
+    "symbol",
+    "pictogram",
+    "cupboard"
+  ],
+  "category": "basics",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/icon-left",
+  "zones": [
+    {
+      "id": "text",
+      "x": 120
+    }
+  ],
+  "fields": [
+    {
+      "id": "title",
+      "label": "Title",
+      "placeholder": "Batteries",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "icon",
+      "label": "Icon",
+      "help": "Or any icon id, e.g. lucide:wrench",
+      "required": true,
+      "type": "choice",
+      "options": [
+        {
+          "value": "lucide:battery-full",
+          "label": "Battery"
+        },
+        {
+          "value": "lucide:box",
+          "label": "Box"
+        },
+        {
+          "value": "lucide:package",
+          "label": "Package"
+        },
+        {
+          "value": "lucide:archive",
+          "label": "Archive"
+        },
+        {
+          "value": "lucide:cable",
+          "label": "Cable"
+        },
+        {
+          "value": "lucide:plug",
+          "label": "Plug"
+        },
+        {
+          "value": "lucide:lightbulb",
+          "label": "Lightbulb"
+        },
+        {
+          "value": "lucide:wrench",
+          "label": "Wrench"
+        },
+        {
+          "value": "lucide:screwdriver",
+          "label": "Screwdriver"
+        },
+        {
+          "value": "lucide:hammer",
+          "label": "Hammer"
+        },
+        {
+          "value": "lucide:paintbrush",
+          "label": "Paintbrush"
+        },
+        {
+          "value": "lucide:book-open",
+          "label": "Book"
+        },
+        {
+          "value": "lucide:shirt",
+          "label": "Shirt"
+        },
+        {
+          "value": "lucide:toy-brick",
+          "label": "Toy brick"
+        },
+        {
+          "value": "lucide:coffee",
+          "label": "Coffee"
+        },
+        {
+          "value": "lucide:snowflake",
+          "label": "Snowflake"
+        },
+        {
+          "value": "lucide:sprout",
+          "label": "Sprout"
+        },
+        {
+          "value": "lucide:house",
+          "label": "House"
+        },
+        {
+          "value": "lucide:star",
+          "label": "Star"
+        },
+        {
+          "value": "lucide:heart",
+          "label": "Heart"
+        },
+        {
+          "value": "lucide:tag",
+          "label": "Tag"
+        },
+        {
+          "value": "lucide:info",
+          "label": "Info"
+        }
+      ],
+      "default": "lucide:battery-full",
+      "allowCustom": true
+    },
+    {
+      "id": "subtitle",
+      "label": "Subtitle",
+      "placeholder": "AA, AAA and 9 V",
+      "type": "text",
+      "maxLength": 40
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "icon",
+      "w": 96,
+      "h": 96,
+      "zone": "icon",
+      "anchor": "center",
+      "type": "icon",
+      "icon": "{icon}",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "stack",
+      "zone": "text",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 12,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "title",
+          "h": 112,
+          "type": "text",
+          "text": "{title}",
+          "size": 96,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "text": "{subtitle}",
+          "size": 28,
+          "weight": 600,
+          "align": "left",
+          "valign": "top",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 20,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.15,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "electrical/cable-from-to",
+  "name": "Cable From → To",
+  "description": "Cable label showing where it starts and where it ends",
+  "tags": [
+    "electrical",
+    "cable",
+    "network",
+    "patch",
+    "from-to",
+    "wire",
+    "ethernet",
+    "cat6"
+  ],
+  "category": "electrical",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body",
+  "fields": [
+    {
+      "id": "from",
+      "label": "From",
+      "placeholder": "Patch panel A, port 12",
+      "required": true,
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "to",
+      "label": "To",
+      "placeholder": "Office desk 4",
+      "required": true,
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "id",
+      "label": "Cable ID",
+      "placeholder": "C-021",
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "type",
+      "label": "Type",
+      "type": "choice",
+      "options": [
+        "Cat6",
+        "HDMI",
+        "Power",
+        "Fibre",
+        "USB"
+      ],
+      "default": "Cat6",
+      "allowCustom": true
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "type",
+      "w": 200,
+      "h": 36,
+      "zone": "header",
+      "anchor": "top-left",
+      "type": "text",
+      "text": "{type|upper|or:CABLE}",
+      "size": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "maxLines": 1,
+      "ellipsis": true,
+      "letterSpacing": 1,
+      "textBox": "cap"
+    },
+    {
+      "id": "id",
+      "w": 152,
+      "h": 36,
+      "zone": "header",
+      "anchor": "top-right",
+      "type": "text",
+      "text": "{id}",
+      "font": "jetbrains-mono",
+      "size": 24,
+      "weight": 700,
+      "align": "right",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "maxLines": 1,
+      "textBox": "cap"
+    },
+    {
+      "id": "rule",
+      "h": 3,
+      "zone": "header",
+      "anchor": "bottom",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "from",
+          "h": 56,
+          "type": "text",
+          "text": "{from}",
+          "font": "barlow-condensed",
+          "size": 48,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "ellipsis": true,
+          "textBox": "cap"
+        },
+        {
+          "id": "arrow_row",
+          "h": 32,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 0,
+            "align": "center",
+            "justify": "start"
+          },
+          "padding": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "children": [
+            {
+              "id": "arrow",
+              "w": 32,
+              "h": 32,
+              "rotation": 90,
+              "type": "icon",
+              "icon": "mdi:arrow-right-bold"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "h": 56,
+          "type": "text",
+          "text": "{to}",
+          "font": "barlow-condensed",
+          "size": 48,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "ellipsis": true,
+          "textBox": "cap"
+        }
+      ]
+    }
+  ]
+}

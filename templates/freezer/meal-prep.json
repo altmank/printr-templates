@@ -1,0 +1,202 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "freezer/meal-prep",
+  "name": "Meal Prep",
+  "description": "Batch-cooked meal with its day, date and reheat note",
+  "tags": [
+    "freezer",
+    "meal-prep",
+    "batch",
+    "reheat",
+    "food",
+    "meal",
+    "lunch",
+    "tub"
+  ],
+  "category": "freezer",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/two-columns",
+  "zones": [
+    {
+      "id": "left",
+      "w": 224
+    },
+    {
+      "id": "right",
+      "w": 120
+    }
+  ],
+  "fields": [
+    {
+      "id": "meal",
+      "label": "Meal",
+      "placeholder": "Chilli con carne",
+      "required": true,
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "day",
+      "label": "Day",
+      "type": "choice",
+      "options": [
+        {
+          "value": "MON",
+          "label": "Monday"
+        },
+        {
+          "value": "TUE",
+          "label": "Tuesday"
+        },
+        {
+          "value": "WED",
+          "label": "Wednesday"
+        },
+        {
+          "value": "THU",
+          "label": "Thursday"
+        },
+        {
+          "value": "FRI",
+          "label": "Friday"
+        },
+        {
+          "value": "SAT",
+          "label": "Saturday"
+        },
+        {
+          "value": "SUN",
+          "label": "Sunday"
+        }
+      ],
+      "default": "MON"
+    },
+    {
+      "id": "reheat",
+      "label": "Reheat",
+      "placeholder": "Oven 180 °C, 25 min",
+      "type": "text",
+      "maxLength": 48
+    },
+    {
+      "id": "made",
+      "label": "Made",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "main",
+      "zone": "left",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 12,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "meal",
+          "grow": 1,
+          "type": "text",
+          "text": "{meal}",
+          "size": 48,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 24,
+          "maxSize": 52,
+          "maxLines": 3,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "textBox": "em"
+        },
+        {
+          "id": "reheat",
+          "type": "text",
+          "text": "{reheat}",
+          "size": 24,
+          "weight": 700,
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 18,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.15,
+          "hideIfEmpty": true
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "zone": "right",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "day",
+          "visibleIf": "day",
+          "h": 96,
+          "type": "text",
+          "text": "{day|upper}",
+          "font": "barlow-condensed",
+          "size": 64,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 32,
+          "maxLines": 1,
+          "invert": true,
+          "radius": 8
+        },
+        {
+          "id": "made_label",
+          "h": 20,
+          "type": "text",
+          "text": "MADE",
+          "size": 18,
+          "weight": 700,
+          "align": "center",
+          "letterSpacing": 1
+        },
+        {
+          "id": "made",
+          "h": 36,
+          "type": "text",
+          "text": "{made|D MMM|upper}",
+          "size": 32,
+          "weight": 800,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1
+        }
+      ]
+    }
+  ]
+}

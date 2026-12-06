@@ -1,0 +1,830 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "workshop/toolbox-inventory-tall",
+  "name": "Toolbox Inventory Tall",
+  "description": "Tall toolbox lid checklist with owner and check date",
+  "tags": [
+    "workshop",
+    "toolbox",
+    "inventory",
+    "checklist",
+    "kit",
+    "case",
+    "contents"
+  ],
+  "category": "workshop",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "50x80",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/tall-header-body-footer",
+  "zones": [
+    {
+      "id": "header",
+      "name": "Title band",
+      "x": 0,
+      "y": 8,
+      "h": 64,
+      "right": 0
+    },
+    {
+      "id": "body",
+      "name": "Contents list",
+      "y": 88,
+      "bottom": 96
+    }
+  ],
+  "fields": [
+    {
+      "id": "title",
+      "label": "Title",
+      "placeholder": "Drill kit",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_1",
+      "label": "Item 1",
+      "help": "One item per row; empty rows print as blank boxes to fill in by hand",
+      "placeholder": "Cordless drill 18V",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_2",
+      "label": "Item 2",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_3",
+      "label": "Item 3",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_4",
+      "label": "Item 4",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_5",
+      "label": "Item 5",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_6",
+      "label": "Item 6",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_7",
+      "label": "Item 7",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_8",
+      "label": "Item 8",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_9",
+      "label": "Item 9",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "item_10",
+      "label": "Item 10",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "owner",
+      "label": "Owner",
+      "placeholder": "R. Haddad",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "checked_on",
+      "label": "Last checked",
+      "help": "Leave empty to hide",
+      "type": "date"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "title",
+      "zone": "header",
+      "type": "text",
+      "text": "{title|upper}",
+      "size": 44,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "maxLines": 1,
+      "ellipsis": true,
+      "letterSpacing": 1,
+      "invert": true,
+      "padding": [
+        0,
+        16
+      ]
+    },
+    {
+      "id": "list",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 0,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "row_1",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_1",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_1",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_1",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_1}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_1",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_2",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_2",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_2",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_2",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_2}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_2",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_3",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_3",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_3",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_3",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_3}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_3",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_4",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_4",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_4",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_4",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_4}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_4",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_5",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_5",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_5",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_5",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_5}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_5",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_6",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_6",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_6",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_6",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_6}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_6",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_7",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_7",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_7",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_7",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_7}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_7",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_8",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_8",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_8",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_8",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_8}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_8",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_9",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_9",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_9",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_9",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_9}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_9",
+              "h": 2,
+              "type": "rect",
+              "fill": "black"
+            }
+          ]
+        },
+        {
+          "id": "row_10",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 3,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "cells_10",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 16,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "box_10",
+                  "w": 22,
+                  "h": 22,
+                  "type": "shape",
+                  "shape": "checkbox",
+                  "stroke": 2,
+                  "radius": 3
+                },
+                {
+                  "id": "item_10",
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{item_10}",
+                  "font": "barlow-condensed",
+                  "size": 32,
+                  "weight": 600,
+                  "valign": "middle",
+                  "fit": "fill",
+                  "minSize": 16,
+                  "maxSize": 32,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "lineHeight": 1.1,
+                  "textBox": "em"
+                }
+              ]
+            },
+            {
+              "id": "rule_10",
+              "h": 2,
+              "type": "rect",
+              "fill": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer_rule",
+      "zone": "footer",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 3,
+      "sides": [
+        "top"
+      ]
+    },
+    {
+      "id": "footer_row",
+      "zone": "footer",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 16,
+        "align": "stretch"
+      },
+      "padding": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "owner_col",
+          "visibleIf": "owner",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 4,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "owner_kicker",
+              "h": 20,
+              "type": "text",
+              "text": "OWNER",
+              "size": 18,
+              "weight": 700,
+              "valign": "top",
+              "letterSpacing": 1
+            },
+            {
+              "id": "owner",
+              "h": 28,
+              "type": "text",
+              "text": "{owner}",
+              "size": 24,
+              "weight": 700,
+              "valign": "top",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true
+            }
+          ]
+        },
+        {
+          "id": "checked_col",
+          "visibleIf": "checked_on",
+          "w": 144,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 4,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "checked_kicker",
+              "h": 20,
+              "type": "text",
+              "text": "CHECKED",
+              "size": 18,
+              "weight": 700,
+              "align": "right",
+              "valign": "top",
+              "letterSpacing": 1
+            },
+            {
+              "id": "checked_on",
+              "h": 28,
+              "type": "text",
+              "text": "{checked_on|D MMM YYYY}",
+              "size": 24,
+              "weight": 700,
+              "align": "right",
+              "valign": "top",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

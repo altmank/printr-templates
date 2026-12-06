@@ -1,0 +1,2536 @@
+{
+  "schema": "p1l-registry/1",
+  "name": "PrintR community templates",
+  "generated": "2026-12-06T03:16:42.661Z",
+  "categories": [
+    {
+      "id": "basics",
+      "name": "Basics",
+      "icon": "lucide:tag",
+      "order": 1
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen & pantry",
+      "icon": "lucide:chef-hat",
+      "order": 2
+    },
+    {
+      "id": "freezer",
+      "name": "Freezer",
+      "icon": "lucide:snowflake",
+      "order": 3
+    },
+    {
+      "id": "storage",
+      "name": "Storage & bins",
+      "icon": "lucide:box",
+      "order": 4
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "icon": "lucide:wrench",
+      "order": 5
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "icon": "lucide:zap",
+      "order": 6
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "icon": "mdi:pipe",
+      "order": 7
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "icon": "lucide:sprout",
+      "order": 8
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "icon": "lucide:folder",
+      "order": 9
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping & moving",
+      "icon": "lucide:package",
+      "order": 10
+    },
+    {
+      "id": "assets",
+      "name": "Asset tags",
+      "icon": "lucide:qr-code",
+      "order": 11
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "icon": "mdi:alert",
+      "order": 12
+    },
+    {
+      "id": "retail",
+      "name": "Retail & prices",
+      "icon": "lucide:receipt",
+      "order": 13
+    },
+    {
+      "id": "badges",
+      "name": "Name badges",
+      "icon": "lucide:id-card",
+      "order": 14
+    },
+    {
+      "id": "filament",
+      "name": "3D printing",
+      "icon": "lucide:disc-3",
+      "order": 15
+    },
+    {
+      "id": "lab",
+      "name": "Lab & samples",
+      "icon": "lucide:flask-conical",
+      "order": 16
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "icon": "lucide:cpu",
+      "order": 17
+    },
+    {
+      "id": "renovation",
+      "name": "Home renovation",
+      "icon": "lucide:paint-roller",
+      "order": 18
+    }
+  ],
+  "entries": [
+    {
+      "kind": "component",
+      "id": "badges/checkbox-row",
+      "schema": "p1l-component/1",
+      "path": "components/badges/checkbox-row.json",
+      "sha256": "ba3305a211c494945dd69375ec50745fa12de4d862c44614962762a74eb71b59",
+      "bytes": 7042,
+      "title": "Checkbox Row",
+      "description": "Two to four check boxes with labels, each optionally ticked; empty items collapse.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "badges/count-of",
+      "schema": "p1l-component/1",
+      "path": "components/badges/count-of.json",
+      "sha256": "8773ae894759915fdd852ee4a029dcb6a39faf2e15be5ead9b93eb47396ae9b8",
+      "bytes": 2420,
+      "title": "Count Of",
+      "description": "A BOX 3 / 12 style counter: caps kicker over the number and an optional total.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "badges/number-badge",
+      "schema": "p1l-component/1",
+      "path": "components/badges/number-badge.json",
+      "sha256": "d920c85e0cc8457dd10cf4589122a309f8a52cbd91973aaa1ff45d37cec3c9de",
+      "bytes": 3491,
+      "title": "Number Badge",
+      "description": "A number in a circle or rounded square, solid or outlined (circuit, step, bay).",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "badges/pill",
+      "schema": "p1l-component/1",
+      "path": "components/badges/pill.json",
+      "sha256": "17e98a2a607925e65c16fd6d3a0a3db0dedc971a11dc288d72462686840bec58",
+      "bytes": 2659,
+      "title": "Pill",
+      "description": "Short text in a pill: outlined, or white on black.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "badges/rating-dots",
+      "schema": "p1l-component/1",
+      "path": "components/badges/rating-dots.json",
+      "sha256": "0fabee0d582b01964b2efb8b105875e5963fbb4a04566ade564aa7544c264283",
+      "bytes": 3706,
+      "title": "Rating Dots",
+      "description": "A row of filled and empty dots: value out of 3, 4 or 5 (heat, strength, priority).",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "bands/flow-arrow",
+      "schema": "p1l-component/1",
+      "path": "components/bands/flow-arrow.json",
+      "sha256": "f74447e2c7d5e3ff6bda94d00e749a01c0c92e706019fc9bf6d05dd7b5c475ab",
+      "bytes": 3747,
+      "title": "Flow Arrow",
+      "description": "A black arrow band with knocked-out text; pointing left, right or both ways (pipe markers).",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "bands/header-bar",
+      "schema": "p1l-component/1",
+      "path": "components/bands/header-bar.json",
+      "sha256": "ad71e381a1e26dac0538d3cc60a7c16ac7c16562f3ed9bc21c9814ab32e1e364",
+      "bytes": 3715,
+      "title": "Header Bar",
+      "description": "A bold title over a 3-dot rule, with an optional icon at the left; stretches across.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "bands/inverse-band",
+      "schema": "p1l-component/1",
+      "path": "components/bands/inverse-band.json",
+      "sha256": "d6b298ae0f7c0c3600461f664309e7af7a97f26494e778ea23034ebf78595594",
+      "bytes": 3696,
+      "title": "Inverse Band",
+      "description": "White title knocked out of a black band; set the instance height to 40, 48 or 56.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "codes/asset-id",
+      "schema": "p1l-component/1",
+      "path": "components/codes/asset-id.json",
+      "sha256": "3beb38465fd4af522a389d349aabaf1c7cd2d43bbd1073c29e9b14fa91e4e0d9",
+      "bytes": 2709,
+      "title": "Asset ID",
+      "description": "ASSET kicker over a big mono ID, with an optional Code 128 barcode of the ID.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "codes/barcode-caption",
+      "schema": "p1l-component/1",
+      "path": "components/codes/barcode-caption.json",
+      "sha256": "127747d75da061f7f4b99e5754f1195691b427a0b4e00d79e477844ddb6042b9",
+      "bytes": 2624,
+      "title": "Barcode + Caption",
+      "description": "A Code 128 barcode with its human-readable text in mono below (or custom text).",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "codes/qr-caption",
+      "schema": "p1l-component/1",
+      "path": "components/codes/qr-caption.json",
+      "sha256": "b1f8b028e2783dce2d89e806457f069109a2ba4221f62f5d1ed60a09b875287b",
+      "bytes": 3364,
+      "title": "QR + Caption",
+      "description": "A whole-module QR code with a small caption under it; the caption collapses when empty.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "decor/divider",
+      "schema": "p1l-component/1",
+      "path": "components/decor/divider.json",
+      "sha256": "f43b74ebe018b584022322af05ea38a377601aecf9f8284d96d16db60be2d127",
+      "bytes": 4676,
+      "title": "Divider",
+      "description": "A horizontal rule: solid, dashed, dotted or double, in hair, rule or frame weight.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "decor/frame",
+      "schema": "p1l-component/1",
+      "path": "components/decor/frame.json",
+      "sha256": "09cecdbab6244b4d075cd7e39e0fdf26b3881982472773ed9c00c785d9153a3b",
+      "bytes": 4965,
+      "title": "Frame",
+      "description": "A label frame: thin 4-dot, double hairline or ticket-notched, with square or rounded corners.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "signs/handling-mark",
+      "schema": "p1l-component/1",
+      "path": "components/signs/handling-mark.json",
+      "sha256": "78805415817df731df4267ecfa2a73238de7eb941cef9955f5b7af3e71576be6",
+      "bytes": 3079,
+      "title": "Handling Mark",
+      "description": "One parcel handling pictogram over its word: FRAGILE, THIS WAY UP or KEEP DRY.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "signs/hazard-stripes",
+      "schema": "p1l-component/1",
+      "path": "components/signs/hazard-stripes.json",
+      "sha256": "c60cea95888f225e68f432e9cdb32ccd711d768238531d978aa330ef3aedb707",
+      "bytes": 2588,
+      "title": "Hazard Stripes",
+      "description": "A diagonal-stripe edge band; its height is the instance height, with narrow or wide stripes slanting either way.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "signs/warning-banner",
+      "schema": "p1l-component/1",
+      "path": "components/signs/warning-banner.json",
+      "sha256": "a17c1f6419e1093a9e91e1620d6c18847fd813ba014d8c5b4c9c0b1b761b7dea",
+      "bytes": 4729,
+      "title": "Warning Banner",
+      "description": "A signal word between two warning triangles, on a solid black band or in a hatched frame.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "text/date-stamp",
+      "schema": "p1l-component/1",
+      "path": "components/text/date-stamp.json",
+      "sha256": "5498abb4c6426057f25ce99fb2c6bd4bbf6bbb5d0d677c468fb2a67b797424d2",
+      "bytes": 4053,
+      "title": "Date Stamp",
+      "description": "A kicker over a formatted date (PACKED 5 Dec 2026); hides entirely when the date is empty.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "text/icon-text",
+      "schema": "p1l-component/1",
+      "path": "components/text/icon-text.json",
+      "sha256": "49ec00a2efdb5d9f379ee5732eb58ddfc88ed1dd9cbbffeb807248db367993b2",
+      "bytes": 4461,
+      "title": "Icon + Text",
+      "description": "An icon and a line of text, sized together and centred on the text's cap height.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "text/key-value-list",
+      "schema": "p1l-component/1",
+      "path": "components/text/key-value-list.json",
+      "sha256": "81e2835383901632cf96b29ced70785a13f9fed3f67c2ff8beb17bd4d579f227",
+      "bytes": 6746,
+      "title": "Key / Value List",
+      "description": "Two to four aligned rows of caps key and condensed value; empty rows collapse.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "text/kicker-value",
+      "schema": "p1l-component/1",
+      "path": "components/text/kicker-value.json",
+      "sha256": "c69f9322e42d4cd86e29ba5f28a0d5230d1f9648a5995e9c3a5e85ea223e3fad",
+      "bytes": 5495,
+      "title": "Kicker + Value",
+      "description": "A small tracked-caps kicker over a bold value, for specs and short facts; the kicker hides when empty.",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "component",
+      "id": "text/stat-pair",
+      "schema": "p1l-component/1",
+      "path": "components/text/stat-pair.json",
+      "sha256": "00f95231bcf5454f67c350e5875af35bdec82b027ab4bd0378e8271f51ca3ea5",
+      "bytes": 6865,
+      "title": "Stat Pair",
+      "description": "Two icon + kicker + value stats side by side, split by a hair rule (nozzle/bed, min/max).",
+      "version": "1",
+      "license": "CC0-1.0"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/badge",
+      "schema": "p1l-layout/1",
+      "path": "layouts/badge.json",
+      "sha256": "29a08266ff8ae87f832f70cc700c5c0868ead1bc2084a211241e3325f7f84b2a",
+      "bytes": 651,
+      "title": "Badge"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/full",
+      "schema": "p1l-layout/1",
+      "path": "layouts/full.json",
+      "sha256": "2f1f69fbd5aeb4fc46349e62b68174f5a881f1e2c7401d6b02728d82fe868f0c",
+      "bytes": 392,
+      "title": "Full"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/grid-2x2",
+      "schema": "p1l-layout/1",
+      "path": "layouts/grid-2x2.json",
+      "sha256": "53d93307a345cd47083ea062f29ffd567692d55598a79aafeea58a13c79051b1",
+      "bytes": 771,
+      "title": "Grid 2×2"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/header-body-footer",
+      "schema": "p1l-layout/1",
+      "path": "layouts/header-body-footer.json",
+      "sha256": "1b85e51c8a853d31afee7e92500f385fa6652e5acc62cbab59d42ed5e57649dc",
+      "bytes": 688,
+      "title": "Header, body, footer"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/header-body",
+      "schema": "p1l-layout/1",
+      "path": "layouts/header-body.json",
+      "sha256": "45d92e89f0a2d3a050ceb0865d03e3a3481d7e82c9c271b49154adff8a56f379",
+      "bytes": 524,
+      "title": "Header + body"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/icon-left",
+      "schema": "p1l-layout/1",
+      "path": "layouts/icon-left.json",
+      "sha256": "29bb222a8da8317ca4663037e5fd25a7ce66bb3b3e13962b70718463462948ac",
+      "bytes": 544,
+      "title": "Icon left"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/qr-right",
+      "schema": "p1l-layout/1",
+      "path": "layouts/qr-right.json",
+      "sha256": "454fbcd990d21e33be1ed979333b83e9bb2ee6beb0bfca909d19792eff543795",
+      "bytes": 550,
+      "title": "QR right"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/tall-header-body-footer",
+      "schema": "p1l-layout/1",
+      "path": "layouts/tall-header-body-footer.json",
+      "sha256": "f63e37240e41940b054bcce44482179b514c2e4b56be9a5ce32f837ef04c1877",
+      "bytes": 691,
+      "title": "Tall: header, body, footer"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/tall-qr-card",
+      "schema": "p1l-layout/1",
+      "path": "layouts/tall-qr-card.json",
+      "sha256": "7c43fcac01cb957ff42ae077aa26099fb322fe7df9933e0889e90aa544bfd49b",
+      "bytes": 670,
+      "title": "Tall: QR card"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/tall-sign",
+      "schema": "p1l-layout/1",
+      "path": "layouts/tall-sign.json",
+      "sha256": "7e42b39c66f712b0338b76e17390ca8f5247224b99091b1ef43081f41463fa58",
+      "bytes": 797,
+      "title": "Tall: sign"
+    },
+    {
+      "kind": "layout",
+      "id": "layouts/two-columns",
+      "schema": "p1l-layout/1",
+      "path": "layouts/two-columns.json",
+      "sha256": "05310d8d3626c4b58ddcc2696e5e9eb1922949c396ab9e306811877367ef7ed1",
+      "bytes": 517,
+      "title": "Two columns"
+    },
+    {
+      "kind": "template",
+      "id": "assets/asset-card-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/assets/asset-card-tall.json",
+      "sha256": "c2af6d2f152201f39ab244ff6c770c5103297caad397032da39d04da44bcc238",
+      "bytes": 4240,
+      "title": "Asset Card Tall",
+      "description": "Tall asset card with owner, asset ID and a large QR",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "assets",
+      "tags": [
+        "asset",
+        "qr",
+        "inventory",
+        "it",
+        "serial",
+        "equipment",
+        "tracking"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/assets/asset-card-tall.png",
+        "sha256": "cbad5eae99a64d9194e775d190892a68a8f813d3af7bc69f9a2581651c5c8fa6",
+        "bytes": 5120
+      }
+    },
+    {
+      "kind": "template",
+      "id": "assets/asset-tag",
+      "schema": "p1l-template/1",
+      "path": "templates/assets/asset-tag.json",
+      "sha256": "66f5ba6f374a0ebf78f70766b591d99423562213d53037e7be8d2ac1af947ec7",
+      "bytes": 3942,
+      "title": "Asset Tag",
+      "description": "Property-of tag with a numbered asset ID and QR code",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "assets",
+      "tags": [
+        "asset",
+        "property",
+        "qr",
+        "serial",
+        "inventory",
+        "equipment",
+        "tracking"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/assets/asset-tag.png",
+        "sha256": "2d225f15e835dc01dd1696ef807e2de703b1d2c3c56b02532970b94f7a74018e",
+        "bytes": 3313
+      }
+    },
+    {
+      "kind": "template",
+      "id": "assets/inspection-tag",
+      "schema": "p1l-template/1",
+      "path": "templates/assets/inspection-tag.json",
+      "sha256": "bc2f6a5701acb153d64f369071023fb65853d1def8929c851372b378d6067f69",
+      "bytes": 4876,
+      "title": "Inspection Tag",
+      "description": "Inspected and next-due tag with PASS or FAIL",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "assets",
+      "tags": [
+        "inspection",
+        "safety",
+        "date",
+        "pat",
+        "maintenance",
+        "pat test",
+        "ladder",
+        "extinguisher",
+        "service"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/assets/inspection-tag.png",
+        "sha256": "aea4e7164295286b65e43d448a3ab08d1f05f5f8caa1133fe0acd924b600e9cc",
+        "bytes": 3721
+      }
+    },
+    {
+      "kind": "template",
+      "id": "badges/event-badge-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/badges/event-badge-tall.json",
+      "sha256": "07aab98ccae9dc147151df9a7391e5d3c60b68825b9d54fe3e6f44798baefc0c",
+      "bytes": 4452,
+      "title": "Event Badge Tall",
+      "description": "Tall lanyard badge with event, big name, role and QR",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "badges",
+      "tags": [
+        "badge",
+        "event",
+        "name",
+        "lanyard",
+        "conference",
+        "name tag"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/badges/event-badge-tall.png",
+        "sha256": "f9cf4b4b3f0a37a69e6f76cb68604e3faa01291ec5ea22aab4a1bb1473682a8b",
+        "bytes": 5157
+      }
+    },
+    {
+      "kind": "template",
+      "id": "badges/hello-name",
+      "schema": "p1l-template/1",
+      "path": "templates/badges/hello-name.json",
+      "sha256": "e1c5260d78c9a2a7aeab343a960442578c8c00b8bcbc743594af8adf75ecf43d",
+      "bytes": 3578,
+      "title": "Hello, Name",
+      "description": "Hello-my-name-is sticker with pronouns and role",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "badges",
+      "tags": [
+        "badge",
+        "name",
+        "event",
+        "hello",
+        "meetup",
+        "name tag",
+        "sticker"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/badges/hello-name.png",
+        "sha256": "d433449d16e1c44a2b89211d202d09a3e954c8a3516f575e7fc38f0e2afe6d38",
+        "bytes": 3087
+      }
+    },
+    {
+      "kind": "template",
+      "id": "badges/visitor-badge",
+      "schema": "p1l-template/1",
+      "path": "templates/badges/visitor-badge.json",
+      "sha256": "b291dd8d5333ece043f3224675cc25531f83b0701c87931d5e942cddf65f1177",
+      "bytes": 3615,
+      "title": "Visitor Badge",
+      "description": "Visitor sticker with name, company, date and host",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "badges",
+      "tags": [
+        "badge",
+        "visitor",
+        "name",
+        "reception",
+        "guest",
+        "sign in"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/badges/visitor-badge.png",
+        "sha256": "181b64c7e27bf6fa63072a6f387106f1c5810e8a0b1a25b325a21efe5244e8a1",
+        "bytes": 3299
+      }
+    },
+    {
+      "kind": "template",
+      "id": "basics/big-word",
+      "schema": "p1l-template/1",
+      "path": "templates/basics/big-word.json",
+      "sha256": "3dc486bac9016b61755ad318655698bba713f7d94199c2a4466e6217dbf30098",
+      "bytes": 1272,
+      "title": "Big Word",
+      "description": "One word or short phrase in capitals, as big as it fits",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "basics",
+      "tags": [
+        "basic",
+        "word",
+        "big",
+        "sign",
+        "quick",
+        "text",
+        "caps",
+        "headline"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/basics/big-word.png",
+        "sha256": "a67907f8b7bdb938766727ba39f034ebda046b56e508db003c557d7ae3e87030",
+        "bytes": 1605
+      }
+    },
+    {
+      "kind": "template",
+      "id": "basics/framed-note",
+      "schema": "p1l-template/1",
+      "path": "templates/basics/framed-note.json",
+      "sha256": "6fa0071fec440b8c140aa6b585d7ac508fea1e7e816a12c89c022d9f6267aec6",
+      "bytes": 1641,
+      "title": "Framed Note",
+      "description": "A short note of up to three lines in a rounded frame",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "basics",
+      "tags": [
+        "basic",
+        "note",
+        "frame",
+        "reminder",
+        "notice",
+        "message",
+        "sticky",
+        "border"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/basics/framed-note.png",
+        "sha256": "70628a7ecf7d865dc1a945e8f62c1bf9b94daba35ddd2a0210744cb5f65b4bb3",
+        "bytes": 1586
+      }
+    },
+    {
+      "kind": "template",
+      "id": "basics/icon-label",
+      "schema": "p1l-template/1",
+      "path": "templates/basics/icon-label.json",
+      "sha256": "dc1c4042badaa744c09c422ed9d3fac5c8f9f6602fdb9f332838c1acba468bfc",
+      "bytes": 4427,
+      "title": "Icon Label",
+      "description": "A big icon beside a word, for bins, drawers and doors",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "basics",
+      "tags": [
+        "basic",
+        "icon",
+        "bin",
+        "door",
+        "drawer",
+        "symbol",
+        "pictogram",
+        "cupboard"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/basics/icon-label.png",
+        "sha256": "0b9461427147a7a6761d8a6e53d51b3fc12670ce9505ad3a821ee159846524a8",
+        "bytes": 2050
+      }
+    },
+    {
+      "kind": "template",
+      "id": "basics/title-subtitle",
+      "schema": "p1l-template/1",
+      "path": "templates/basics/title-subtitle.json",
+      "sha256": "3ab2dd0686909ddcef2735a5212cb7109e2366158088eefe88faeb3abb1a0583",
+      "bytes": 1933,
+      "title": "Title & Subtitle",
+      "description": "A big title over a smaller subtitle",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "basics",
+      "tags": [
+        "basic",
+        "title",
+        "general",
+        "quick",
+        "text",
+        "heading",
+        "simple"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/basics/title-subtitle.png",
+        "sha256": "fff55da0d8e1b64d96893fe9f39ce18e39f65479a0461e856ba0421eb28219c2",
+        "bytes": 2145
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electrical/breaker-circuit",
+      "schema": "p1l-template/1",
+      "path": "templates/electrical/breaker-circuit.json",
+      "sha256": "dd9c037753ff91dd018822384cab9297ea1689032ad4f813daf9a503f00f4678",
+      "bytes": 4943,
+      "title": "Breaker Circuit",
+      "description": "Breaker panel label: circuit number, what it feeds, rating",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electrical",
+      "tags": [
+        "electrical",
+        "breaker",
+        "circuit",
+        "panel",
+        "fuse-box",
+        "fuse",
+        "consumer unit",
+        "mcb"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electrical/breaker-circuit.png",
+        "sha256": "d97af05933452b8c580863ebddf321ba1689c11b5929969bd5d11f03d6bf0841",
+        "bytes": 2553
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electrical/cable-flag",
+      "schema": "p1l-template/1",
+      "path": "templates/electrical/cable-flag.json",
+      "sha256": "4255b2476b2de311c5c8394f577f3352692564007d004c2f3512beb08db215f7",
+      "bytes": 4558,
+      "title": "Cable Flag",
+      "description": "Wrap-around cable flag that reads from both sides",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electrical",
+      "tags": [
+        "electrical",
+        "cable",
+        "flag",
+        "network",
+        "wrap",
+        "wire",
+        "cord",
+        "tag"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electrical/cable-flag.png",
+        "sha256": "5ebfd0a852f3f33e5f2ead26cb02ee647f34e36032e62bb5f320b9cd98444688",
+        "bytes": 1947
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electrical/cable-from-to",
+      "schema": "p1l-template/1",
+      "path": "templates/electrical/cable-from-to.json",
+      "sha256": "8b4ef8dc68251aabfb396ac6ecdd29c82546978eb4b5ee489a21c59b17fdd55f",
+      "bytes": 3910,
+      "title": "Cable From → To",
+      "description": "Cable label showing where it starts and where it ends",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electrical",
+      "tags": [
+        "electrical",
+        "cable",
+        "network",
+        "patch",
+        "from-to",
+        "wire",
+        "ethernet",
+        "cat6"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electrical/cable-from-to.png",
+        "sha256": "3ce98c9ac7ffa06f1a7f82e8faf633ae85eff7f06af4739700068c07d439ca97",
+        "bytes": 1917
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electrical/cable-id",
+      "schema": "p1l-template/1",
+      "path": "templates/electrical/cable-id.json",
+      "sha256": "74b9306675ae4a7f535f9c5adabe78036e355847d0c2b39724229ceaf7a01f76",
+      "bytes": 4253,
+      "title": "Cable ID",
+      "description": "Wrap-around cable tag: what it is, length, spec and owner initials",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electrical",
+      "tags": [
+        "electrical",
+        "cable",
+        "charger",
+        "usb",
+        "lead",
+        "cord",
+        "wrap",
+        "owner",
+        "adapter"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electrical/cable-id.png",
+        "sha256": "8ee39f3a98fb9d18bfd166c1781ed3e0c9353ab327fbb7f0fb6e223cf0946a8e",
+        "bytes": 2588
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electrical/light-switch",
+      "schema": "p1l-template/1",
+      "path": "templates/electrical/light-switch.json",
+      "sha256": "8c7f667ab31e40ff1c1d8f43f29d1f504c527f44ebc7896bd6a4272ee1189a30",
+      "bytes": 3246,
+      "title": "Light Switch",
+      "description": "Names for a 1 to 3 gang light switch, side by side in columns",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electrical",
+      "tags": [
+        "electrical",
+        "light",
+        "switch",
+        "gang",
+        "switch plate",
+        "lighting",
+        "room",
+        "lamp"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electrical/light-switch.png",
+        "sha256": "739356e4c2ff7a4363c2467f4f4e817584924547a575b602ac6ee03ce8bdd4d4",
+        "bytes": 1746
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electrical/outlet-label",
+      "schema": "p1l-template/1",
+      "path": "templates/electrical/outlet-label.json",
+      "sha256": "9256dffc24889aec21298ce3228ad662597c04ede806ead6cc1b64005f7c8b0a",
+      "bytes": 4616,
+      "title": "Outlet / Device",
+      "description": "Socket faceplate label with circuit and panel",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electrical",
+      "tags": [
+        "electrical",
+        "outlet",
+        "socket",
+        "faceplate",
+        "circuit",
+        "plug",
+        "receptacle",
+        "switch"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electrical/outlet-label.png",
+        "sha256": "bb2d1ce82812ab83489c3cd0187505f591f46739585d0da083fca75dca289e2e",
+        "bytes": 2281
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electronics/esd-bag",
+      "schema": "p1l-template/1",
+      "path": "templates/electronics/esd-bag.json",
+      "sha256": "162591c4b2d20a4bf89cc830afc7f0c33c1325cd2ac9b4f77c6c44daf0120b55",
+      "bytes": 3856,
+      "title": "ESD Bag Seal",
+      "description": "Anti-static bag seal with board, revision and warning",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electronics",
+      "tags": [
+        "electronics",
+        "esd",
+        "pcb",
+        "bag",
+        "static",
+        "board"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electronics/esd-bag.png",
+        "sha256": "1fbf21ff8982150725cef81e4942c1b28e1d9eb9d7510bec9bf53ca982041395",
+        "bytes": 3138
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electronics/ic-bin",
+      "schema": "p1l-template/1",
+      "path": "templates/electronics/ic-bin.json",
+      "sha256": "d8b7c045355490d8de1d070c81221f7de40d07c3a90f68263d5a6b9911da2cce",
+      "bytes": 3760,
+      "title": "IC / Module",
+      "description": "Chip or module bin with part number and footprint",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electronics",
+      "tags": [
+        "electronics",
+        "ic",
+        "chip",
+        "module",
+        "part number",
+        "microcontroller",
+        "component"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electronics/ic-bin.png",
+        "sha256": "e65b88342b57eb42bafe4e50f5eb820c6a4e787176eec4814788d63cb23439db",
+        "bytes": 2890
+      }
+    },
+    {
+      "kind": "template",
+      "id": "electronics/parts-bin",
+      "schema": "p1l-template/1",
+      "path": "templates/electronics/parts-bin.json",
+      "sha256": "31943c72b2bed54a630fa98feb4d640450b607848f2866c7b1ff1388da45b870",
+      "bytes": 4750,
+      "title": "Parts Bin",
+      "description": "Component drawer with value, type, package and count",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "electronics",
+      "tags": [
+        "electronics",
+        "components",
+        "drawer",
+        "resistor",
+        "smd",
+        "capacitor"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/electronics/parts-bin.png",
+        "sha256": "58cc4cbedf1a8a075da2494048d5bb1e70bf2d81f55bbdbdff7d8785743972dd",
+        "bytes": 2833
+      }
+    },
+    {
+      "kind": "template",
+      "id": "filament/filament-spool",
+      "schema": "p1l-template/1",
+      "path": "templates/filament/filament-spool.json",
+      "sha256": "dbb2447ae4f927aa202118ae4748302a82ac5b3bc265f15f5388912bccf3eef6",
+      "bytes": 5142,
+      "title": "Filament Spool",
+      "description": "Filament spool with material, colour and temperatures",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "filament",
+      "tags": [
+        "3d printing",
+        "filament",
+        "spool",
+        "temperature",
+        "maker",
+        "3d printer",
+        "pla",
+        "petg"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/filament/filament-spool.png",
+        "sha256": "4e720452064b9c53588e28b6b88f7f3656fb365cb99eeab49cd69bcbc5e17720",
+        "bytes": 3449
+      }
+    },
+    {
+      "kind": "template",
+      "id": "filament/print-part-bag",
+      "schema": "p1l-template/1",
+      "path": "templates/filament/print-part-bag.json",
+      "sha256": "bec4b3de4924f64ef9028e29a043e5c944c975fc0b1d313a0315445d5e2d57ec",
+      "bytes": 4922,
+      "title": "Printed Part Bag",
+      "description": "Bag of printed parts with name, count and model QR",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "filament",
+      "tags": [
+        "3d printing",
+        "parts",
+        "bag",
+        "qr",
+        "maker",
+        "3d printer"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/filament/print-part-bag.png",
+        "sha256": "0dd51b5fd1030c473320779e4ec4bddc511f7dde32a504990b127de1bad8ac11",
+        "bytes": 2353
+      }
+    },
+    {
+      "kind": "template",
+      "id": "freezer/freezer-bag",
+      "schema": "p1l-template/1",
+      "path": "templates/freezer/freezer-bag.json",
+      "sha256": "1e6ea81966a89ed94f0a075271234c050a7e4e46b7195706eb3ef4cb62d693ed",
+      "bytes": 4208,
+      "title": "Freezer Bag",
+      "description": "Freezer bag with contents, frozen date and use-by month",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "freezer",
+      "tags": [
+        "freezer",
+        "frozen",
+        "date",
+        "food",
+        "batch",
+        "frozen food",
+        "tub",
+        "use by",
+        "portions"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/freezer/freezer-bag.png",
+        "sha256": "e2c68a04013812a843dacac28075139a3b2a91e978d97f1d9af53ccaa281a48b",
+        "bytes": 3525
+      }
+    },
+    {
+      "kind": "template",
+      "id": "freezer/meal-prep",
+      "schema": "p1l-template/1",
+      "path": "templates/freezer/meal-prep.json",
+      "sha256": "fbb1836b16b9878440dd62a3d217cbe551dd7f1127354cd57446719b1e18bf41",
+      "bytes": 4034,
+      "title": "Meal Prep",
+      "description": "Batch-cooked meal with its day, date and reheat note",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "freezer",
+      "tags": [
+        "freezer",
+        "meal-prep",
+        "batch",
+        "reheat",
+        "food",
+        "meal",
+        "lunch",
+        "tub"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/freezer/meal-prep.png",
+        "sha256": "3d5ed6225f54c051a3b42208a7655c6b6f3295c66833fe31e10f027a25925f16",
+        "bytes": 2485
+      }
+    },
+    {
+      "kind": "template",
+      "id": "garden/plant-marker",
+      "schema": "p1l-template/1",
+      "path": "templates/garden/plant-marker.json",
+      "sha256": "3764569fe0b96f481bab25352b378e1ba5e776225f5531fa0ab624277c45e16a",
+      "bytes": 3159,
+      "title": "Plant Marker",
+      "description": "Plant marker with icon, name, sown date and harvest",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "garden",
+      "tags": [
+        "garden",
+        "plant",
+        "marker",
+        "sown",
+        "harvest",
+        "pot",
+        "bed",
+        "vegetable",
+        "herb",
+        "stake"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/garden/plant-marker.png",
+        "sha256": "dfddd558351648dc4461deb0313f9a320f18b157a64c954730f67ecb1258c0d0",
+        "bytes": 2812
+      }
+    },
+    {
+      "kind": "template",
+      "id": "garden/seed-packet",
+      "schema": "p1l-template/1",
+      "path": "templates/garden/seed-packet.json",
+      "sha256": "19d6cb06fcb3a8b0a484956dd305805fa75838d0b544120abbb6a3c2275c7668",
+      "bytes": 3785,
+      "title": "Seed Packet",
+      "description": "Seed packet with variety, species and where it came from",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "garden",
+      "tags": [
+        "garden",
+        "seeds",
+        "packet",
+        "variety",
+        "saved",
+        "envelope",
+        "saved seed"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/garden/seed-packet.png",
+        "sha256": "f58cb73d09f5ace33042289d3d68657d08c20555d53098024fa662e8e4346592",
+        "bytes": 3371
+      }
+    },
+    {
+      "kind": "template",
+      "id": "kitchen/leftovers",
+      "schema": "p1l-template/1",
+      "path": "templates/kitchen/leftovers.json",
+      "sha256": "949df0b23dd47e28b551dc83430a957a2c2a451765a6bf112a045e7e02d59339",
+      "bytes": 2980,
+      "title": "Leftovers",
+      "description": "Fridge tub with the dish, cooked date and eat-by date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "kitchen",
+      "tags": [
+        "kitchen",
+        "leftovers",
+        "fridge",
+        "date",
+        "food",
+        "tupperware",
+        "meal",
+        "use by"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/kitchen/leftovers.png",
+        "sha256": "bee5b8a557d898af1ff41ca13fc718963876a7ee57707d4cd84d724954b5e7a9",
+        "bytes": 2763
+      }
+    },
+    {
+      "kind": "template",
+      "id": "kitchen/opened-on",
+      "schema": "p1l-template/1",
+      "path": "templates/kitchen/opened-on.json",
+      "sha256": "ded01f05ce628a0fd50175d99e91fcbb5397adb21dbefe0fd1e421ccd670d401",
+      "bytes": 4605,
+      "title": "Opened On",
+      "description": "Opened jar or bottle: when it was opened and the date to use it by",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "kitchen",
+      "tags": [
+        "kitchen",
+        "opened",
+        "use by",
+        "date",
+        "jar",
+        "bottle",
+        "sauce",
+        "fridge",
+        "once opened"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/kitchen/opened-on.png",
+        "sha256": "aa227b3fe683f9b80f1e03814a6355124f06725c5b885c54a8ff81587d88bc33",
+        "bytes": 3257
+      }
+    },
+    {
+      "kind": "template",
+      "id": "kitchen/pantry-jar",
+      "schema": "p1l-template/1",
+      "path": "templates/kitchen/pantry-jar.json",
+      "sha256": "d48671e096f1c0a33098b72bf1e025729227c48b9f791e62f162a19c67e9ae59",
+      "bytes": 3013,
+      "title": "Pantry Jar",
+      "description": "Jar label with contents and a best-before date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "kitchen",
+      "tags": [
+        "kitchen",
+        "pantry",
+        "jar",
+        "date",
+        "food",
+        "spice",
+        "container",
+        "best before",
+        "flour"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/kitchen/pantry-jar.png",
+        "sha256": "28f6e528a92a99b616a679cf5a2b310590d5d426cce29500b685cd73558f43fe",
+        "bytes": 3162
+      }
+    },
+    {
+      "kind": "template",
+      "id": "kitchen/pantry-notes-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/kitchen/pantry-notes-tall.json",
+      "sha256": "944f3c9fd1fa671b9d90505e9670c66b409b4df8accb14b574b3e3f6c803c68a",
+      "bytes": 7937,
+      "title": "Pantry Notes Tall",
+      "description": "Tall jar label with cooking notes and best-before date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "kitchen",
+      "tags": [
+        "kitchen",
+        "pantry",
+        "jar",
+        "notes",
+        "date",
+        "food",
+        "recipe",
+        "container",
+        "best before"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/kitchen/pantry-notes-tall.png",
+        "sha256": "cb61051f44d55483a405197dccf685634aa4de681963c775f785541bd2657d43",
+        "bytes": 5629
+      }
+    },
+    {
+      "kind": "template",
+      "id": "kitchen/preserve-jar",
+      "schema": "p1l-template/1",
+      "path": "templates/kitchen/preserve-jar.json",
+      "sha256": "90e0aefb1e2d89c118a14e6e2afa5df78826e54179c237c624a27af5568480b7",
+      "bytes": 4834,
+      "title": "Preserve Jar",
+      "description": "Homemade jam, chutney or pickle with date made and batch",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "kitchen",
+      "tags": [
+        "kitchen",
+        "jam",
+        "chutney",
+        "pickle",
+        "preserve",
+        "homemade",
+        "jar",
+        "marmalade",
+        "canning",
+        "batch"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/kitchen/preserve-jar.png",
+        "sha256": "a07a078e0728c9d82ba2759d4c3f787bea8433cb3adbb8f090024e91a2a8baa2",
+        "bytes": 3365
+      }
+    },
+    {
+      "kind": "template",
+      "id": "kitchen/spice-jar",
+      "schema": "p1l-template/1",
+      "path": "templates/kitchen/spice-jar.json",
+      "sha256": "83b6d29aa200bbdf7640ebcb8150828de3b0c0816a2cf3c6868b8beebec8e45c",
+      "bytes": 4569,
+      "title": "Spice Jar",
+      "description": "Spice name in a rounded frame with optional heat dots",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "kitchen",
+      "tags": [
+        "kitchen",
+        "spice",
+        "jar",
+        "pantry",
+        "herbs",
+        "seasoning",
+        "chilli",
+        "food"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/kitchen/spice-jar.png",
+        "sha256": "a6f2c093335dd0c9a4aa678de5929ffcad54e51cc49cea94e5ede421a87e225b",
+        "bytes": 2047
+      }
+    },
+    {
+      "kind": "template",
+      "id": "lab/reagent",
+      "schema": "p1l-template/1",
+      "path": "templates/lab/reagent.json",
+      "sha256": "60a60d3f478950929165956e5b00b4d7a311bc9611f2a06af00b2c31ab758b60",
+      "bytes": 6342,
+      "title": "Reagent / Solution",
+      "description": "Prepared solution with concentration, dates and hazard",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "lab",
+      "tags": [
+        "lab",
+        "reagent",
+        "solution",
+        "chemistry",
+        "hazard",
+        "date",
+        "chemical",
+        "bottle"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/lab/reagent.png",
+        "sha256": "bf7eca475c593500fbed0984a9c97755f3c488769a071e617fa1d976965e65d1",
+        "bytes": 3958
+      }
+    },
+    {
+      "kind": "template",
+      "id": "lab/sample-id",
+      "schema": "p1l-template/1",
+      "path": "templates/lab/sample-id.json",
+      "sha256": "3b66232ceb050c93a7cdb6ccc4ab839586a5075f8e8a16067883635c8260d58a",
+      "bytes": 3555,
+      "title": "Sample",
+      "description": "Numbered sample with type, date, initials and QR",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "lab",
+      "tags": [
+        "lab",
+        "sample",
+        "id",
+        "qr",
+        "serial",
+        "specimen",
+        "tube",
+        "vial"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/lab/sample-id.png",
+        "sha256": "e80116524806a45a7c553fc1cda7624232b574b7a34c8e64f47e5fd1745d990d",
+        "bytes": 3116
+      }
+    },
+    {
+      "kind": "template",
+      "id": "office/binder-section",
+      "schema": "p1l-template/1",
+      "path": "templates/office/binder-section.json",
+      "sha256": "faec59bb9bd6345c97c075b8392c922398e6b12ba964464ec06b9cc37dc36bce",
+      "bytes": 3559,
+      "title": "Binder / Archive Box",
+      "description": "Archive box or binder with date range and destroy date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "office",
+      "tags": [
+        "office",
+        "archive",
+        "binder",
+        "box",
+        "retention",
+        "file",
+        "records"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/office/binder-section.png",
+        "sha256": "260e8ead0424eda62e3b2201fd7337748fd02f1837c476965ba24ee5d9d1211c",
+        "bytes": 2659
+      }
+    },
+    {
+      "kind": "template",
+      "id": "office/file-folder",
+      "schema": "p1l-template/1",
+      "path": "templates/office/file-folder.json",
+      "sha256": "e4d938e03c57ed5005ad34dcae6f97f90c86e15c808e2b0c266c94b541a46a2a",
+      "bytes": 3278,
+      "title": "File Folder",
+      "description": "Folder or box file with title, year and department",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "office",
+      "tags": [
+        "office",
+        "folder",
+        "file",
+        "filing",
+        "archive",
+        "document"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/office/file-folder.png",
+        "sha256": "197b43545bb740e801438ead8ae14c54581ad4c0e874e869e6cabfc43278c04c",
+        "bytes": 2099
+      }
+    },
+    {
+      "kind": "template",
+      "id": "office/it-asset",
+      "schema": "p1l-template/1",
+      "path": "templates/office/it-asset.json",
+      "sha256": "50fa27b6b8c4b914af6c0abc2d84d10a5aa4da1630096058afb4b75d27742306",
+      "bytes": 2751,
+      "title": "IT Device",
+      "description": "Laptop or monitor tag with user, help desk and QR",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "office",
+      "tags": [
+        "office",
+        "it",
+        "asset",
+        "laptop",
+        "qr",
+        "computer",
+        "device",
+        "inventory"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/office/it-asset.png",
+        "sha256": "c4f2b51fbf3423e13d3bc15f2494c46734799a5063ffa939f45a1ef271d25616",
+        "bytes": 2438
+      }
+    },
+    {
+      "kind": "template",
+      "id": "plumbing/pipe-flow",
+      "schema": "p1l-template/1",
+      "path": "templates/plumbing/pipe-flow.json",
+      "sha256": "fc328923d2279a6b474a5eb711f0ec91c55f2980e02589138a49eb6422296010",
+      "bytes": 2241,
+      "title": "Pipe Marker",
+      "description": "Pipe marker with what it carries and flow direction",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "plumbing",
+      "tags": [
+        "plumbing",
+        "pipe",
+        "flow",
+        "water",
+        "heating",
+        "gas",
+        "boiler"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/plumbing/pipe-flow.png",
+        "sha256": "9505334faffb79b42d9252255cb8ed9e2133dfdb5f7045d59ee70ade656b1392",
+        "bytes": 2248
+      }
+    },
+    {
+      "kind": "template",
+      "id": "plumbing/shutoff-here",
+      "schema": "p1l-template/1",
+      "path": "templates/plumbing/shutoff-here.json",
+      "sha256": "d781d369c22d70ec34dbf51765780820f989d45d3887a81fee5c5745300d9566",
+      "bytes": 3203,
+      "title": "Shutoff Here",
+      "description": "Marks the main water, gas or heating shutoff",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "plumbing",
+      "tags": [
+        "plumbing",
+        "shutoff",
+        "emergency",
+        "valve",
+        "water",
+        "gas",
+        "stopcock",
+        "isolation"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/plumbing/shutoff-here.png",
+        "sha256": "d094a5e821f82d1e4b1aba2e001f0440c047af4df368dc190e7e3889265b29db",
+        "bytes": 2571
+      }
+    },
+    {
+      "kind": "template",
+      "id": "plumbing/valve-tag",
+      "schema": "p1l-template/1",
+      "path": "templates/plumbing/valve-tag.json",
+      "sha256": "8bdc5e732bffd8de5c7640bfda8d04b0ffb99695614e4aaf461b10ddfab01d62",
+      "bytes": 2743,
+      "title": "Valve Tag",
+      "description": "Valve number, the service it controls, normal position",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "plumbing",
+      "tags": [
+        "plumbing",
+        "valve",
+        "tag",
+        "heating",
+        "maintenance",
+        "isolation",
+        "radiator",
+        "boiler"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/plumbing/valve-tag.png",
+        "sha256": "582f858e72e07de5092177e05258a50fbcd26e78354a1f9aaf7c3cd1fef4d876",
+        "bytes": 2845
+      }
+    },
+    {
+      "kind": "template",
+      "id": "renovation/behind-this-wall",
+      "schema": "p1l-template/1",
+      "path": "templates/renovation/behind-this-wall.json",
+      "sha256": "864c1b9062cd4e69bbda65cd1b2dd8e62ce88b227a9bddfbc841427001e61719",
+      "bytes": 4045,
+      "title": "Behind This Wall",
+      "description": "Warns of cables or pipes in a wall, with their route and the date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "renovation",
+      "tags": [
+        "renovation",
+        "wall",
+        "cables",
+        "pipes",
+        "wiring",
+        "do not drill",
+        "plastering",
+        "warning",
+        "hidden"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/renovation/behind-this-wall.png",
+        "sha256": "9b63c90c9dec4820031380cc5d5f72b650a8f2e7195e8a87df6708a78bcb6edd",
+        "bytes": 3219
+      }
+    },
+    {
+      "kind": "template",
+      "id": "renovation/cut-list-part",
+      "schema": "p1l-template/1",
+      "path": "templates/renovation/cut-list-part.json",
+      "sha256": "420b62058c2994a6585723048efbe01d6068ca17d309da9fd7a2b2b72cff7fab",
+      "bytes": 5035,
+      "title": "Cut List Part",
+      "description": "Flat-pack or DIY build part: name, project, 3 of 8 and its size",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "renovation",
+      "tags": [
+        "renovation",
+        "diy",
+        "cut list",
+        "flat-pack",
+        "woodwork",
+        "panel",
+        "part",
+        "furniture",
+        "carpentry"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/renovation/cut-list-part.png",
+        "sha256": "bb2165ba22db051efe01357fb47ae850a098ecee4becc4b0898dfd8577265e3c",
+        "bytes": 3517
+      }
+    },
+    {
+      "kind": "template",
+      "id": "renovation/paint-tin",
+      "schema": "p1l-template/1",
+      "path": "templates/renovation/paint-tin.json",
+      "sha256": "d5889a5a9011d6a2c61a3aba235733a6240028e6c2452d29294d3e6bbf138ad5",
+      "bytes": 5267,
+      "title": "Paint Tin",
+      "description": "Paint tin lid or leftover pot: colour, brand, code, finish and room",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "renovation",
+      "tags": [
+        "renovation",
+        "paint",
+        "tin",
+        "colour",
+        "color",
+        "decorating",
+        "leftover",
+        "touch up",
+        "emulsion"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/renovation/paint-tin.png",
+        "sha256": "39b14e8af8bdba16f4ae83e513c5fcc27194dbaf2638d05034bb8ac0d61924b9",
+        "bytes": 2994
+      }
+    },
+    {
+      "kind": "template",
+      "id": "renovation/tile-batch",
+      "schema": "p1l-template/1",
+      "path": "templates/renovation/tile-batch.json",
+      "sha256": "059026444db978188611ff2b9e00753f6e55cc202eecbc7087350b0ab0936e07",
+      "bytes": 6806,
+      "title": "Tile Batch",
+      "description": "Leftover tile box: tile name, batch number, room and how many are left",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "renovation",
+      "tags": [
+        "renovation",
+        "tiles",
+        "batch",
+        "lot",
+        "shade",
+        "spare",
+        "leftover",
+        "bathroom",
+        "flooring"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/renovation/tile-batch.png",
+        "sha256": "14bf6c5653183db53b24576b00f8b4c866c46def15779ff36fab6bca0927c6cb",
+        "bytes": 2987
+      }
+    },
+    {
+      "kind": "template",
+      "id": "retail/price-tag",
+      "schema": "p1l-template/1",
+      "path": "templates/retail/price-tag.json",
+      "sha256": "0cd4ce7a986bc2b038851cab50db4bd2e8847217f8bec6303114a88ef3d0007c",
+      "bytes": 2808,
+      "title": "Price Tag",
+      "description": "Price tag with the item name and the price as big as fits",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "retail",
+      "tags": [
+        "retail",
+        "price",
+        "shop",
+        "market",
+        "shelf",
+        "sale"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/retail/price-tag.png",
+        "sha256": "58b417e85f60218b8e88970b87b8a7eb03537e18797691e8a9be32b511f114b0",
+        "bytes": 2733
+      }
+    },
+    {
+      "kind": "template",
+      "id": "retail/sale-tag",
+      "schema": "p1l-template/1",
+      "path": "templates/retail/sale-tag.json",
+      "sha256": "d9ffd828f564c47b900955682048375e882fce14dd398d6772efd806a7c03213",
+      "bytes": 4298,
+      "title": "Sale Tag",
+      "description": "Sale tag with new price, old price struck and percent off",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "retail",
+      "tags": [
+        "retail",
+        "sale",
+        "discount",
+        "price",
+        "offer",
+        "reduced"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/retail/sale-tag.png",
+        "sha256": "8ce9abc3848f9fc40b5baa6824d2bf0fa3ed1c576b870c62a0fed1b1a982a782",
+        "bytes": 3055
+      }
+    },
+    {
+      "kind": "template",
+      "id": "safety/do-not-use",
+      "schema": "p1l-template/1",
+      "path": "templates/safety/do-not-use.json",
+      "sha256": "f3e57bd11029c5df6982d7c633efcfa610fdc6e1f435badeef7e7d66a0872123",
+      "bytes": 3671,
+      "title": "Do Not Use",
+      "description": "Out-of-service tag: DO NOT USE, reason, date and who",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "safety",
+      "tags": [
+        "safety",
+        "out-of-service",
+        "broken",
+        "repair",
+        "tag",
+        "lockout",
+        "faulty",
+        "out of order"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/safety/do-not-use.png",
+        "sha256": "1b80c66581fe2d4854248bc295fe1228011f741ef8889e9bea3444d028667264",
+        "bytes": 3207
+      }
+    },
+    {
+      "kind": "template",
+      "id": "safety/hot-surface",
+      "schema": "p1l-template/1",
+      "path": "templates/safety/hot-surface.json",
+      "sha256": "38ffaa567bc8c00442088985dc6e28543b4a702a6adb4173fa7e88b4e79dc0d4",
+      "bytes": 2417,
+      "title": "Hot Surface",
+      "description": "HOT SURFACE warning for kettles, heaters and printers",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "safety",
+      "tags": [
+        "safety",
+        "hot",
+        "heat",
+        "burn",
+        "warning",
+        "caution"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/safety/hot-surface.png",
+        "sha256": "fb616c55de4e3de41fe2b9ff3a99deabf839e7d85f48dc198cb8ff72701e2864",
+        "bytes": 2684
+      }
+    },
+    {
+      "kind": "template",
+      "id": "safety/safety-sign-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/safety/safety-sign-tall.json",
+      "sha256": "c4d4eca6f773e2e4e9eeba729bd9c03e9e98203ad04e124e7e29fc95062b6bcf",
+      "bytes": 4149,
+      "title": "Safety Sign Tall",
+      "description": "Tall warning sign with signal word, pictogram and message",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "safety",
+      "tags": [
+        "safety",
+        "warning",
+        "sign",
+        "hazard",
+        "caution",
+        "danger"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/safety/safety-sign-tall.png",
+        "sha256": "b05ba0d5a9e0f8486be7c3885f9546538146f9bc7ab62e2006a46870e45a5613",
+        "bytes": 5373
+      }
+    },
+    {
+      "kind": "template",
+      "id": "safety/warning-generic",
+      "schema": "p1l-template/1",
+      "path": "templates/safety/warning-generic.json",
+      "sha256": "cd9e5d68a14cba6f9d65497e5ae1579957dad53346931bbd8a1a58e2bbc41e00",
+      "bytes": 3100,
+      "title": "Warning",
+      "description": "Warning label with triangle, signal word and message",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "safety",
+      "tags": [
+        "safety",
+        "warning",
+        "caution",
+        "hazard",
+        "sign",
+        "danger"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/safety/warning-generic.png",
+        "sha256": "735bb44ca13359cec8f98d9b7439fd6ec0f4daa19e32c3aad500fe9af7d11134",
+        "bytes": 2485
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/box-contents",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/box-contents.json",
+      "sha256": "6859c67830d95ef1a97d31579dae7d93f31563ed659d32fb48de3e319a5f5c14",
+      "bytes": 2945,
+      "title": "Box Contents",
+      "description": "Box number in big type over a short contents list",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "shipping",
+        "box",
+        "contents",
+        "moving",
+        "storage",
+        "carton",
+        "packing"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/box-contents.png",
+        "sha256": "766d8c7ce7d0efd949fcd516ad5141de42b4b7c8bbe803ccc9288122022750b1",
+        "bytes": 2202
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/handle-with-care",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/handle-with-care.json",
+      "sha256": "b47ab710d9e0299ebe2a66594fe2c1e207fba57b8e0786ef96efa3dce986971c",
+      "bytes": 6378,
+      "title": "Handle With Care",
+      "description": "Handling marks: fragile, this side up, keep dry",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "shipping",
+        "fragile",
+        "handling",
+        "box",
+        "moving",
+        "parcel",
+        "carton",
+        "glass"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/handle-with-care.png",
+        "sha256": "777609d89263c1b2d119889dbe9ee3cd12858d7ee072dd52ada8142be142e5ee",
+        "bytes": 2756
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/moving-room",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/moving-room.json",
+      "sha256": "58a649375b3d4638c6611709b9966f28af8d3558de5305d45765fc44688a8bf6",
+      "bytes": 3112,
+      "title": "Moving Box Room",
+      "description": "Moving box with the room in giant type and box count",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "moving",
+        "box",
+        "room",
+        "house",
+        "shipping",
+        "removal",
+        "house move",
+        "carton"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/moving-room.png",
+        "sha256": "409df8d54a2fc5839ceb17b93d209eb28fc30fe68d19dd1814f26c046e5ad8fc",
+        "bytes": 2432
+      }
+    },
+    {
+      "kind": "template",
+      "id": "shipping/open-first",
+      "schema": "p1l-template/1",
+      "path": "templates/shipping/open-first.json",
+      "sha256": "225ee8137f1da55f5b10fae81eecc9aa592f09e38bceb0b339dd42a1df5dbb9d",
+      "bytes": 2709,
+      "title": "Open First",
+      "description": "OPEN FIRST box for moving-day essentials",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "shipping",
+      "tags": [
+        "moving",
+        "box",
+        "essentials",
+        "first",
+        "shipping",
+        "removal",
+        "carton"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/shipping/open-first.png",
+        "sha256": "112885dce37077173964bd3e59157ede3b00beea3ba6d1eec26b50e02852b0c3",
+        "bytes": 2828
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/bin-icon-list",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/bin-icon-list.json",
+      "sha256": "8890715421551c553dc39a93164cc6d02159c801b103c7e95d691beb06132fb2",
+      "bytes": 4960,
+      "title": "Bin Icon List",
+      "description": "Storage bin with an icon, a big name and up to three content lines",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "bin",
+        "icon",
+        "contents",
+        "list",
+        "box",
+        "tote",
+        "crate",
+        "drawer",
+        "organiser"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/bin-icon-list.png",
+        "sha256": "94342ae3e822f62e4ec0ec7e5235d093f2578a8d6f0f4064ec11981fbf9a9a4e",
+        "bytes": 3087
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/bin-qr",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/bin-qr.json",
+      "sha256": "4fdabc46be56e2ffa5428bed767b9f82687bb8f09ec30b45cd02291581f09277",
+      "bytes": 2957,
+      "title": "Bin with QR",
+      "description": "Storage bin with contents, location and a QR code",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "bin",
+        "qr",
+        "inventory",
+        "box",
+        "tote",
+        "crate",
+        "garage",
+        "attic"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/bin-qr.png",
+        "sha256": "ee46a008a8a930f095bbfa2054ecb81298915578c64686d91a819d91f5086ca1",
+        "bytes": 2638
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/cable-box",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/cable-box.json",
+      "sha256": "6445e4c8f5ff2bfa6a64af06c7bfa2d3ea65b89572c4e79c6224e45237d02076",
+      "bytes": 3968,
+      "title": "Cable Box",
+      "description": "Box of cables sorted by type: big type name, what's inside, count",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "cable",
+        "leads",
+        "usb",
+        "hdmi",
+        "charger",
+        "wires",
+        "box",
+        "adaptor",
+        "cords"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/cable-box.png",
+        "sha256": "b4e76da5f63744691f9c70ed51abb8aaba72c0c4a06fffc4ddc6da7d3eccea2b",
+        "bytes": 2910
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/drawer-mini",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/drawer-mini.json",
+      "sha256": "bfbd6fd228512ff9a1775b68d9adc48f7435b4db63fad855155fb57e15df53ab",
+      "bytes": 2058,
+      "title": "Mini Drawer",
+      "description": "Small parts-organiser drawer: one short name as big as it goes",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "drawer",
+        "organiser",
+        "small parts",
+        "screws",
+        "cabinet",
+        "bin",
+        "hardware"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/drawer-mini.png",
+        "sha256": "e7d7abee7a14a4223a0c7b7df2eae802f89f195d10180c4213ff7766c0fef86d",
+        "bytes": 2210
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/inventory-item",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/inventory-item.json",
+      "sha256": "98a9ae21dcb572b0066ccffb60bb3ffe7d051babe7dc9c24e4a184c8cd3c320d",
+      "bytes": 4657,
+      "title": "Inventory Item",
+      "description": "Stock item with SKU, quantity, reorder point and QR",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "inventory",
+        "sku",
+        "stock",
+        "qr",
+        "reorder",
+        "part",
+        "warehouse"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/inventory-item.png",
+        "sha256": "bb216e1842a255588fad03cfa088264bc39d1ae2f85922dbb674b1b969f7546a",
+        "bytes": 2375
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/shelf-location",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/shelf-location.json",
+      "sha256": "2a3488f7414b21137a717e52a35dd59840358f57614a6816fa8286571ca44e0b",
+      "bytes": 2774,
+      "title": "Shelf Location",
+      "description": "Aisle, bay and shelf code, readable across the room",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "shelf",
+        "location",
+        "aisle",
+        "warehouse",
+        "rack",
+        "bay"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/shelf-location.png",
+        "sha256": "7ad690ca4a9bf321d3e6378873d1daaf805d4fd09ec935c0b466d0f07e5db417",
+        "bytes": 2571
+      }
+    },
+    {
+      "kind": "template",
+      "id": "storage/shelf-sign-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/storage/shelf-sign-tall.json",
+      "sha256": "493ea18f444e73f3c6551715c84c24ca30e2ca44888eff2ff0ae04b8a19a6471",
+      "bytes": 4959,
+      "title": "Shelf Sign Tall",
+      "description": "Tall shelf sign with a big icon, name and location",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "storage",
+      "tags": [
+        "storage",
+        "shelf",
+        "sign",
+        "bin",
+        "location",
+        "rack",
+        "aisle",
+        "warehouse"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/storage/shelf-sign-tall.png",
+        "sha256": "611169d264b9abac3ec83e11ff38e88c164590c658ca9f9c8c962f755800f95b",
+        "bytes": 5178
+      }
+    },
+    {
+      "kind": "template",
+      "id": "workshop/battery-pack",
+      "schema": "p1l-template/1",
+      "path": "templates/workshop/battery-pack.json",
+      "sha256": "568ef571d1e4628fcd67a9bca19a11a6fa70d869421bb97aa344961df26e41ae",
+      "bytes": 5631,
+      "title": "Battery Pack",
+      "description": "Power-tool battery: big volts and Ah, pack number, date bought, owner",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "workshop",
+      "tags": [
+        "workshop",
+        "battery",
+        "power tool",
+        "cordless",
+        "drill",
+        "charger",
+        "volts",
+        "amp hours",
+        "pack"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/workshop/battery-pack.png",
+        "sha256": "80c79808290095df140b1991f63b46733033a326fc9a4a77b2b74c044b6bb2c5",
+        "bytes": 3488
+      }
+    },
+    {
+      "kind": "template",
+      "id": "workshop/drawer-hardware",
+      "schema": "p1l-template/1",
+      "path": "templates/workshop/drawer-hardware.json",
+      "sha256": "8d4bc7f875d980643b2ca23cc56a772190c693cdfe660e4f678181db36ffd335",
+      "bytes": 3433,
+      "title": "Hardware Drawer",
+      "description": "Screw and bolt drawer with size, head type and material",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "workshop",
+      "tags": [
+        "workshop",
+        "screws",
+        "bolts",
+        "drawer",
+        "fixings",
+        "hardware",
+        "screw",
+        "nut",
+        "washer",
+        "fastener"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/workshop/drawer-hardware.png",
+        "sha256": "ee5e0ffeef3c6ea2a9ef9ef801f376fe7c83d2f4b96c2e35cb342167968044fa",
+        "bytes": 3322
+      }
+    },
+    {
+      "kind": "template",
+      "id": "workshop/project-box",
+      "schema": "p1l-template/1",
+      "path": "templates/workshop/project-box.json",
+      "sha256": "37cc18e75a90bea78810e6f737bde693af3640be5dd17b24d9b0b9f1fe829b21",
+      "bytes": 3883,
+      "title": "Project Box",
+      "description": "Job or project box with client or room, status and start date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "workshop",
+      "tags": [
+        "workshop",
+        "project",
+        "job",
+        "box",
+        "status",
+        "client",
+        "tote",
+        "diy",
+        "work in progress"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/workshop/project-box.png",
+        "sha256": "ee8c390055a990d471afc8c88ecdf14fb17e8c27e551decf1e6298e14e9181f2",
+        "bytes": 3543
+      }
+    },
+    {
+      "kind": "template",
+      "id": "workshop/tool-shadow",
+      "schema": "p1l-template/1",
+      "path": "templates/workshop/tool-shadow.json",
+      "sha256": "fac4bb18c2ff0bcbe2e9959c51ca9b66d749cc1a7bdba0ba9b31ec103ab0208f",
+      "bytes": 5395,
+      "title": "Tool Spot",
+      "description": "Marks where a tool lives on a pegboard or shelf",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "workshop",
+      "tags": [
+        "workshop",
+        "tool",
+        "pegboard",
+        "shelf",
+        "shadow-board",
+        "organiser",
+        "garage"
+      ],
+      "sizes": [
+        "30x50",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/workshop/tool-shadow.png",
+        "sha256": "b0999cf68769a6d393060dd3691f34e7dbd0fea230fc1d69c6fd402200932cdd",
+        "bytes": 2243
+      }
+    },
+    {
+      "kind": "template",
+      "id": "workshop/toolbox-inventory-tall",
+      "schema": "p1l-template/1",
+      "path": "templates/workshop/toolbox-inventory-tall.json",
+      "sha256": "b847ca33b8d67313a3fbcebe592a254a9c64cf76574de3e87876f92a92e892a1",
+      "bytes": 20567,
+      "title": "Toolbox Inventory Tall",
+      "description": "Tall toolbox lid checklist with owner and check date",
+      "version": "1",
+      "license": "CC0-1.0",
+      "category": "workshop",
+      "tags": [
+        "workshop",
+        "toolbox",
+        "inventory",
+        "checklist",
+        "kit",
+        "case",
+        "contents"
+      ],
+      "sizes": [
+        "50x80",
+        "40x60"
+      ],
+      "thumbnail": {
+        "path": "previews/workshop/toolbox-inventory-tall.png",
+        "sha256": "cbf0399bd912776e4cadebeb8518e358cc5d46f6d3d2eb9f8b7f79d799be2167",
+        "bytes": 6187
+      }
+    }
+  ]
+}

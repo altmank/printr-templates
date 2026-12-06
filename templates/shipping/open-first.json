@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "shipping/open-first",
+  "name": "Open First",
+  "description": "OPEN FIRST box for moving-day essentials",
+  "tags": [
+    "moving",
+    "box",
+    "essentials",
+    "first",
+    "shipping",
+    "removal",
+    "carton"
+  ],
+  "category": "shipping",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/badge",
+  "zones": [
+    {
+      "id": "band",
+      "h": 24
+    },
+    {
+      "id": "name",
+      "y": 44,
+      "h": 184
+    }
+  ],
+  "fields": [
+    {
+      "id": "contents",
+      "label": "Contents",
+      "placeholder": "Kettle, chargers, bedding",
+      "type": "text",
+      "maxLength": 34
+    },
+    {
+      "id": "owner",
+      "label": "Owner",
+      "placeholder": "The Okafors",
+      "type": "text",
+      "maxLength": 24
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stripes",
+      "zone": "band",
+      "type": "rect",
+      "fill": {
+        "pattern": "hatch",
+        "width": 8,
+        "gap": 8,
+        "angle": 45
+      }
+    },
+    {
+      "id": "body",
+      "zone": "name",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "hero",
+          "grow": 1,
+          "type": "text",
+          "text": "OPEN FIRST",
+          "font": "archivo-black",
+          "size": 96,
+          "weight": 900,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 40,
+          "maxSize": 96,
+          "maxLines": 2,
+          "lineHeight": 1,
+          "letterSpacing": -1
+        },
+        {
+          "id": "contents",
+          "h": 32,
+          "type": "text",
+          "text": "{contents}",
+          "size": 28,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "owner",
+          "h": 20,
+          "type": "text",
+          "text": "{owner|upper}",
+          "size": 18,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "ellipsis": true,
+          "letterSpacing": 1,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

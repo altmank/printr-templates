@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "kitchen/opened-on",
+  "name": "Opened On",
+  "description": "Opened jar or bottle: when it was opened and the date to use it by",
+  "tags": [
+    "kitchen",
+    "opened",
+    "use by",
+    "date",
+    "jar",
+    "bottle",
+    "sauce",
+    "fridge",
+    "once opened"
+  ],
+  "category": "kitchen",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "item",
+      "label": "Product",
+      "placeholder": "Pesto",
+      "required": true,
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "opened",
+      "label": "Opened",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "days",
+      "label": "Use within",
+      "help": "Leave empty to hide the use-by date",
+      "type": "number",
+      "min": 1,
+      "max": 365,
+      "step": 1,
+      "unit": "days"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 12,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "item",
+          "grow": 1,
+          "type": "text",
+          "text": "{item}",
+          "size": 96,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "rule",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "dates",
+          "h": 64,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 16,
+            "align": "end"
+          },
+          "children": [
+            {
+              "id": "opened_col",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "opened_k",
+                  "h": 20,
+                  "type": "text",
+                  "text": "OPENED",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "opened",
+                  "h": 40,
+                  "type": "text",
+                  "text": "{opened|ddd D MMM}",
+                  "size": 32,
+                  "weight": 800,
+                  "align": "left",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1
+                }
+              ]
+            },
+            {
+              "id": "use_col",
+              "visibleIf": "days",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "use_k",
+                  "h": 20,
+                  "type": "text",
+                  "text": "USE BY · {days|plural:# DAY:# DAYS}",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "fit": "shrink",
+                  "minSize": 15,
+                  "maxLines": 1,
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "use_by",
+                  "h": 40,
+                  "type": "text",
+                  "text": "{opened|add:{days}d|ddd D MMM}",
+                  "size": 32,
+                  "weight": 800,
+                  "align": "left",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1,
+                  "invert": true,
+                  "radius": 8,
+                  "padding": [
+                    0,
+                    8
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

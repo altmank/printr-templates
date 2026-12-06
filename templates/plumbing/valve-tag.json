@@ -1,0 +1,131 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "plumbing/valve-tag",
+  "name": "Valve Tag",
+  "description": "Valve number, the service it controls, normal position",
+  "tags": [
+    "plumbing",
+    "valve",
+    "tag",
+    "heating",
+    "maintenance",
+    "isolation",
+    "radiator",
+    "boiler"
+  ],
+  "category": "plumbing",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "valve",
+      "label": "Valve no.",
+      "placeholder": "V-12",
+      "required": true,
+      "type": "text",
+      "maxLength": 10
+    },
+    {
+      "id": "service",
+      "label": "Service",
+      "placeholder": "Boiler feed",
+      "required": true,
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "normal",
+      "label": "Normal position",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "NORMALLY OPEN",
+        "NORMALLY CLOSED"
+      ],
+      "default": "NORMALLY OPEN"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "valve",
+          "grow": 1,
+          "type": "text",
+          "text": "{valve|upper}",
+          "font": "jetbrains-mono",
+          "size": 110,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 32,
+          "maxSize": 124,
+          "maxLines": 1,
+          "ellipsis": true,
+          "textBox": "cap"
+        },
+        {
+          "id": "service",
+          "h": 40,
+          "type": "text",
+          "text": "{service}",
+          "size": 32,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "normal",
+          "w": 296,
+          "h": 40,
+          "anchor": "center",
+          "type": "text",
+          "text": "{normal|upper}",
+          "size": 24,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1,
+          "invert": true,
+          "radius": "pill",
+          "padding": [
+            0,
+            12
+          ]
+        }
+      ]
+    }
+  ]
+}

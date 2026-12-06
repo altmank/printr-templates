@@ -1,0 +1,218 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "assets/asset-card-tall",
+  "name": "Asset Card Tall",
+  "description": "Tall asset card with owner, asset ID and a large QR",
+  "tags": [
+    "asset",
+    "qr",
+    "inventory",
+    "it",
+    "serial",
+    "equipment",
+    "tracking"
+  ],
+  "category": "assets",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "50x80",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "zones": [
+    {
+      "id": "main",
+      "name": "Owner, ID and QR",
+      "x": 12,
+      "y": 12,
+      "right": 12,
+      "bottom": 84,
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch"
+      }
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "x": 12,
+      "h": 64,
+      "right": 12,
+      "bottom": 12
+    }
+  ],
+  "fields": [
+    {
+      "id": "asset_id",
+      "label": "Asset no.",
+      "help": "Counts up per copy",
+      "required": true,
+      "type": "counter",
+      "start": 1,
+      "step": 1,
+      "pad": 5,
+      "prefix": "IT-"
+    },
+    {
+      "id": "org",
+      "label": "Owner",
+      "placeholder": "Harbor Lane Design",
+      "required": true,
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "url",
+      "label": "QR link",
+      "help": "Leave empty to encode the asset ID",
+      "placeholder": "assets.example.org/IT-00042",
+      "type": "text",
+      "maxLength": 80
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "placeholder": "IT desk ext. 4400",
+      "type": "text",
+      "maxLength": 40
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "org_kicker",
+      "h": 20,
+      "zone": "main",
+      "type": "text",
+      "text": "PROPERTY OF",
+      "size": 18,
+      "weight": 700,
+      "valign": "top",
+      "letterSpacing": 1
+    },
+    {
+      "id": "org",
+      "h": 76,
+      "zone": "main",
+      "type": "text",
+      "text": "{org}",
+      "size": 36,
+      "weight": 800,
+      "valign": "top",
+      "fit": "shrink",
+      "wrap": true,
+      "minSize": 24,
+      "maxLines": 2,
+      "ellipsis": true,
+      "lineHeight": 1.05
+    },
+    {
+      "id": "top_rule",
+      "h": 3,
+      "zone": "main",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "asset_id",
+      "h": 88,
+      "zone": "main",
+      "type": "text",
+      "text": "{asset_id}",
+      "font": "jetbrains-mono",
+      "size": 112,
+      "weight": 800,
+      "valign": "middle",
+      "fit": "fill",
+      "minSize": 40,
+      "maxSize": 112,
+      "maxLines": 1,
+      "letterSpacing": -2
+    },
+    {
+      "id": "qr",
+      "zone": "main",
+      "grow": 1,
+      "type": "qr",
+      "data": "{url|or:{asset_id}}",
+      "ecc": "M",
+      "quietZone": 2
+    },
+    {
+      "id": "footer_rule",
+      "zone": "footer",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 3,
+      "sides": [
+        "top"
+      ]
+    },
+    {
+      "id": "contact_block",
+      "visibleIf": "contact",
+      "zone": "footer",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch"
+      },
+      "padding": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "contact_kicker",
+          "h": 20,
+          "type": "text",
+          "text": "IF FOUND, CONTACT",
+          "size": 18,
+          "weight": 700,
+          "valign": "top",
+          "letterSpacing": 1
+        },
+        {
+          "id": "contact",
+          "h": 28,
+          "type": "text",
+          "text": "{contact}",
+          "size": 24,
+          "weight": 700,
+          "valign": "top",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true
+        }
+      ]
+    },
+    {
+      "id": "scan_hint",
+      "visibleIf": "!contact",
+      "h": 48,
+      "zone": "footer",
+      "anchor": "bottom",
+      "type": "text",
+      "text": "SCAN FOR ASSET DETAILS",
+      "size": 18,
+      "weight": 700,
+      "align": "center",
+      "valign": "middle",
+      "letterSpacing": 1
+    }
+  ]
+}

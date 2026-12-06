@@ -1,0 +1,169 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "lab/sample-id",
+  "name": "Sample",
+  "description": "Numbered sample with type, date, initials and QR",
+  "tags": [
+    "lab",
+    "sample",
+    "id",
+    "qr",
+    "serial",
+    "specimen",
+    "tube",
+    "vial"
+  ],
+  "category": "lab",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/qr-right",
+  "fields": [
+    {
+      "id": "sample_id",
+      "label": "Sample no.",
+      "help": "Counts up for each copy in a print run",
+      "type": "counter",
+      "start": 1,
+      "step": 1,
+      "pad": 4,
+      "prefix": "S-",
+      "default": 42
+    },
+    {
+      "id": "type",
+      "label": "Sample type",
+      "placeholder": "Soil, 0–10 cm",
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "date",
+      "label": "Date",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "by",
+      "label": "Initials",
+      "placeholder": "AK",
+      "type": "text",
+      "maxLength": 6
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "main",
+      "zone": "main",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 6,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "sample_id",
+          "grow": 1,
+          "type": "text",
+          "text": "{sample_id}",
+          "font": "jetbrains-mono",
+          "size": 64,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "letterSpacing": -1,
+          "textBox": "cap"
+        },
+        {
+          "id": "type",
+          "h": 52,
+          "type": "text",
+          "text": "{type}",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "valign": "top",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 18,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "rule",
+          "h": 2,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "meta",
+          "h": 28,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "date",
+              "h": 28,
+              "type": "text",
+              "text": "{date|D MMM YY|upper}",
+              "size": 24,
+              "weight": 800,
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            },
+            {
+              "id": "by",
+              "h": 28,
+              "grow": 1,
+              "type": "text",
+              "text": "{by|upper|pre:BY }",
+              "size": 24,
+              "weight": 800,
+              "align": "right",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "w": 128,
+      "h": 128,
+      "zone": "side",
+      "anchor": "center",
+      "type": "qr",
+      "data": "{sample_id}",
+      "ecc": "M",
+      "quietZone": 2
+    }
+  ]
+}

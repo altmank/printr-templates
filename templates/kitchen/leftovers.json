@@ -1,0 +1,152 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "kitchen/leftovers",
+  "name": "Leftovers",
+  "description": "Fridge tub with the dish, cooked date and eat-by date",
+  "tags": [
+    "kitchen",
+    "leftovers",
+    "fridge",
+    "date",
+    "food",
+    "tupperware",
+    "meal",
+    "use by"
+  ],
+  "category": "kitchen",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body-footer",
+  "zones": [
+    {
+      "id": "footer",
+      "x": 0,
+      "right": 0
+    }
+  ],
+  "fields": [
+    {
+      "id": "dish",
+      "label": "Dish",
+      "placeholder": "Chicken curry",
+      "required": true,
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "cooked",
+      "label": "Cooked",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "days",
+      "label": "Keeps for",
+      "help": "Eat-by date = cooked date + these days",
+      "required": true,
+      "type": "number",
+      "min": 1,
+      "max": 14,
+      "step": 1,
+      "unit": "days"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "head",
+      "zone": "header",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "start"
+      },
+      "children": [
+        {
+          "id": "head_icon",
+          "w": 32,
+          "h": 32,
+          "type": "icon",
+          "icon": "lucide:soup",
+          "strokeWidth": 2.5
+        },
+        {
+          "id": "cooked",
+          "h": 40,
+          "grow": 1,
+          "type": "text",
+          "text": "COOKED {cooked|ddd D MMM|upper}",
+          "size": 24,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "letterSpacing": 1
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "w": 360,
+      "h": 3,
+      "zone": "header",
+      "anchor": "bottom",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "dish",
+      "zone": "body",
+      "type": "text",
+      "text": "{dish}",
+      "size": 64,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "wrap": true,
+      "minSize": 28,
+      "maxSize": 64,
+      "maxLines": 2,
+      "ellipsis": true,
+      "lineHeight": 1.05,
+      "textBox": "em"
+    },
+    {
+      "id": "band",
+      "zone": "footer",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "eat_by",
+      "zone": "footer",
+      "type": "text",
+      "text": "EAT BY {cooked|add:{days}d|ddd D MMM|upper}",
+      "size": 24,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "letterSpacing": 1,
+      "color": "white"
+    }
+  ]
+}

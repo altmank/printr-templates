@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "basics/title-subtitle",
+  "name": "Title & Subtitle",
+  "description": "A big title over a smaller subtitle",
+  "tags": [
+    "basic",
+    "title",
+    "general",
+    "quick",
+    "text",
+    "heading",
+    "simple"
+  ],
+  "category": "basics",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "title",
+      "label": "Title",
+      "placeholder": "Cables",
+      "required": true,
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "subtitle",
+      "label": "Subtitle",
+      "placeholder": "USB-C and chargers",
+      "type": "text",
+      "maxLength": 60
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "title",
+          "grow": 3,
+          "type": "text",
+          "text": "{title}",
+          "size": 120,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 150,
+          "maxLines": 2,
+          "textBox": "cap"
+        },
+        {
+          "id": "subtitle",
+          "grow": 1,
+          "type": "text",
+          "text": "{subtitle}",
+          "size": 32,
+          "weight": 600,
+          "align": "center",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 24,
+          "maxLines": 2,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

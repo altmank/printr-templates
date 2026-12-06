@@ -1,0 +1,207 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "kitchen/preserve-jar",
+  "name": "Preserve Jar",
+  "description": "Homemade jam, chutney or pickle with date made and batch",
+  "tags": [
+    "kitchen",
+    "jam",
+    "chutney",
+    "pickle",
+    "preserve",
+    "homemade",
+    "jar",
+    "marmalade",
+    "canning",
+    "batch"
+  ],
+  "category": "kitchen",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "Damson jam",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "subtitle",
+      "label": "Flavour",
+      "placeholder": "Plum & ginger",
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "made",
+      "label": "Date made",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "batch",
+      "label": "Batch no.",
+      "placeholder": "3",
+      "type": "text",
+      "maxLength": 6
+    },
+    {
+      "id": "weeks",
+      "label": "Weeks to mature",
+      "help": "Shows a ready-from date. Leave empty to hide",
+      "type": "number",
+      "min": 1,
+      "max": 52,
+      "step": 1,
+      "unit": "weeks"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "name",
+          "grow": 1,
+          "type": "text",
+          "text": "{name}",
+          "font": "roboto-slab",
+          "size": 96,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "em"
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "text": "{subtitle}",
+          "font": "roboto-slab",
+          "size": 28,
+          "weight": 600,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "rule",
+          "h": 2,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "foot",
+          "h": 44,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "dates",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "stretch",
+                "justify": "center"
+              },
+              "children": [
+                {
+                  "id": "made",
+                  "h": 20,
+                  "type": "text",
+                  "text": "MADE {made|D MMM YY|upper}",
+                  "size": 18,
+                  "weight": 700,
+                  "align": "left",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 15,
+                  "maxLines": 1,
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "ready",
+                  "visibleIf": "weeks",
+                  "h": 20,
+                  "type": "text",
+                  "text": "READY FROM {made|add:{weeks}w|D MMM YY|upper}",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 15,
+                  "maxLines": 1,
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "id": "batch",
+              "visibleIf": "batch",
+              "w": 136,
+              "h": 36,
+              "type": "text",
+              "text": "BATCH {batch|upper}",
+              "size": 18,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 15,
+              "maxLines": 1,
+              "letterSpacing": 1,
+              "invert": true,
+              "radius": "pill",
+              "padding": [
+                0,
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "storage/bin-icon-list",
+  "name": "Bin Icon List",
+  "description": "Storage bin with an icon, a big name and up to three content lines",
+  "tags": [
+    "storage",
+    "bin",
+    "icon",
+    "contents",
+    "list",
+    "box",
+    "tote",
+    "crate",
+    "drawer",
+    "organiser"
+  ],
+  "category": "storage",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/icon-left",
+  "zones": [
+    {
+      "id": "text",
+      "x": 124
+    }
+  ],
+  "fields": [
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "Craft box",
+      "required": true,
+      "type": "text",
+      "maxLength": 20
+    },
+    {
+      "id": "icon",
+      "label": "Icon",
+      "help": "Or any icon id, e.g. lucide:hammer",
+      "required": true,
+      "type": "choice",
+      "options": [
+        {
+          "value": "lucide:box",
+          "label": "Box"
+        },
+        {
+          "value": "lucide:package",
+          "label": "Package"
+        },
+        {
+          "value": "lucide:wrench",
+          "label": "Wrench"
+        },
+        {
+          "value": "lucide:hammer",
+          "label": "Hammer"
+        },
+        {
+          "value": "lucide:screwdriver",
+          "label": "Screwdriver"
+        },
+        {
+          "value": "lucide:plug",
+          "label": "Plug"
+        },
+        {
+          "value": "lucide:cable",
+          "label": "Cable"
+        },
+        {
+          "value": "lucide:battery-full",
+          "label": "Battery"
+        },
+        {
+          "value": "lucide:lightbulb",
+          "label": "Lightbulb"
+        },
+        {
+          "value": "lucide:paintbrush",
+          "label": "Paintbrush"
+        },
+        {
+          "value": "lucide:book-open",
+          "label": "Book"
+        },
+        {
+          "value": "lucide:shirt",
+          "label": "Shirt"
+        },
+        {
+          "value": "lucide:toy-brick",
+          "label": "Toy brick"
+        },
+        {
+          "value": "lucide:heart",
+          "label": "Heart (gifts)"
+        },
+        {
+          "value": "lucide:cooking-pot",
+          "label": "Cooking pot"
+        },
+        {
+          "value": "lucide:sprout",
+          "label": "Sprout"
+        }
+      ],
+      "default": "lucide:paintbrush",
+      "allowCustom": true
+    },
+    {
+      "id": "line1",
+      "label": "Line 1",
+      "placeholder": "Acrylic paints",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "line2",
+      "label": "Line 2",
+      "placeholder": "Brushes and palettes",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "line3",
+      "label": "Line 3",
+      "placeholder": "Glue gun, sticks",
+      "type": "text",
+      "maxLength": 24
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "icon",
+      "w": 96,
+      "h": 96,
+      "zone": "icon",
+      "anchor": "center",
+      "type": "icon",
+      "icon": "{icon}",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "stack",
+      "zone": "text",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "name",
+          "grow": 1,
+          "type": "text",
+          "text": "{name}",
+          "size": 96,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "rule",
+          "visibleIf": "line1|line2|line3",
+          "h": 2,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "line1",
+          "type": "text",
+          "text": "{line1}",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "line2",
+          "type": "text",
+          "text": "{line2}",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "line3",
+          "type": "text",
+          "text": "{line3}",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "workshop/battery-pack",
+  "name": "Battery Pack",
+  "description": "Power-tool battery: big volts and Ah, pack number, date bought, owner",
+  "tags": [
+    "workshop",
+    "battery",
+    "power tool",
+    "cordless",
+    "drill",
+    "charger",
+    "volts",
+    "amp hours",
+    "pack"
+  ],
+  "category": "workshop",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/icon-left",
+  "zones": [
+    {
+      "id": "icon",
+      "name": "Numbers",
+      "w": 160
+    },
+    {
+      "id": "text",
+      "x": 188
+    }
+  ],
+  "fields": [
+    {
+      "id": "volts",
+      "label": "Voltage",
+      "required": true,
+      "type": "number",
+      "min": 3,
+      "max": 120,
+      "step": 0.1,
+      "unit": "V"
+    },
+    {
+      "id": "ah",
+      "label": "Capacity",
+      "required": true,
+      "type": "number",
+      "min": 0.5,
+      "max": 20,
+      "step": 0.5,
+      "unit": "Ah"
+    },
+    {
+      "id": "brand",
+      "label": "Brand",
+      "placeholder": "Makita LXT",
+      "required": true,
+      "type": "text",
+      "maxLength": 20
+    },
+    {
+      "id": "pack",
+      "label": "Pack",
+      "placeholder": "2 of 3",
+      "type": "text",
+      "maxLength": 8
+    },
+    {
+      "id": "bought",
+      "label": "Date bought",
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "owner",
+      "label": "Owner",
+      "placeholder": "R. Okafor",
+      "type": "text",
+      "maxLength": 20
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "nums",
+      "zone": "icon",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "volts",
+          "grow": 1,
+          "type": "text",
+          "text": "{volts}V",
+          "font": "barlow-condensed",
+          "size": 120,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 40,
+          "maxSize": 120,
+          "maxLines": 1,
+          "letterSpacing": -1,
+          "textBox": "cap"
+        },
+        {
+          "id": "nums_rule",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "ah",
+          "grow": 1,
+          "type": "text",
+          "text": "{ah|fixed:1}Ah",
+          "font": "barlow-condensed",
+          "size": 120,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 40,
+          "maxSize": 120,
+          "maxLines": 1,
+          "letterSpacing": -1,
+          "textBox": "cap"
+        }
+      ]
+    },
+    {
+      "id": "info",
+      "zone": "text",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 12,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "brand",
+          "type": "text",
+          "text": "{brand}",
+          "size": 32,
+          "weight": 800,
+          "align": "left",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 20,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "pack_row",
+          "visibleIf": "pack",
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 0,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "pack",
+              "w": 152,
+              "h": 36,
+              "type": "text",
+              "text": "PACK {pack|upper}",
+              "size": 18,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 15,
+              "maxLines": 1,
+              "letterSpacing": 1,
+              "invert": true,
+              "radius": "pill",
+              "padding": [
+                0,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bought_col",
+          "visibleIf": "bought",
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 4,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "bought_k",
+              "h": 20,
+              "type": "text",
+              "text": "BOUGHT",
+              "size": 18,
+              "weight": 800,
+              "align": "left",
+              "letterSpacing": 1
+            },
+            {
+              "id": "bought",
+              "h": 28,
+              "type": "text",
+              "text": "{bought|D MMM YYYY}",
+              "size": 24,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            }
+          ]
+        },
+        {
+          "id": "owner",
+          "type": "text",
+          "text": "{owner}",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 16,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

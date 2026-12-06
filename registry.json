@@ -1,0 +1,113 @@
+{
+  "name": "PrintR community templates",
+  "categories": [
+    {
+      "id": "basics",
+      "name": "Basics",
+      "icon": "lucide:tag",
+      "order": 1
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen & pantry",
+      "icon": "lucide:chef-hat",
+      "order": 2
+    },
+    {
+      "id": "freezer",
+      "name": "Freezer",
+      "icon": "lucide:snowflake",
+      "order": 3
+    },
+    {
+      "id": "storage",
+      "name": "Storage & bins",
+      "icon": "lucide:box",
+      "order": 4
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "icon": "lucide:wrench",
+      "order": 5
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "icon": "lucide:zap",
+      "order": 6
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "icon": "mdi:pipe",
+      "order": 7
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "icon": "lucide:sprout",
+      "order": 8
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "icon": "lucide:folder",
+      "order": 9
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping & moving",
+      "icon": "lucide:package",
+      "order": 10
+    },
+    {
+      "id": "assets",
+      "name": "Asset tags",
+      "icon": "lucide:qr-code",
+      "order": 11
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "icon": "mdi:alert",
+      "order": 12
+    },
+    {
+      "id": "retail",
+      "name": "Retail & prices",
+      "icon": "lucide:receipt",
+      "order": 13
+    },
+    {
+      "id": "badges",
+      "name": "Name badges",
+      "icon": "lucide:id-card",
+      "order": 14
+    },
+    {
+      "id": "filament",
+      "name": "3D printing",
+      "icon": "lucide:disc-3",
+      "order": 15
+    },
+    {
+      "id": "lab",
+      "name": "Lab & samples",
+      "icon": "lucide:flask-conical",
+      "order": 16
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "icon": "lucide:cpu",
+      "order": 17
+    },
+    {
+      "id": "renovation",
+      "name": "Home renovation",
+      "icon": "lucide:paint-roller",
+      "order": 18
+    }
+  ]
+}

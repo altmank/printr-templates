@@ -1,0 +1,224 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "electrical/cable-flag",
+  "name": "Cable Flag",
+  "description": "Wrap-around cable flag that reads from both sides",
+  "tags": [
+    "electrical",
+    "cable",
+    "flag",
+    "network",
+    "wrap",
+    "wire",
+    "cord",
+    "tag"
+  ],
+  "category": "electrical",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/two-columns",
+  "zones": [
+    {
+      "id": "left",
+      "padding": [
+        0,
+        12,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right",
+      "padding": [
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "id": "fold",
+      "name": "Fold line",
+      "x": "50%",
+      "y": 12,
+      "w": 4,
+      "bottom": 12
+    }
+  ],
+  "fields": [
+    {
+      "id": "id",
+      "label": "Cable ID",
+      "placeholder": "C-021",
+      "required": true,
+      "type": "text",
+      "maxLength": 10
+    },
+    {
+      "id": "from",
+      "label": "From",
+      "placeholder": "Patch panel A",
+      "type": "text",
+      "maxLength": 16
+    },
+    {
+      "id": "to",
+      "label": "To",
+      "placeholder": "Desk 4",
+      "type": "text",
+      "maxLength": 16
+    }
+  ],
+  "defaults": {
+    "font": "barlow-condensed"
+  },
+  "elements": [
+    {
+      "id": "fold_top",
+      "name": "Fold mark",
+      "w": 2,
+      "h": 16,
+      "zone": "fold",
+      "anchor": "top",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "fold_bottom",
+      "name": "Fold mark",
+      "w": 2,
+      "h": 16,
+      "zone": "fold",
+      "anchor": "bottom",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "half_l",
+      "zone": "left",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "id_l",
+          "h": 72,
+          "type": "text",
+          "text": "{id}",
+          "font": "jetbrains-mono",
+          "size": 72,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 24,
+          "maxSize": 80,
+          "maxLines": 1,
+          "ellipsis": true,
+          "textBox": "cap"
+        },
+        {
+          "id": "from_l",
+          "type": "text",
+          "text": "{from|pre:From }",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "to_l",
+          "type": "text",
+          "text": "{to|pre:To }",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    },
+    {
+      "id": "half_r",
+      "zone": "right",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "id_r",
+          "h": 72,
+          "type": "text",
+          "text": "{id}",
+          "font": "jetbrains-mono",
+          "size": 72,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 24,
+          "maxSize": 80,
+          "maxLines": 1,
+          "ellipsis": true,
+          "textBox": "cap"
+        },
+        {
+          "id": "from_r",
+          "type": "text",
+          "text": "{from|pre:From }",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "to_r",
+          "type": "text",
+          "text": "{to|pre:To }",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

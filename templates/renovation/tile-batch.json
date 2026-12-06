@@ -1,0 +1,282 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "renovation/tile-batch",
+  "name": "Tile Batch",
+  "description": "Leftover tile box: tile name, batch number, room and how many are left",
+  "tags": [
+    "renovation",
+    "tiles",
+    "batch",
+    "lot",
+    "shade",
+    "spare",
+    "leftover",
+    "bathroom",
+    "flooring"
+  ],
+  "category": "renovation",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Tile name",
+      "placeholder": "Metro white gloss",
+      "required": true,
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "batch",
+      "label": "Batch no.",
+      "help": "From the box; also called lot or shade number",
+      "placeholder": "B24-0917-3",
+      "required": true,
+      "type": "text",
+      "maxLength": 16
+    },
+    {
+      "id": "room",
+      "label": "Room",
+      "placeholder": "Bathroom",
+      "type": "text",
+      "maxLength": 20
+    },
+    {
+      "id": "qty",
+      "label": "Left over",
+      "type": "number",
+      "min": 0,
+      "max": 9999,
+      "step": 0.5
+    },
+    {
+      "id": "unit",
+      "label": "Unit",
+      "type": "choice",
+      "options": [
+        "tiles",
+        "m²",
+        "boxes"
+      ],
+      "default": "tiles"
+    },
+    {
+      "id": "date",
+      "label": "Date fitted",
+      "type": "date",
+      "default": "today"
+    }
+  ],
+  "defaults": {
+    "font": "barlow-condensed"
+  },
+  "elements": [
+    {
+      "id": "main",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "start"
+      },
+      "children": [
+        {
+          "id": "name",
+          "grow": 1,
+          "type": "text",
+          "text": "{name}",
+          "size": 72,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 28,
+          "maxSize": 88,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "em"
+        },
+        {
+          "id": "batch_row",
+          "h": 44,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "batch_k",
+              "type": "text",
+              "text": "BATCH",
+              "size": 18,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "letterSpacing": 1
+            },
+            {
+              "id": "batch",
+              "grow": 1,
+              "type": "text",
+              "text": "{batch}",
+              "font": "jetbrains-mono",
+              "size": 40,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 24,
+              "maxLines": 1,
+              "ellipsis": true
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "visibleIf": "room|qty|date",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "stats",
+          "visibleIf": "room|qty|date",
+          "h": 44,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 16,
+            "align": "start",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "room_col",
+              "visibleIf": "room",
+              "grow": 1,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 2,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "room_k",
+                  "h": 18,
+                  "type": "text",
+                  "text": "ROOM",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "room",
+                  "h": 24,
+                  "type": "text",
+                  "text": "{room}",
+                  "size": 24,
+                  "weight": 700,
+                  "align": "left",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1,
+                  "ellipsis": true
+                }
+              ]
+            },
+            {
+              "id": "qty_col",
+              "visibleIf": "qty",
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 2,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "qty_k",
+                  "h": 18,
+                  "type": "text",
+                  "text": "LEFT",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "qty",
+                  "h": 24,
+                  "type": "text",
+                  "text": "{qty}{unit|pre: }",
+                  "size": 24,
+                  "weight": 800,
+                  "align": "left",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1
+                }
+              ]
+            },
+            {
+              "id": "date_col",
+              "visibleIf": "date",
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 2,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "date_k",
+                  "h": 18,
+                  "type": "text",
+                  "text": "FITTED",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "date",
+                  "h": 24,
+                  "type": "text",
+                  "text": "{date|D MMM YY}",
+                  "size": 24,
+                  "weight": 800,
+                  "align": "left",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

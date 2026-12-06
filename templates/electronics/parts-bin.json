@@ -1,0 +1,202 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "electronics/parts-bin",
+  "name": "Parts Bin",
+  "description": "Component drawer with value, type, package and count",
+  "tags": [
+    "electronics",
+    "components",
+    "drawer",
+    "resistor",
+    "smd",
+    "capacitor"
+  ],
+  "category": "electronics",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "value",
+      "label": "Value",
+      "placeholder": "10 kΩ",
+      "required": true,
+      "type": "text",
+      "maxLength": 16
+    },
+    {
+      "id": "part",
+      "label": "Part",
+      "placeholder": "Resistor 1 %",
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "package",
+      "label": "Package",
+      "type": "choice",
+      "options": [
+        "0402",
+        "0603",
+        "0805",
+        "1206",
+        "THT",
+        "SOT-23",
+        "SOIC-8"
+      ],
+      "default": "0805",
+      "allowCustom": true
+    },
+    {
+      "id": "qty",
+      "label": "Quantity",
+      "placeholder": "100",
+      "type": "text",
+      "maxLength": 5
+    },
+    {
+      "id": "url",
+      "label": "Link",
+      "help": "Datasheet or reorder link; printed as a QR code",
+      "placeholder": "lcsc.com/product-detail/C17414.html",
+      "type": "text",
+      "maxLength": 80
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "row",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 12,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "main",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 6,
+            "align": "stretch",
+            "justify": "center"
+          },
+          "children": [
+            {
+              "id": "value",
+              "grow": 1,
+              "type": "text",
+              "text": "{value}",
+              "size": 120,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 32,
+              "maxLines": 1,
+              "letterSpacing": -2,
+              "textBox": "cap"
+            },
+            {
+              "id": "part",
+              "h": 32,
+              "type": "text",
+              "text": "{part}",
+              "size": 28,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true
+            },
+            {
+              "id": "rule",
+              "visibleIf": "package|qty",
+              "h": 3,
+              "type": "rect",
+              "fill": "black"
+            },
+            {
+              "id": "facts",
+              "visibleIf": "package|qty",
+              "h": 40,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "package",
+                  "visibleIf": "package",
+                  "w": 152,
+                  "h": 40,
+                  "type": "text",
+                  "text": "{package}",
+                  "font": "jetbrains-mono",
+                  "size": 24,
+                  "weight": 800,
+                  "align": "center",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 24,
+                  "maxLines": 1,
+                  "textBox": "cap",
+                  "invert": true,
+                  "radius": "pill",
+                  "padding": [
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "id": "qty",
+                  "h": 40,
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{qty|pre:×}",
+                  "size": 24,
+                  "weight": 800,
+                  "align": "right",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "qr",
+          "visibleIf": "url",
+          "w": 128,
+          "type": "qr",
+          "data": "{url}",
+          "ecc": "L",
+          "quietZone": 1
+        }
+      ]
+    }
+  ]
+}

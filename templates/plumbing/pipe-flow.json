@@ -1,0 +1,119 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "plumbing/pipe-flow",
+  "name": "Pipe Marker",
+  "description": "Pipe marker with what it carries and flow direction",
+  "tags": [
+    "plumbing",
+    "pipe",
+    "flow",
+    "water",
+    "heating",
+    "gas",
+    "boiler"
+  ],
+  "category": "plumbing",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "zones": [
+    {
+      "id": "body",
+      "bottom": 72
+    },
+    {
+      "id": "band",
+      "name": "Arrow band",
+      "x": 12,
+      "h": 48,
+      "right": 12,
+      "bottom": 16
+    }
+  ],
+  "fields": [
+    {
+      "id": "medium",
+      "label": "Medium",
+      "placeholder": "HOT WATER",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "HOT WATER",
+        "COLD WATER",
+        "GAS",
+        "HEATING FLOW",
+        "HEATING RETURN",
+        "DRAIN",
+        "AIR"
+      ],
+      "default": "HOT WATER",
+      "allowCustom": true
+    },
+    {
+      "id": "direction",
+      "label": "Flow direction",
+      "required": true,
+      "type": "choice",
+      "options": [
+        {
+          "value": "right",
+          "label": "Right →"
+        },
+        {
+          "value": "left",
+          "label": "Left ←"
+        },
+        {
+          "value": "both",
+          "label": "Both ways ↔"
+        }
+      ],
+      "default": "right"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "medium",
+      "zone": "body",
+      "type": "text",
+      "text": "{medium|upper}",
+      "font": "barlow-condensed",
+      "size": 104,
+      "weight": 700,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "wrap": true,
+      "minSize": 32,
+      "maxSize": 112,
+      "maxLines": 2,
+      "lineHeight": 1,
+      "letterSpacing": -1,
+      "textBox": "cap"
+    },
+    {
+      "id": "band",
+      "zone": "band",
+      "type": "component",
+      "ref": "bands/flow-arrow",
+      "params": {
+        "text": "FLOW",
+        "direction": "{direction}"
+      }
+    }
+  ]
+}

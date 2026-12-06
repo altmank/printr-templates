@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "retail/sale-tag",
+  "name": "Sale Tag",
+  "description": "Sale tag with new price, old price struck and percent off",
+  "tags": [
+    "retail",
+    "sale",
+    "discount",
+    "price",
+    "offer",
+    "reduced"
+  ],
+  "category": "retail",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "price",
+      "label": "Sale price",
+      "required": true,
+      "type": "number",
+      "min": 0,
+      "step": 0.01
+    },
+    {
+      "id": "was",
+      "label": "Was",
+      "required": true,
+      "type": "number",
+      "min": 0,
+      "step": 0.01
+    },
+    {
+      "id": "show_pct",
+      "label": "Show percent off",
+      "help": "Worked out from the was and now prices",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "id": "currency",
+      "label": "Currency",
+      "type": "choice",
+      "options": [
+        "£",
+        "€",
+        "$"
+      ],
+      "default": "£",
+      "allowCustom": true
+    },
+    {
+      "id": "item",
+      "label": "Item",
+      "placeholder": "Linen tea towel",
+      "type": "text",
+      "maxLength": 40
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "top",
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "pill",
+              "visibleIf": "show_pct&was",
+              "w": 120,
+              "h": 40,
+              "type": "text",
+              "text": "{price|pct:{was}}",
+              "size": 28,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 24,
+              "maxLines": 1,
+              "textBox": "cap",
+              "invert": true,
+              "radius": "pill",
+              "padding": [
+                0,
+                12
+              ]
+            },
+            {
+              "id": "item",
+              "h": 40,
+              "grow": 1,
+              "type": "text",
+              "text": "{item}",
+              "size": 28,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "wrap": true,
+              "minSize": 18,
+              "maxLines": 2,
+              "ellipsis": true,
+              "lineHeight": 1.1
+            }
+          ]
+        },
+        {
+          "id": "price",
+          "grow": 1,
+          "type": "text",
+          "text": "{price|money:{currency}}",
+          "size": 120,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 48,
+          "maxSize": 150,
+          "maxLines": 1,
+          "letterSpacing": -2,
+          "textBox": "cap"
+        },
+        {
+          "id": "was_row",
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "was_kicker",
+              "h": 28,
+              "type": "text",
+              "text": "WAS",
+              "size": 18,
+              "weight": 800,
+              "valign": "middle",
+              "letterSpacing": 1
+            },
+            {
+              "id": "was",
+              "h": 28,
+              "grow": 1,
+              "type": "text",
+              "text": "{was|money:{currency}}",
+              "size": 28,
+              "weight": 700,
+              "strike": true,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

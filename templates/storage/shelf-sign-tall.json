@@ -1,0 +1,240 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "storage/shelf-sign-tall",
+  "name": "Shelf Sign Tall",
+  "description": "Tall shelf sign with a big icon, name and location",
+  "tags": [
+    "storage",
+    "shelf",
+    "sign",
+    "bin",
+    "location",
+    "rack",
+    "aisle",
+    "warehouse"
+  ],
+  "category": "storage",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "50x80",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "zones": [
+    {
+      "id": "icon",
+      "name": "Icon",
+      "x": 12,
+      "y": 12,
+      "h": 168,
+      "right": 12
+    },
+    {
+      "id": "main",
+      "name": "Name and location",
+      "x": 12,
+      "y": 196,
+      "right": 12,
+      "bottom": 12,
+      "stack": {
+        "direction": "column",
+        "gap": 16,
+        "align": "stretch"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "id": "name",
+      "label": "Name",
+      "help": "Press Enter to split a long name over two lines",
+      "placeholder": "Cables",
+      "required": true,
+      "type": "multiline",
+      "maxLength": 24,
+      "maxLines": 2
+    },
+    {
+      "id": "icon",
+      "label": "Icon",
+      "required": true,
+      "type": "choice",
+      "options": [
+        {
+          "value": "lucide:package",
+          "label": "Box"
+        },
+        {
+          "value": "lucide:boxes",
+          "label": "Bulk boxes"
+        },
+        {
+          "value": "lucide:archive",
+          "label": "Bin"
+        },
+        {
+          "value": "lucide:container",
+          "label": "Tote"
+        },
+        {
+          "value": "lucide:shelving-unit",
+          "label": "Shelf"
+        },
+        {
+          "value": "lucide:cable",
+          "label": "Cables"
+        },
+        {
+          "value": "lucide:wrench",
+          "label": "Tools"
+        },
+        {
+          "value": "lucide:paintbrush",
+          "label": "Paint"
+        },
+        {
+          "value": "lucide:lightbulb",
+          "label": "Bulbs"
+        },
+        {
+          "value": "lucide:book-open",
+          "label": "Books"
+        },
+        {
+          "value": "lucide:shirt",
+          "label": "Clothes"
+        },
+        {
+          "value": "lucide:toy-brick",
+          "label": "Toys"
+        },
+        {
+          "value": "lucide:cooking-pot",
+          "label": "Kitchen"
+        }
+      ],
+      "default": "lucide:package"
+    },
+    {
+      "id": "location",
+      "label": "Location",
+      "placeholder": "B-04",
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "url",
+      "label": "QR link",
+      "help": "Short links scan best",
+      "placeholder": "inv.example.net/B-04",
+      "type": "text",
+      "maxLength": 50
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "icon",
+      "w": 152,
+      "h": 152,
+      "zone": "icon",
+      "type": "icon",
+      "icon": "{icon}",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "name",
+      "zone": "main",
+      "grow": 1,
+      "type": "text",
+      "text": "{name|upper}",
+      "font": "archivo-black",
+      "size": 200,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "wrap": true,
+      "minSize": 48,
+      "maxSize": 200,
+      "maxLines": 2,
+      "lineHeight": 1,
+      "letterSpacing": -2
+    },
+    {
+      "id": "foot_rule",
+      "visibleIf": "location|url",
+      "h": 3,
+      "zone": "main",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "foot",
+      "zone": "main",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 16,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "location_block",
+          "visibleIf": "location",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 4,
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "location_kicker",
+              "h": 20,
+              "type": "text",
+              "text": "LOCATION",
+              "size": 18,
+              "weight": 700,
+              "valign": "top",
+              "letterSpacing": 1
+            },
+            {
+              "id": "location",
+              "h": 64,
+              "type": "text",
+              "text": "{location|upper}",
+              "font": "jetbrains-mono",
+              "size": 56,
+              "weight": 800,
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 28,
+              "maxLines": 1,
+              "ellipsis": true
+            }
+          ]
+        },
+        {
+          "id": "qr",
+          "visibleIf": "url",
+          "w": 116,
+          "h": 116,
+          "type": "qr",
+          "data": "{url}",
+          "ecc": "M",
+          "quietZone": 2
+        }
+      ]
+    }
+  ]
+}

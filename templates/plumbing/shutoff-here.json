@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "plumbing/shutoff-here",
+  "name": "Shutoff Here",
+  "description": "Marks the main water, gas or heating shutoff",
+  "tags": [
+    "plumbing",
+    "shutoff",
+    "emergency",
+    "valve",
+    "water",
+    "gas",
+    "stopcock",
+    "isolation"
+  ],
+  "category": "plumbing",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body",
+  "zones": [
+    {
+      "id": "header",
+      "x": 0,
+      "y": 8,
+      "h": 48,
+      "right": 0
+    },
+    {
+      "id": "body",
+      "y": 64
+    }
+  ],
+  "fields": [
+    {
+      "id": "what",
+      "label": "Shutoff for",
+      "placeholder": "MAIN WATER",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "MAIN WATER",
+        "GAS",
+        "ELECTRICITY",
+        "HEATING"
+      ],
+      "default": "MAIN WATER",
+      "allowCustom": true
+    },
+    {
+      "id": "note",
+      "label": "Note",
+      "placeholder": "Turn clockwise to close",
+      "type": "text",
+      "maxLength": 64
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "band",
+      "zone": "header",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "band_row",
+      "zone": "header",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "center"
+      },
+      "padding": [
+        0,
+        12
+      ],
+      "children": [
+        {
+          "id": "band_icon",
+          "w": 32,
+          "h": 32,
+          "type": "icon",
+          "icon": "mdi:valve",
+          "color": "white"
+        },
+        {
+          "id": "band_text",
+          "h": 48,
+          "type": "text",
+          "text": "SHUTOFF HERE",
+          "size": 32,
+          "weight": 800,
+          "valign": "middle",
+          "letterSpacing": 2,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "what",
+          "grow": 1,
+          "type": "text",
+          "text": "{what|upper}",
+          "font": "barlow-condensed",
+          "size": 110,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 104,
+          "maxLines": 2,
+          "lineHeight": 1,
+          "letterSpacing": -1,
+          "textBox": "cap"
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "text": "{note}",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 18,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.15,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

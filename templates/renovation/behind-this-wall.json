@@ -1,0 +1,188 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "renovation/behind-this-wall",
+  "name": "Behind This Wall",
+  "description": "Warns of cables or pipes in a wall, with their route and the date",
+  "tags": [
+    "renovation",
+    "wall",
+    "cables",
+    "pipes",
+    "wiring",
+    "do not drill",
+    "plastering",
+    "warning",
+    "hidden"
+  ],
+  "category": "renovation",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "zones": [
+    {
+      "id": "frame",
+      "name": "Frame",
+      "x": 8,
+      "y": 8,
+      "right": 8,
+      "bottom": 8
+    },
+    {
+      "id": "body",
+      "x": 24,
+      "y": 20,
+      "right": 24,
+      "bottom": 20
+    }
+  ],
+  "fields": [
+    {
+      "id": "what",
+      "label": "In the wall",
+      "required": true,
+      "type": "choice",
+      "options": [
+        {
+          "value": "cables",
+          "label": "Cables"
+        },
+        {
+          "value": "pipes",
+          "label": "Pipes"
+        },
+        {
+          "value": "both",
+          "label": "Cables and pipes"
+        }
+      ],
+      "default": "cables"
+    },
+    {
+      "id": "note",
+      "label": "Route",
+      "placeholder": "Vertical 300 mm left of socket",
+      "type": "text",
+      "maxLength": 64
+    },
+    {
+      "id": "date",
+      "label": "Date",
+      "type": "date",
+      "default": "today"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "frame",
+      "zone": "frame",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 6,
+      "radius": 0
+    },
+    {
+      "id": "main",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "start"
+      },
+      "children": [
+        {
+          "id": "head",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "icon",
+              "w": 80,
+              "h": 80,
+              "type": "icon",
+              "icon": "{what|map:cables=mdi:flash-triangle;pipes=mdi:pipe;*=mdi:alert}"
+            },
+            {
+              "id": "signal",
+              "grow": 1,
+              "type": "text",
+              "text": "{what|map:cables=CABLES\nIN WALL;pipes=PIPES\nIN WALL;*=CABLES &\nPIPES\nIN WALL}",
+              "font": "archivo-black",
+              "size": 56,
+              "weight": 900,
+              "align": "left",
+              "valign": "middle",
+              "fit": "fill",
+              "wrap": true,
+              "minSize": 24,
+              "maxSize": 64,
+              "maxLines": 3,
+              "lineHeight": 1,
+              "letterSpacing": -1,
+              "textBox": "cap"
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "visibleIf": "note|date",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "text": "{note}",
+          "size": 28,
+          "weight": 700,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 20,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.15,
+          "textBox": "em"
+        },
+        {
+          "id": "date",
+          "visibleIf": "date",
+          "h": 20,
+          "type": "text",
+          "text": "MARKED {date|D MMM YYYY|upper}",
+          "size": 18,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "letterSpacing": 1
+        }
+      ]
+    }
+  ]
+}

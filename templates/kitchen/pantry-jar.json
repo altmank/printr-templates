@@ -1,0 +1,155 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "kitchen/pantry-jar",
+  "name": "Pantry Jar",
+  "description": "Jar label with contents and a best-before date",
+  "tags": [
+    "kitchen",
+    "pantry",
+    "jar",
+    "date",
+    "food",
+    "spice",
+    "container",
+    "best before",
+    "flour"
+  ],
+  "category": "kitchen",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body-footer",
+  "zones": [
+    {
+      "id": "header",
+      "y": 12,
+      "h": 128
+    },
+    {
+      "id": "body",
+      "y": 148,
+      "h": 32
+    }
+  ],
+  "fields": [
+    {
+      "id": "contents",
+      "label": "Contents",
+      "placeholder": "Basmati rice",
+      "required": true,
+      "type": "text",
+      "maxLength": 30
+    },
+    {
+      "id": "detail",
+      "label": "Detail",
+      "placeholder": "Organic, 2 kg bag",
+      "type": "text",
+      "maxLength": 40
+    },
+    {
+      "id": "packed",
+      "label": "Packed",
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "months",
+      "label": "Keeps for",
+      "help": "Leave empty to hide best before",
+      "type": "number",
+      "min": 1,
+      "max": 60,
+      "step": 1,
+      "unit": "months"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "contents",
+      "zone": "header",
+      "type": "text",
+      "text": "{contents}",
+      "font": "barlow-condensed",
+      "size": 110,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "wrap": true,
+      "minSize": 32,
+      "maxSize": 128,
+      "maxLines": 2,
+      "textBox": "cap"
+    },
+    {
+      "id": "detail",
+      "zone": "body",
+      "type": "text",
+      "text": "{detail}",
+      "size": 28,
+      "weight": 600,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 18,
+      "maxLines": 1,
+      "ellipsis": true,
+      "hideIfEmpty": true
+    },
+    {
+      "id": "rule",
+      "w": 360,
+      "h": 3,
+      "zone": "footer",
+      "anchor": "top",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "packed",
+      "w": 176,
+      "h": 28,
+      "zone": "footer",
+      "anchor": "bottom-left",
+      "type": "text",
+      "text": "PACKED {packed|D MMM YY|upper}",
+      "size": 18,
+      "weight": 700,
+      "valign": "bottom",
+      "fit": "shrink",
+      "minSize": 15,
+      "letterSpacing": 1
+    },
+    {
+      "id": "best",
+      "visibleIf": "months",
+      "w": 176,
+      "h": 28,
+      "zone": "footer",
+      "anchor": "bottom-right",
+      "type": "text",
+      "text": "BEST BY {packed|add:{months}m|D MMM YY|upper}",
+      "size": 18,
+      "weight": 800,
+      "align": "right",
+      "valign": "bottom",
+      "fit": "shrink",
+      "minSize": 15,
+      "letterSpacing": 1
+    }
+  ]
+}

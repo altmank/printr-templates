@@ -1,0 +1,221 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "renovation/cut-list-part",
+  "name": "Cut List Part",
+  "description": "Flat-pack or DIY build part: name, project, 3 of 8 and its size",
+  "tags": [
+    "renovation",
+    "diy",
+    "cut list",
+    "flat-pack",
+    "woodwork",
+    "panel",
+    "part",
+    "furniture",
+    "carpentry"
+  ],
+  "category": "renovation",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "part",
+      "label": "Part name",
+      "placeholder": "Side panel",
+      "required": true,
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "project",
+      "label": "Project",
+      "placeholder": "Hallway bookcase",
+      "type": "text",
+      "maxLength": 20
+    },
+    {
+      "id": "part_no",
+      "label": "Part no.",
+      "type": "number",
+      "min": 1,
+      "max": 999,
+      "step": 1
+    },
+    {
+      "id": "parts",
+      "label": "Total parts",
+      "type": "number",
+      "min": 1,
+      "max": 999,
+      "step": 1
+    },
+    {
+      "id": "dims",
+      "label": "Size (mm)",
+      "help": "Length × width × thickness",
+      "placeholder": "600 × 300 × 18",
+      "type": "text",
+      "maxLength": 20
+    },
+    {
+      "id": "edge",
+      "label": "Edge banding",
+      "placeholder": "Front and top",
+      "type": "text",
+      "maxLength": 28
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "main",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "start"
+      },
+      "children": [
+        {
+          "id": "top",
+          "visibleIf": "project|part_no",
+          "h": 32,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "project",
+              "grow": 1,
+              "type": "text",
+              "text": "{project}",
+              "size": 24,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true,
+              "hideIfEmpty": false
+            },
+            {
+              "id": "count",
+              "visibleIf": "part_no",
+              "h": 32,
+              "type": "text",
+              "text": "{part_no}{parts|pre: of }",
+              "size": 20,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "letterSpacing": 1,
+              "transform": "upper",
+              "invert": true,
+              "radius": "pill",
+              "padding": [
+                0,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part",
+          "grow": 1,
+          "type": "text",
+          "text": "{part}",
+          "size": 80,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "letterSpacing": -1,
+          "textBox": "em"
+        },
+        {
+          "id": "dims",
+          "h": 40,
+          "type": "text",
+          "text": "{dims}",
+          "font": "jetbrains-mono",
+          "size": 36,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 20,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "edge_row",
+          "visibleIf": "edge",
+          "h": 24,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "edge_k",
+              "type": "text",
+              "text": "EDGE",
+              "size": 18,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "letterSpacing": 1
+            },
+            {
+              "id": "edge",
+              "grow": 1,
+              "type": "text",
+              "text": "{edge}",
+              "size": 24,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "ellipsis": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

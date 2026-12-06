@@ -1,0 +1,151 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "shipping/box-contents",
+  "name": "Box Contents",
+  "description": "Box number in big type over a short contents list",
+  "tags": [
+    "shipping",
+    "box",
+    "contents",
+    "moving",
+    "storage",
+    "carton",
+    "packing"
+  ],
+  "category": "shipping",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body",
+  "zones": [
+    {
+      "id": "header",
+      "h": 60
+    },
+    {
+      "id": "rule",
+      "x": 12,
+      "y": 76,
+      "w": 360,
+      "h": 4
+    },
+    {
+      "id": "body",
+      "y": 88,
+      "h": 140
+    }
+  ],
+  "fields": [
+    {
+      "id": "box_id",
+      "label": "Box ID",
+      "placeholder": "BOX 07",
+      "required": true,
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "contents",
+      "label": "Contents",
+      "help": "One item per line",
+      "placeholder": "Wine glasses (6)",
+      "required": true,
+      "type": "multiline",
+      "maxLength": 140,
+      "maxLines": 5
+    },
+    {
+      "id": "owner",
+      "label": "Owner",
+      "placeholder": "Priya",
+      "type": "text",
+      "maxLength": 20
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "head",
+      "zone": "header",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "space-between"
+      },
+      "children": [
+        {
+          "id": "box_id",
+          "h": 60,
+          "grow": 1,
+          "type": "text",
+          "text": "{box_id|upper}",
+          "font": "jetbrains-mono",
+          "size": 56,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 32,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "owner",
+          "w": 136,
+          "h": 48,
+          "type": "text",
+          "text": "{owner|upper}",
+          "size": 18,
+          "weight": 800,
+          "align": "right",
+          "valign": "middle",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 15,
+          "maxLines": 2,
+          "lineHeight": 1.15,
+          "letterSpacing": 1,
+          "hideIfEmpty": true
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "w": 360,
+      "h": 3,
+      "zone": "rule",
+      "anchor": "top",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "contents",
+      "zone": "body",
+      "type": "text",
+      "text": "{contents}",
+      "size": 32,
+      "weight": 700,
+      "valign": "top",
+      "fit": "shrink",
+      "wrap": true,
+      "minSize": 20,
+      "maxLines": 5,
+      "ellipsis": true,
+      "lineHeight": 1.15,
+      "textBox": "em"
+    }
+  ]
+}

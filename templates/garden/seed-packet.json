@@ -1,0 +1,182 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "garden/seed-packet",
+  "name": "Seed Packet",
+  "description": "Seed packet with variety, species and where it came from",
+  "tags": [
+    "garden",
+    "seeds",
+    "packet",
+    "variety",
+    "saved",
+    "envelope",
+    "saved seed"
+  ],
+  "category": "garden",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body-footer",
+  "fields": [
+    {
+      "id": "variety",
+      "label": "Variety",
+      "placeholder": "Black Krim",
+      "required": true,
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "species",
+      "label": "Species",
+      "placeholder": "Tomato",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "saved",
+      "label": "Saved",
+      "type": "date",
+      "format": "MMM YYYY"
+    },
+    {
+      "id": "source",
+      "label": "Source",
+      "placeholder": "Own plants",
+      "type": "text",
+      "maxLength": 24
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "head",
+      "zone": "header",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "start"
+      },
+      "children": [
+        {
+          "id": "head_icon",
+          "w": 32,
+          "h": 32,
+          "type": "icon",
+          "icon": "lucide:sprout",
+          "strokeWidth": 2.5
+        },
+        {
+          "id": "species",
+          "visibleIf": "species",
+          "h": 40,
+          "grow": 1,
+          "type": "text",
+          "text": "{species|upper}",
+          "size": 32,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "letterSpacing": 1
+        },
+        {
+          "id": "seeds",
+          "visibleIf": "!species",
+          "h": 40,
+          "grow": 1,
+          "type": "text",
+          "text": "SEEDS",
+          "size": 32,
+          "weight": 800,
+          "valign": "middle",
+          "letterSpacing": 1
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "w": 360,
+      "h": 3,
+      "zone": "header",
+      "anchor": "bottom",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "variety",
+      "zone": "body",
+      "type": "text",
+      "text": "{variety}",
+      "font": "roboto-slab",
+      "size": 72,
+      "weight": 700,
+      "align": "center",
+      "valign": "middle",
+      "fit": "fill",
+      "wrap": true,
+      "minSize": 28,
+      "maxSize": 88,
+      "maxLines": 2,
+      "ellipsis": true,
+      "lineHeight": 1.05,
+      "textBox": "cap"
+    },
+    {
+      "id": "foot",
+      "zone": "footer",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "space-between"
+      },
+      "children": [
+        {
+          "id": "saved",
+          "visibleIf": "saved",
+          "type": "text",
+          "text": "SAVED {saved|MMM YYYY|upper}",
+          "size": 24,
+          "weight": 700,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1
+        },
+        {
+          "id": "source",
+          "grow": 1,
+          "type": "text",
+          "text": "{source}",
+          "size": 24,
+          "weight": 700,
+          "align": "right",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "workshop/drawer-hardware",
+  "name": "Hardware Drawer",
+  "description": "Screw and bolt drawer with size, head type and material",
+  "tags": [
+    "workshop",
+    "screws",
+    "bolts",
+    "drawer",
+    "fixings",
+    "hardware",
+    "screw",
+    "nut",
+    "washer",
+    "fastener"
+  ],
+  "category": "workshop",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/icon-left",
+  "zones": [
+    {
+      "id": "icon",
+      "w": 64
+    },
+    {
+      "id": "text",
+      "x": 88
+    }
+  ],
+  "fields": [
+    {
+      "id": "size",
+      "label": "Size",
+      "placeholder": "M4 × 12",
+      "required": true,
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "type",
+      "label": "Type",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "Machine screw",
+        "Wood screw",
+        "Bolt",
+        "Nut",
+        "Washer",
+        "Rivet",
+        "Anchor"
+      ],
+      "default": "Machine screw",
+      "allowCustom": true
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "help": "Leave empty for nuts and washers",
+      "type": "choice",
+      "options": [
+        "Pan",
+        "Countersunk",
+        "Hex",
+        "Socket",
+        "Button",
+        "Flange"
+      ],
+      "default": "Pan",
+      "allowCustom": true
+    },
+    {
+      "id": "material",
+      "label": "Material",
+      "placeholder": "A2 stainless",
+      "type": "text",
+      "maxLength": 24
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "icon",
+      "w": 64,
+      "h": 64,
+      "zone": "icon",
+      "anchor": "center",
+      "type": "icon",
+      "icon": "lucide:bolt",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "stack",
+      "zone": "text",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 10,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "size",
+          "h": 104,
+          "type": "text",
+          "text": "{size}",
+          "font": "inter",
+          "size": 112,
+          "weight": 900,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "minSize": 40,
+          "maxSize": 112,
+          "maxLines": 1,
+          "ellipsis": true,
+          "letterSpacing": -1,
+          "textBox": "cap"
+        },
+        {
+          "id": "kind",
+          "type": "text",
+          "text": "{head|suf: head }{type}",
+          "font": "barlow-condensed",
+          "size": 30,
+          "weight": 700,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 22,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.1,
+          "transform": "title"
+        },
+        {
+          "id": "material",
+          "type": "text",
+          "text": "{material}",
+          "font": "barlow-condensed",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

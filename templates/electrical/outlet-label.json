@@ -1,0 +1,191 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "electrical/outlet-label",
+  "name": "Outlet / Device",
+  "description": "Socket faceplate label with circuit and panel",
+  "tags": [
+    "electrical",
+    "outlet",
+    "socket",
+    "faceplate",
+    "circuit",
+    "plug",
+    "receptacle",
+    "switch"
+  ],
+  "category": "electrical",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "circuit",
+      "label": "Circuit no.",
+      "placeholder": "14",
+      "required": true,
+      "type": "text",
+      "maxLength": 6
+    },
+    {
+      "id": "panel",
+      "label": "Panel",
+      "placeholder": "DB-1",
+      "required": true,
+      "type": "text",
+      "maxLength": 10
+    },
+    {
+      "id": "note",
+      "label": "Note",
+      "placeholder": "Dishwasher spur",
+      "type": "text",
+      "maxLength": 36
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "codes",
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 16,
+            "align": "stretch",
+            "justify": "start"
+          },
+          "children": [
+            {
+              "id": "circuit_col",
+              "grow": 3,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "circuit_k",
+                  "type": "text",
+                  "text": "CIRCUIT",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "circuit",
+                  "h": 120,
+                  "type": "text",
+                  "text": "{circuit}",
+                  "font": "jetbrains-mono",
+                  "size": 140,
+                  "weight": 800,
+                  "align": "left",
+                  "valign": "bottom",
+                  "fit": "fill",
+                  "minSize": 32,
+                  "maxSize": 140,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "letterSpacing": -2,
+                  "textBox": "cap"
+                }
+              ]
+            },
+            {
+              "id": "divider",
+              "name": "Divider",
+              "w": 3,
+              "type": "rect",
+              "fill": "black"
+            },
+            {
+              "id": "panel_col",
+              "grow": 2,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 4,
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "panel_k",
+                  "type": "text",
+                  "text": "PANEL",
+                  "size": 18,
+                  "weight": 800,
+                  "align": "left",
+                  "letterSpacing": 1
+                },
+                {
+                  "id": "panel",
+                  "h": 120,
+                  "type": "text",
+                  "text": "{panel}",
+                  "font": "jetbrains-mono",
+                  "size": 64,
+                  "weight": 800,
+                  "align": "left",
+                  "valign": "bottom",
+                  "fit": "fill",
+                  "minSize": 24,
+                  "maxSize": 72,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "textBox": "cap"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "note_rule",
+          "name": "Note rule",
+          "visibleIf": "note",
+          "h": 2,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "text": "{note}",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "kitchen/spice-jar",
+  "name": "Spice Jar",
+  "description": "Spice name in a rounded frame with optional heat dots",
+  "tags": [
+    "kitchen",
+    "spice",
+    "jar",
+    "pantry",
+    "herbs",
+    "seasoning",
+    "chilli",
+    "food"
+  ],
+  "category": "kitchen",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "zones": [
+    {
+      "id": "frame",
+      "x": 8,
+      "y": 12,
+      "right": 8,
+      "bottom": 12
+    },
+    {
+      "id": "body",
+      "x": 24,
+      "y": 32,
+      "right": 24,
+      "bottom": 24
+    }
+  ],
+  "fields": [
+    {
+      "id": "spice",
+      "label": "Spice",
+      "placeholder": "Smoked paprika",
+      "required": true,
+      "type": "text",
+      "maxLength": 30
+    },
+    {
+      "id": "heat",
+      "label": "Heat",
+      "help": "0 hides the dots",
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "frame",
+      "zone": "frame",
+      "type": "rect",
+      "fill": "none",
+      "stroke": 4,
+      "radius": 16
+    },
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 16,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "spice",
+          "grow": 1,
+          "type": "text",
+          "text": "{spice}",
+          "font": "roboto-slab",
+          "size": 72,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 28,
+          "maxSize": 72,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "textBox": "cap"
+        },
+        {
+          "id": "heat",
+          "visibleIf": "heat>=1",
+          "h": 24,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "center",
+            "justify": "center"
+          },
+          "children": [
+            {
+              "id": "dot1_on",
+              "visibleIf": "heat>=1",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "black"
+            },
+            {
+              "id": "dot1_off",
+              "visibleIf": "heat<1",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "none",
+              "stroke": 3
+            },
+            {
+              "id": "dot2_on",
+              "visibleIf": "heat>=2",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "black"
+            },
+            {
+              "id": "dot2_off",
+              "visibleIf": "heat<2",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "none",
+              "stroke": 3
+            },
+            {
+              "id": "dot3_on",
+              "visibleIf": "heat>=3",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "black"
+            },
+            {
+              "id": "dot3_off",
+              "visibleIf": "heat<3",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "none",
+              "stroke": 3
+            },
+            {
+              "id": "dot4_on",
+              "visibleIf": "heat>=4",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "black"
+            },
+            {
+              "id": "dot4_off",
+              "visibleIf": "heat<4",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "none",
+              "stroke": 3
+            },
+            {
+              "id": "dot5_on",
+              "visibleIf": "heat>=5",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "black"
+            },
+            {
+              "id": "dot5_off",
+              "visibleIf": "heat<5",
+              "w": 20,
+              "h": 20,
+              "type": "ellipse",
+              "fill": "none",
+              "stroke": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

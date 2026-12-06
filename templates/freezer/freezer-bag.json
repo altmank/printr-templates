@@ -1,0 +1,200 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "freezer/freezer-bag",
+  "name": "Freezer Bag",
+  "description": "Freezer bag with contents, frozen date and use-by month",
+  "tags": [
+    "freezer",
+    "frozen",
+    "date",
+    "food",
+    "batch",
+    "frozen food",
+    "tub",
+    "use by",
+    "portions"
+  ],
+  "category": "freezer",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/header-body-footer",
+  "zones": [
+    {
+      "id": "body",
+      "y": 12
+    },
+    {
+      "id": "footer",
+      "x": 0,
+      "right": 0
+    }
+  ],
+  "fields": [
+    {
+      "id": "contents",
+      "label": "Contents",
+      "placeholder": "Beef stew",
+      "required": true,
+      "type": "text",
+      "maxLength": 36
+    },
+    {
+      "id": "portions",
+      "label": "Portions",
+      "placeholder": "2",
+      "type": "number",
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "frozen",
+      "label": "Date frozen",
+      "required": true,
+      "type": "date",
+      "default": "today"
+    },
+    {
+      "id": "months",
+      "label": "Keeps for",
+      "help": "Use-by = date frozen + these months",
+      "required": true,
+      "type": "number",
+      "min": 1,
+      "max": 24,
+      "step": 1,
+      "unit": "months"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "contents",
+          "grow": 1,
+          "type": "text",
+          "text": "{contents}",
+          "size": 80,
+          "weight": 800,
+          "align": "center",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 28,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.05,
+          "textBox": "cap"
+        },
+        {
+          "id": "meta",
+          "h": 32,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 8,
+            "align": "center",
+            "justify": "space-between"
+          },
+          "children": [
+            {
+              "id": "frozen",
+              "grow": 1,
+              "type": "text",
+              "text": "FROZEN {frozen|D MMM|upper}",
+              "size": 24,
+              "weight": 700,
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "letterSpacing": 1
+            },
+            {
+              "id": "portions",
+              "visibleIf": "portions",
+              "type": "text",
+              "text": "SERVES {portions}",
+              "size": 24,
+              "weight": 700,
+              "align": "right",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 18,
+              "maxLines": 1,
+              "letterSpacing": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "band",
+      "zone": "footer",
+      "type": "rect",
+      "fill": "black"
+    },
+    {
+      "id": "band_row",
+      "zone": "footer",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 8,
+        "align": "center",
+        "justify": "center"
+      },
+      "padding": [
+        0,
+        12
+      ],
+      "children": [
+        {
+          "id": "band_icon",
+          "w": 24,
+          "h": 24,
+          "type": "icon",
+          "icon": "mdi:snowflake",
+          "color": "white"
+        },
+        {
+          "id": "use_by",
+          "type": "text",
+          "text": "USE BY {frozen|add:{months}m|MMM YYYY|upper}",
+          "size": 24,
+          "weight": 800,
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "letterSpacing": 1,
+          "color": "white"
+        }
+      ]
+    }
+  ]
+}

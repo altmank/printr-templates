@@ -1,0 +1,176 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "workshop/project-box",
+  "name": "Project Box",
+  "description": "Job or project box with client or room, status and start date",
+  "tags": [
+    "workshop",
+    "project",
+    "job",
+    "box",
+    "status",
+    "client",
+    "tote",
+    "diy",
+    "work in progress"
+  ],
+  "category": "workshop",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Project",
+      "placeholder": "Bathroom refit",
+      "required": true,
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "client",
+      "label": "Client or room",
+      "placeholder": "Flat 4, Elm Road",
+      "type": "text",
+      "maxLength": 32
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "options": [
+        "To do",
+        "In progress",
+        "Waiting",
+        "Done"
+      ],
+      "default": "In progress",
+      "allowCustom": true,
+      "maxLength": 12
+    },
+    {
+      "id": "date",
+      "label": "Started",
+      "type": "date",
+      "default": "today"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "stack",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 12,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "name",
+          "grow": 1,
+          "type": "text",
+          "text": "{name}",
+          "size": 96,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "fill",
+          "wrap": true,
+          "minSize": 32,
+          "maxSize": 96,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1,
+          "textBox": "cap"
+        },
+        {
+          "id": "client",
+          "type": "text",
+          "text": "{client}",
+          "size": 28,
+          "weight": 600,
+          "align": "left",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        },
+        {
+          "id": "rule",
+          "visibleIf": "status|date",
+          "h": 3,
+          "type": "rect",
+          "fill": "black"
+        },
+        {
+          "id": "foot",
+          "visibleIf": "status|date",
+          "h": 40,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 12,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "date",
+              "h": 28,
+              "grow": 1,
+              "type": "text",
+              "text": "{date|D MMM YYYY|upper|pre:STARTED }",
+              "size": 18,
+              "weight": 700,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 15,
+              "maxLines": 1,
+              "letterSpacing": 1,
+              "hideIfEmpty": false
+            },
+            {
+              "id": "status",
+              "visibleIf": "status",
+              "w": 160,
+              "h": 36,
+              "type": "text",
+              "text": "{status|upper}",
+              "size": 18,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "fit": "shrink",
+              "minSize": 15,
+              "maxLines": 1,
+              "letterSpacing": 1,
+              "invert": true,
+              "radius": "pill",
+              "padding": [
+                0,
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

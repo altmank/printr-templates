@@ -1,0 +1,252 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "filament/filament-spool",
+  "name": "Filament Spool",
+  "description": "Filament spool with material, colour and temperatures",
+  "tags": [
+    "3d printing",
+    "filament",
+    "spool",
+    "temperature",
+    "maker",
+    "3d printer",
+    "pla",
+    "petg"
+  ],
+  "category": "filament",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/grid-2x2",
+  "fields": [
+    {
+      "id": "material",
+      "label": "Material",
+      "required": true,
+      "type": "choice",
+      "options": [
+        "PLA",
+        "PLA+",
+        "PETG",
+        "ABS",
+        "ASA",
+        "TPU",
+        "Nylon",
+        "PC"
+      ],
+      "default": "PLA",
+      "allowCustom": true
+    },
+    {
+      "id": "colour",
+      "label": "Colour",
+      "placeholder": "Galaxy Black",
+      "type": "text",
+      "maxLength": 28
+    },
+    {
+      "id": "nozzle",
+      "label": "Nozzle temp",
+      "placeholder": "210 °C",
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "bed",
+      "label": "Bed temp",
+      "placeholder": "60 °C",
+      "type": "text",
+      "maxLength": 12
+    },
+    {
+      "id": "brand",
+      "label": "Brand",
+      "placeholder": "Prusament",
+      "type": "text",
+      "maxLength": 24
+    },
+    {
+      "id": "opened",
+      "label": "Date opened",
+      "help": "Leave empty for a sealed spool",
+      "type": "date"
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "material",
+      "zone": "a",
+      "type": "text",
+      "text": "{material|upper}",
+      "font": "archivo-black",
+      "size": 72,
+      "weight": 900,
+      "align": "left",
+      "valign": "middle",
+      "fit": "shrink",
+      "wrap": true,
+      "minSize": 32,
+      "maxLines": 2,
+      "ellipsis": true,
+      "lineHeight": 1,
+      "letterSpacing": -1,
+      "textBox": "cap",
+      "padding": [
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "look",
+      "zone": "b",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "colour",
+          "h": 48,
+          "type": "text",
+          "text": "{colour}",
+          "size": 32,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "wrap": true,
+          "minSize": 18,
+          "maxLines": 2,
+          "ellipsis": true,
+          "lineHeight": 1.05
+        },
+        {
+          "id": "brand",
+          "h": 24,
+          "type": "text",
+          "text": "{brand}",
+          "size": 24,
+          "weight": 600,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true
+        },
+        {
+          "id": "opened",
+          "h": 22,
+          "type": "text",
+          "text": "{opened|D MMM YY|upper|pre:OPENED }",
+          "size": 18,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 15,
+          "maxLines": 1,
+          "letterSpacing": 1
+        }
+      ]
+    },
+    {
+      "id": "nozzle_cell",
+      "zone": "c",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "padding": [
+        0,
+        8,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "nozzle_kicker",
+          "h": 20,
+          "type": "text",
+          "text": "NOZZLE",
+          "size": 18,
+          "weight": 800,
+          "valign": "middle",
+          "letterSpacing": 1
+        },
+        {
+          "id": "nozzle",
+          "h": 48,
+          "type": "text",
+          "text": "{nozzle}",
+          "size": 44,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "textBox": "cap"
+        }
+      ]
+    },
+    {
+      "id": "bed_cell",
+      "zone": "d",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 4,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "bed_kicker",
+          "h": 20,
+          "type": "text",
+          "text": "BED",
+          "size": 18,
+          "weight": 800,
+          "valign": "middle",
+          "letterSpacing": 1
+        },
+        {
+          "id": "bed",
+          "h": 48,
+          "type": "text",
+          "text": "{bed}",
+          "size": 44,
+          "weight": 800,
+          "align": "left",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 24,
+          "maxLines": 1,
+          "textBox": "cap"
+        }
+      ]
+    }
+  ]
+}

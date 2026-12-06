@@ -1,0 +1,209 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "filament/print-part-bag",
+  "name": "Printed Part Bag",
+  "description": "Bag of printed parts with name, count and model QR",
+  "tags": [
+    "3d printing",
+    "parts",
+    "bag",
+    "qr",
+    "maker",
+    "3d printer"
+  ],
+  "category": "filament",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/full",
+  "fields": [
+    {
+      "id": "part",
+      "label": "Part",
+      "placeholder": "Cable clip, 6 mm",
+      "required": true,
+      "type": "text",
+      "maxLength": 48
+    },
+    {
+      "id": "qty",
+      "label": "Quantity",
+      "placeholder": "12",
+      "type": "text",
+      "maxLength": 5
+    },
+    {
+      "id": "material",
+      "label": "Material",
+      "type": "choice",
+      "options": [
+        "PLA",
+        "PLA+",
+        "PETG",
+        "ABS",
+        "ASA",
+        "TPU",
+        "Nylon",
+        "PC"
+      ],
+      "default": "PETG",
+      "allowCustom": true
+    },
+    {
+      "id": "url",
+      "label": "Model link",
+      "help": "Link to the model file; printed as a QR code",
+      "placeholder": "printables.com/model/104213",
+      "type": "text",
+      "maxLength": 80
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "row",
+      "zone": "body",
+      "type": "group",
+      "stack": {
+        "direction": "row",
+        "gap": 12,
+        "align": "stretch"
+      },
+      "children": [
+        {
+          "id": "main",
+          "grow": 1,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 8,
+            "align": "stretch",
+            "justify": "center"
+          },
+          "children": [
+            {
+              "id": "part",
+              "grow": 1,
+              "type": "text",
+              "text": "{part}",
+              "size": 40,
+              "weight": 800,
+              "align": "left",
+              "valign": "middle",
+              "fit": "shrink",
+              "wrap": true,
+              "minSize": 24,
+              "maxLines": 4,
+              "ellipsis": true,
+              "lineHeight": 1.05
+            },
+            {
+              "id": "rule",
+              "visibleIf": "qty|material",
+              "h": 3,
+              "type": "rect",
+              "fill": "black"
+            },
+            {
+              "id": "facts",
+              "visibleIf": "qty|material",
+              "h": 40,
+              "type": "group",
+              "stack": {
+                "direction": "row",
+                "gap": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "qty",
+                  "visibleIf": "qty",
+                  "w": 88,
+                  "h": 40,
+                  "type": "text",
+                  "text": "×{qty}",
+                  "size": 28,
+                  "weight": 800,
+                  "align": "center",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 24,
+                  "maxLines": 1,
+                  "textBox": "cap",
+                  "invert": true,
+                  "radius": "pill",
+                  "padding": [
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "id": "material",
+                  "h": 40,
+                  "grow": 1,
+                  "type": "text",
+                  "text": "{material|upper}",
+                  "size": 28,
+                  "weight": 800,
+                  "align": "left",
+                  "valign": "middle",
+                  "fit": "shrink",
+                  "minSize": 18,
+                  "maxLines": 1,
+                  "ellipsis": true,
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "side",
+          "visibleIf": "url",
+          "w": 128,
+          "type": "group",
+          "stack": {
+            "direction": "column",
+            "gap": 4,
+            "align": "center",
+            "justify": "center"
+          },
+          "children": [
+            {
+              "id": "qr",
+              "w": 128,
+              "h": 128,
+              "type": "qr",
+              "data": "{url}",
+              "ecc": "L",
+              "quietZone": 1
+            },
+            {
+              "id": "scan",
+              "h": 20,
+              "type": "text",
+              "text": "MODEL",
+              "size": 18,
+              "weight": 800,
+              "align": "center",
+              "valign": "middle",
+              "letterSpacing": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

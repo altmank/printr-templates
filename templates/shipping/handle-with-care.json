@@ -1,0 +1,262 @@
+{
+  "$schema": "../../../app/core/schema/p1l-template-1.schema.json",
+  "schema": "p1l-template/1",
+  "id": "shipping/handle-with-care",
+  "name": "Handle With Care",
+  "description": "Handling marks: fragile, this side up, keep dry",
+  "tags": [
+    "shipping",
+    "fragile",
+    "handling",
+    "box",
+    "moving",
+    "parcel",
+    "carton",
+    "glass"
+  ],
+  "category": "shipping",
+  "meta": {
+    "license": "CC0-1.0",
+    "version": "1",
+    "author": "altmank"
+  },
+  "media": {
+    "size": "30x50",
+    "margin": 12,
+    "supports": [
+      "40x60"
+    ]
+  },
+  "layout": "layouts/badge",
+  "zones": [
+    {
+      "id": "band",
+      "h": 48
+    },
+    {
+      "id": "name",
+      "y": 64,
+      "h": 164
+    }
+  ],
+  "fields": [
+    {
+      "id": "fragile",
+      "label": "Fragile",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "id": "up",
+      "label": "This side up",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "id": "dry",
+      "label": "Keep dry",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "id": "note",
+      "label": "Note",
+      "placeholder": "Glassware inside",
+      "type": "text",
+      "maxLength": 32
+    }
+  ],
+  "defaults": {
+    "font": "inter"
+  },
+  "elements": [
+    {
+      "id": "band",
+      "zone": "band",
+      "type": "text",
+      "text": "HANDLE WITH CARE",
+      "size": 32,
+      "weight": 800,
+      "align": "center",
+      "valign": "middle",
+      "fit": "shrink",
+      "minSize": 24,
+      "letterSpacing": 1,
+      "invert": true
+    },
+    {
+      "id": "body",
+      "zone": "name",
+      "type": "group",
+      "stack": {
+        "direction": "column",
+        "gap": 8,
+        "align": "stretch",
+        "justify": "center"
+      },
+      "children": [
+        {
+          "id": "marks",
+          "visibleIf": "fragile|up|dry",
+          "h": 116,
+          "type": "group",
+          "stack": {
+            "direction": "row",
+            "gap": 0,
+            "align": "start",
+            "justify": "space-evenly"
+          },
+          "children": [
+            {
+              "id": "mark_fragile",
+              "visibleIf": "fragile",
+              "w": 112,
+              "h": 116,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 8,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "icon_fragile",
+                  "w": 64,
+                  "h": 64,
+                  "type": "icon",
+                  "icon": "mdi:glass-fragile"
+                },
+                {
+                  "id": "word_fragile",
+                  "w": 112,
+                  "h": 44,
+                  "type": "text",
+                  "text": "FRAGILE",
+                  "size": 22,
+                  "weight": 800,
+                  "align": "center",
+                  "valign": "top",
+                  "fit": "shrink",
+                  "wrap": true,
+                  "minSize": 16,
+                  "maxLines": 2,
+                  "lineHeight": 1.05
+                }
+              ]
+            },
+            {
+              "id": "mark_up",
+              "visibleIf": "up",
+              "w": 112,
+              "h": 116,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 8,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "arrows",
+                  "w": 96,
+                  "h": 64,
+                  "type": "group",
+                  "stack": {
+                    "direction": "row",
+                    "gap": 0,
+                    "align": "center",
+                    "justify": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "arrow_1",
+                      "w": 48,
+                      "h": 64,
+                      "type": "icon",
+                      "icon": "mdi:arrow-up-bold"
+                    },
+                    {
+                      "id": "arrow_2",
+                      "w": 48,
+                      "h": 64,
+                      "type": "icon",
+                      "icon": "mdi:arrow-up-bold"
+                    }
+                  ]
+                },
+                {
+                  "id": "word_up",
+                  "w": 112,
+                  "h": 44,
+                  "type": "text",
+                  "text": "THIS SIDE UP",
+                  "size": 22,
+                  "weight": 800,
+                  "align": "center",
+                  "valign": "top",
+                  "fit": "shrink",
+                  "wrap": true,
+                  "minSize": 16,
+                  "maxLines": 2,
+                  "lineHeight": 1.05
+                }
+              ]
+            },
+            {
+              "id": "mark_dry",
+              "visibleIf": "dry",
+              "w": 112,
+              "h": 116,
+              "type": "group",
+              "stack": {
+                "direction": "column",
+                "gap": 8,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "icon_dry",
+                  "w": 64,
+                  "h": 64,
+                  "type": "icon",
+                  "icon": "mdi:umbrella"
+                },
+                {
+                  "id": "word_dry",
+                  "w": 112,
+                  "h": 44,
+                  "type": "text",
+                  "text": "KEEP DRY",
+                  "size": 22,
+                  "weight": 800,
+                  "align": "center",
+                  "valign": "top",
+                  "fit": "shrink",
+                  "wrap": true,
+                  "minSize": 16,
+                  "maxLines": 2,
+                  "lineHeight": 1.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "note",
+          "h": 32,
+          "type": "text",
+          "text": "{note}",
+          "size": 24,
+          "weight": 700,
+          "align": "center",
+          "valign": "middle",
+          "fit": "shrink",
+          "minSize": 18,
+          "maxLines": 1,
+          "ellipsis": true,
+          "hideIfEmpty": true
+        }
+      ]
+    }
+  ]
+}
