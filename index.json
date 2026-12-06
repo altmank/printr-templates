@@ -1,7 +1,7 @@
 {
   "schema": "p1l-registry/1",
   "name": "PrintR community templates",
-  "generated": "2026-12-06T16:12:53.557Z",
+  "generated": "2026-12-06T18:24:43.992Z",
   "categories": [
     {
       "id": "basics",
@@ -1532,11 +1532,11 @@
       "id": "lab/peptide-vial",
       "schema": "p1l-template/1",
       "path": "templates/lab/peptide-vial.json",
-      "sha256": "05e602f3a330f2047fb5c0df5ad81fa31be44765aa87308d0cce1b5cd1ca4f7e",
-      "bytes": 5884,
+      "sha256": "e306d2200a23801e3de1033ee71affb361acc7d2e8d4cb07930e60ad3d45f01c",
+      "bytes": 5885,
       "title": "Peptide Vial",
       "description": "Tall vial label: peptide or blend, dose in units, amount per injection",
-      "version": "1",
+      "version": "2",
       "license": "CC0-1.0",
       "category": "lab",
       "tags": [
@@ -1552,8 +1552,8 @@
       ],
       "thumbnail": {
         "path": "previews/lab/peptide-vial.png",
-        "sha256": "961120a0dd7b6700c8a573793f9f42c2dc0ced678f6311b4f38fea8f8435f2e1",
-        "bytes": 3805
+        "sha256": "61ba646148dd6f692334f3f72b7cb4c5e641ee3927ff2f1d445c0a84e18dcec1",
+        "bytes": 3773
       }
     },
     {

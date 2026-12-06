@@ -15,7 +15,7 @@
   "category": "lab",
   "meta": {
     "license": "CC0-1.0",
-    "version": "1",
+    "version": "2",
     "author": "altmank"
   },
   "media": {
@@ -86,8 +86,8 @@
       "label": "Per injection",
       "type": "multiline",
       "placeholder": "250 mcg BPC · 250 mcg TB",
-      "maxLength": 80,
-      "maxLines": 3,
+      "maxLength": 120,
+      "maxLines": 4,
       "help": "What that dose delivers, one per line for blends",
       "order": 4
     },
@@ -160,10 +160,10 @@
               "text": "{dose}",
               "font": "barlow-condensed",
               "weight": 800,
-              "size": 150,
+              "size": 105,
               "fit": "fill",
-              "minSize": 48,
-              "maxSize": 150,
+              "minSize": 34,
+              "maxSize": 105,
               "maxLines": 1,
               "align": "center",
               "valign": "bottom",
@@ -172,13 +172,13 @@
             {
               "id": "unit",
               "type": "text",
-              "w": 72,
-              "h": 28,
+              "w": 50,
+              "h": 20,
               "text": "{unit}",
               "weight": 700,
-              "size": 22,
+              "size": 15,
               "fit": "shrink",
-              "minSize": 15,
+              "minSize": 11,
               "maxLines": 1,
               "transform": "upper",
               "letterSpacing": 0.06,
@@ -187,7 +187,7 @@
               "hideIfEmpty": true
             }
           ],
-          "h": 112
+          "h": 78
         },
         {
           "id": "rule2",
@@ -209,16 +209,16 @@
         {
           "id": "per_dose",
           "type": "text",
-          "h": 64,
+          "h": 98,
           "text": "{per_dose}",
           "weight": 600,
-          "size": 26,
+          "size": 22,
           "fit": "shrink",
-          "minSize": 16,
-          "maxLines": 3,
+          "minSize": 14,
+          "maxLines": 4,
           "wrap": true,
           "ellipsis": true,
-          "lineHeight": 1.1,
+          "lineHeight": 1.15,
           "align": "left",
           "valign": "top",
           "visibleIf": "per_dose"
