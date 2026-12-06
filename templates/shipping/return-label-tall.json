@@ -31,10 +31,10 @@
     {
       "id": "header",
       "name": "Band",
-      "x": 0,
+      "x": 12,
       "y": 8,
       "h": 64,
-      "right": 0
+      "right": 12
     },
     {
       "id": "main",

@@ -31,10 +31,10 @@
   "zones": [
     {
       "id": "header",
-      "x": 0,
+      "x": 12,
       "y": 8,
       "h": 48,
-      "right": 0
+      "right": 12
     },
     {
       "id": "body",
